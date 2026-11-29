@@ -2905,5 +2905,60 @@
       "M1Trophy"
     ],
     "Conflicts": []
+  },
+  {
+    "Id": "BMPT72",
+    "Name": {
+      "en-US": "BMPT-72 Terminator",
+      "zh-CN": "BMPT-72 终结者"
+    },
+    "Author": "AIM",
+    "Description": {
+      "en-US": "Standalone BMPT-72 vehicle with twin 30 mm autocannons, Ataka missiles, laser warning and X-ray replay. The full package includes the vehicle assets. War Thunder model and textures: Gaijin Entertainment. GHPC integration: AIM.",
+      "zh-CN": "独立 BMPT-72 终结者载具，配备双联 30 毫米机炮、Ataka 导弹、激光告警和 X 光回放。完整包包含载具资源。战争雷霆模型及贴图归 Gaijin Entertainment，GHPC 整合：AIM。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261014"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/AIM928/BMPT-72/releases/latest",
+    "TargetFileNameKeyword": "GHPC-BMPT72-",
+    "MainBinaryFileName": "BMPT72.dll",
+    "InstallMethod": "DirectRelease",
+    "Requirements": [],
+    "Conflicts": []
+  },
+  {
+    "Id": "XM8",
+    "Name": {
+      "en-US": "M8 Thunderbolt",
+      "zh-CN": "M8 雷霆"
+    },
+    "Author": "芝士大嘴蛙（DDDDWWWWDZW）",
+    "Description": {
+      "en-US": "Adds the standalone M8 Thunderbolt light tank, with an autoloader and case ejection animation, a custom interior, and optional Level III add-on armor. Available on the gunnery range and in compatible custom missions. Base exterior model: Gaijin Entertainment (War Thunder). GHPC integration: DDDDWWWWDZW.",
+      "zh-CN": "新增独立载具 M8 雷霆轻型坦克，配有自动装弹机、抛壳动画、专属内构和可选的三级附加装甲。可在靶场和兼容的自定义任务中使用。外观原始模型来自 Gaijin Entertainment 的《战争雷霆》，GHPC 整合由 DDDDWWWWDZW 完成。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261014"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/M8_Thunderbolt_mod_of_-GHPC-/releases/latest",
+    "TargetFileNameKeyword": "-official.zip",
+    "MainBinaryFileName": "XM8.dll",
+    "ConfigSectionName": "XM8",
+    "InstallMethod": "DirectRelease",
+    "Requirements": [],
+    "Conflicts": []
   }
 ]
