@@ -621,7 +621,7 @@
     "SupportedGameVersions": [
       "20261014"
     ],
-    "ReleaseUrl": "https://api.github.com/repos/seagullwilleatyoursandwich-netizen/Fulda-1989-Expansion-Pack/releases/latest",
+    "ReleaseUrl": "https://api.github.com/repos/seagullwilleatyoursandwich-netizen/Fulda-Expansion-Pack/releases/latest",
     "TargetFileNameKeyword": ".zip",
     "MainBinaryFileName": "FuldaExpansion1989.dll",
     "ConfigSectionName": "\"Fulda 1989 | Expansion Pack\"",
