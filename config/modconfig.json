@@ -772,7 +772,7 @@
     "SupportedGameVersions": [
       "20261014"
     ],
-    "ReleaseUrl": "https://api.github.com/repos/aeiou6-db/BVVDT34/releases/latest",
+    "ReleaseUrl": "https://api.github.com/repos/aeiou6-db/BVVDVehiclePack/releases/latest",
     "TargetFileNameKeyword": ".dll",
     "MainBinaryFileName": "BVVDVehiclePack.dll",
     "ConfigSectionName": "BVVDConfig",
