@@ -264,11 +264,13 @@
     "MainBinaryFileName": "UnderdogsEnhanced.dll",
     "ConfigSectionName": "Underdogs-Enhanced",
     "InstallMethod": "DirectRelease",
+    "Requirements": [
+      "VanillaAssetUtil"
+    ],
     "Conflicts": [
       "BMP1ST",
       "CLeopards",
-      "Ammouppack",
-      "RepairKit"
+      "Ammouppack"
     ]
   },
   {
@@ -314,7 +316,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/Stabilized-BMP-1/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1226,7 +1228,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/BinoAim/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1533,7 +1535,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/CustomizerUnrestricted/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2092,7 +2094,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/Always-Restock/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2202,13 +2204,16 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/MinHud/releases/latest",
     "TargetFileNameKeyword": ".dll",
     "MainBinaryFileName": "MinHud.dll",
     "ConfigSectionName": "MinHud",
-    "InstallMethod": "DirectRelease"
+    "InstallMethod": "DirectRelease",
+    "Conflicts":[
+      "GHPCCO"
+    ]
   },
   {
     "Id": "FSR4",
@@ -2939,7 +2944,7 @@
       "en-US": "M8 Thunderbolt",
       "zh-CN": "M8 雷霆"
     },
-    "Author": "芝士大嘴蛙（DDDDWWWWDZW）",
+    "Author": "芝士大嘴蛙",
     "Description": {
       "en-US": "Adds the standalone M8 Thunderbolt light tank, with an autoloader and case ejection animation, a custom interior, and optional Level III add-on armor. Available on the gunnery range and in compatible custom missions. Base exterior model: Gaijin Entertainment (War Thunder). GHPC integration: DDDDWWWWDZW.",
       "zh-CN": "新增独立载具 M8 雷霆轻型坦克，配有自动装弹机、抛壳动画、专属内构和可选的三级附加装甲。可在靶场和兼容的自定义任务中使用。外观原始模型来自 Gaijin Entertainment 的《战争雷霆》，GHPC 整合由 DDDDWWWWDZW 完成。"
