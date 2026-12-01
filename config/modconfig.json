@@ -126,7 +126,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/Pact-Increased-Lethality/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -160,7 +160,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/M1A1Abrams/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -402,7 +402,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/M2BradleyExtended/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -705,7 +705,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/M113-TOW/releases/latest",
     "TargetFileNameKeyword": ".dll",
