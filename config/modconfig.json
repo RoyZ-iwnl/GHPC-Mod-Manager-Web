@@ -2775,7 +2775,7 @@
         "en-US": "New Vehicle"
       }
     },
-         "SupportedGameVersions": [
+     "SupportedGameVersions": [
       "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/M1A2C-mod-of-GHPC-/releases/latest",
