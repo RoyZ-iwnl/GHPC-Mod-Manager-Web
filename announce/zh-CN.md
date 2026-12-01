@@ -8,6 +8,10 @@
 
 ## 公告
 
+### 2026-12-01
+
+- v1.4.0 正式版已发布，新增默认无需管理员运行、Atom订阅源版本检查、Mod推荐搭配、游戏版本变化自动禁用与多项体验优化，详情见下方[更新日志](#v140)。
+
 ### 2026-11-21
 
 - v1.3.12/13 正式版已发布，新增MelonLoader卸载、批量Mod更新选择、IDM风格分块进度条、离线模式改进与GitHub Token遮蔽，详情见下方[更新日志](#v131213)。
@@ -117,6 +121,23 @@
 - GHPC版本20250902已发布，部分mod可能出现不适配的情况，请根据实际情况安装或更新。
 
 ## 更新日志
+
+### v1.4.0
+#### feat: 发布1.4.0版本，新增默认无需管理员、Atom订阅源版本检查、Mod推荐搭配、游戏版本变化自动禁用与多项体验优化
+- 版本升级至1.4.0 "Neveda"
+- 默认以普通权限运行，仅在需要文件夹操作时申请管理员权限
+- 通过 releases.atom 订阅源检查最新版本（releases/latest 跳转备用，API 最后回退）；缓存24小时；订阅源连续失败3次后跳过；可通过 main.json 的 LatestVersionSources 配置；改进限额与 Token 错误提示
+- 启动时检测游戏版本变化，版本更新时自动禁用所有已启用 Mod 并显示警告横幅
+- Mod 作者可在仓库 ghpcmm.json 中填写推荐搭配（支持 GitHub 链接或名称），在详情页展示"作者推荐搭配"模块
+- 新增 ghpcmm://mod 协议链接，支持安装/更新/打开操作；手动安装的 Mod 支持更新与卸载
+- 体验优化：游戏运行提示横幅、Mod 详情页标题、卸载选项对话框、公告仅在更新时弹出、新增公告与 Discord 快捷按钮
+- 启动检查：每步新增影响提示面板（Warning/Failed），可一键禁用已是最新但仍不兼容的 Mod，窗口调整为 860×700
+- 清单写入改为原子操作（WriteManifestEntryAsync / RemoveManifestEntryAsync）；修复并发 LoadManifestAsync 替换引用导致条目丢失；修复 LoadAvailableModsAsync 误用锁的问题
+- UpdateModAsync 追踪旧文件删除状态，避免下载失败时误删有效旧文件；Replace 模式缓存缺失时强制刷新重试
+- 新增单 Mod 操作互斥锁（ConcurrentDictionary<modId, SemaphoreSlim>），防止同一 Mod 被并发安装/更新
+- 清理不再匹配最新版本的过期 uninstalled 备份目录
+- 区分 secondary rate limit 与主额度耗尽；去重主配置远程拉取；移除逐条代理日志刷屏
+- 修复预发布版本未正确标记为 Pre-release 的问题
 
 ### v1.3.12/13
 #### feat: 发布1.3.12版本，新增MelonLoader卸载、批量Mod更新选择、IDM风格分块进度条、离线模式改进与GitHub Token遮蔽

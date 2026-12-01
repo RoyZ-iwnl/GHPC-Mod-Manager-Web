@@ -7,6 +7,9 @@
 
 ## Announcement
 
+### 2026-12-01
+- v1.4.0 stable release is now available with no-admin by default, atom-feed version check, mod recommendations, game version auto-disable, and UX polish. See the [changelog](#v140) below for details.
+
 ### 2026-11-21
 - v1.3.12/13 stable release is now available with MelonLoader uninstall, batch mod update selection, IDM-style chunk progress bar, offline mode improvements, and GitHub token masking. See the [changelog](#v131213) below for details.
 
@@ -111,6 +114,23 @@
 - GHPC version 20250902 has been released. Some mods may not be compatible. Please install or update accordingly.
 
 ## Changelog
+
+### v1.4.0
+#### feat: Release version 1.4.0 with no-admin by default, atom-feed version check, mod recommendations, game version auto-disable, and UX polish
+- Bump version to 1.4.0 "Neveda"
+- Run without administrator rights by default; request elevation only when a folder operation requires it
+- Check latest mod versions via releases.atom feed with releases/latest redirect as fallback and API as last resort; cache for 24 hours; skip blocked sources after 3 failures; configurable via LatestVersionSources in main.json; clearer rate limit and token error messages
+- Detect game version change on startup: auto-disable all enabled mods and show warning banner when version changes
+- Creators can list recommended mods in ghpcmm.json (by GitHub link or name); shown as a "Recommended with this mod" section in mod detail
+- Add ghpcmm://mod protocol links for install/update/open; support update and uninstall for manually adopted mods
+- UX polish: game-running warning banner, mod detail page title, uninstall choice dialog, announcement shown only when updated, News and Discord shortcut buttons
+- LaunchCheck: add per-step impact hint panel (Warning/Failed), one-click disable for incompatible mods that have no pending update, window resized to 860×700
+- Atomic manifest writes via WriteManifestEntryAsync / RemoveManifestEntryAsync; fix concurrent LoadManifestAsync replacing manifest reference causing entries to be lost; fix LoadAvailableModsAsync using wrong lock
+- Track oldFilesDeleted in UpdateModAsync to prevent accidental deletion of valid files on download failure; Replace-mode force-refresh retry when tag is absent from cache
+- Add per-mod operation mutex (ConcurrentDictionary<modId, SemaphoreSlim>) to prevent concurrent install/update on the same mod
+- Stale backup cleanup: remove uninstalled backup dirs that no longer match the latest version
+- Distinguish GitHub secondary rate limit from primary quota exhaustion; deduplicate main config remote fetches; remove per-proxy log spam
+- Fix prerelease flag using lowercase is_prerelease field
 
 ### v1.3.12/13
 #### feat: Release version 1.3.12 with MelonLoader uninstall, batch mod update selection, IDM-style chunk progress bar, offline mode improvements, and GitHub token masking
