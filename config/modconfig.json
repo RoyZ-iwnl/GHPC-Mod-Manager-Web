@@ -17,7 +17,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Dami1189/ghpc-combat-overhaul/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -43,7 +43,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Dami1189/ghpc-task-force/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -69,7 +69,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Dami1189/phase-line/releases/latest",
     "TargetFileNameKeyword": ".dll",
