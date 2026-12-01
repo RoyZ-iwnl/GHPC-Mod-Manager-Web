@@ -2775,6 +2775,9 @@
         "en-US": "New Vehicle"
       }
     },
+         "SupportedGameVersions": [
+      "20261130"
+    ],
     "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/M1A2C-mod-of-GHPC-/releases/latest",
     "TargetFileNameKeyword": ".zip",
     "MainBinaryFileName": "M1A2C.dll",
@@ -2801,6 +2804,9 @@
         "en-US": "New Vehicle"
       }
     },
+     "SupportedGameVersions": [
+      "20261130"
+    ],
     "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/L2A4M_mod_of_GHPC/releases/latest",
     "TargetFileNameKeyword": ".zip",
     "MainBinaryFileName": "Leo2A4M.dll",
@@ -2965,7 +2971,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/M8_Thunderbolt_mod_of_-GHPC-/releases/latest",
     "TargetFileNameKeyword": "-official.zip",
