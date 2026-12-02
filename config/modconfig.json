@@ -2945,7 +2945,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/Leopard2A7HU/releases/latest",
     "TargetFileNameKeyword": "Full.zip",
