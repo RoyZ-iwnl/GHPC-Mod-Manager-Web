@@ -948,7 +948,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/bigmalesheep/GHPC_T-90M/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -1122,7 +1122,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_Music_Controller/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1173,7 +1173,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/RoyZ-iwnl/WeatherMod/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1306,7 +1306,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/aeiou6-db/AmmoUpgradePack/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1740,6 +1740,31 @@
     ]
   },
   {
+    "Id": "DPICM",
+    "Name": {
+      "en-US": "DPICM",
+      "zh-CN": "双用途子母弹（DPICM）火炮支援"
+    },
+    "Description": {
+      "en-US": "Replaces HE artillery shells ingame with M483A1 DPICM shells. Each shell airbursts and deploys a payload of 24 M46 grenades (minor HE charge) and 64 M42 grenades (Shaped charge ammunition capable of penetrating approximately 3 inches of armor).",
+      "zh-CN": "在游戏中，将 HE 炮弹替换为 M483A1 DPICM 炮弹。每发炮弹都会在空中爆炸，并携带 24 枚 M46 榴弹（属于小型 HE 装药弹药）和 64 枚 M42 榴弹（这种榴弹能够穿透约 3 英寸的装甲）。"
+    },
+    "Tags": {
+      "enhancement": {
+        "zh-CN": "游戏增强",
+        "en-US": "Game Enhancement"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC-DPICM-Mod/releases/latest",
+    "TargetFileNameKeyword": ".dll",
+    "MainBinaryFileName": "GHPC_DPICM_Mod.dll",
+    "ConfigSectionName": "DPICM",
+    "InstallMethod": "DirectRelease"
+  },
+  {
     "Id": "PanicC",
     "Name": {
       "en-US": "Crew Panic Customizer",
@@ -1835,7 +1860,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_Exclude_Autocannon_AAR/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2723,6 +2748,9 @@
     "MainBinaryFileName": "M1Trophy.dll",
     "ConfigSectionName": "M1Trophy",
     "InstallMethod": "DirectRelease",
+    "SupportedGameVersions": [
+      "20261130"
+    ],
     "Requirements": [
       "VanillaAssetUtil"
     ],
@@ -2751,6 +2779,9 @@
     "TargetFileNameKeyword": ".zip",
     "MainBinaryFileName": "TrophyAPS.dll",
     "InstallMethod": "DirectRelease",
+    "SupportedGameVersions": [
+      "20261014"
+    ],
     "Requirements": [
       "VanillaAssetUtil"
     ],

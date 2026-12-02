@@ -5614,28 +5614,59 @@
         ]
     }
     },
+    "DPICM": {
+      "ModId": "DPICM",
+      "ConfigLabels": {
+        "Enable Friendly Scripted Fire Mission": {
+          "zh-CN": "启用友方脚本化炮击任务",
+          "en-US": "Enable Friendly Scripted Fire Mission"
+        },
+        "Enable Enemy Scripted Fire Mission": {
+          "zh-CN": "启用敌方脚本化炮击任务",
+          "en-US": "Enable Enemy Scripted Fire Mission"
+        },
+        "Blue Artillery Only": {
+          "zh-CN": "仅北约（蓝方）火炮使用",
+          "en-US": "Blue Artillery Only"
+        },
+        "Use True Random Spread": {
+          "zh-CN": "使用真实随机散布",
+          "en-US": "Use True Random Spread"
+        },
+        "Grenade Tracers": {
+          "zh-CN": "子弹药曳光",
+          "en-US": "Grenade Tracers"
+        }
+      },
+      "ConfigComments": {
+        "HEAVILY recommended against unless you have a good PC. Setting to True will cause scripted artillery HE missions from the player's side to fire DPICM. .": {
+          "zh-CN": "除非电脑性能强劲，否则强烈建议保持关闭。设为 True 后，玩家一方的脚本化 HE 炮击任务将发射 DPICM。",
+          "en-US": "HEAVILY recommended against unless you have a good PC. Setting to True will cause scripted artillery HE missions from the player's side to fire DPICM. ."
+        },
+        "Setting to true will cause scripted HE missions from the enemy side to also fire DPICM. This is also HEAVILY recommended against unless you have a very strong PC.": {
+          "zh-CN": "设为 True 后，敌方的脚本化 HE 炮击任务也将发射 DPICM。除非电脑性能非常强劲，否则同样强烈建议保持关闭。",
+          "en-US": "Setting to true will cause scripted HE missions from the enemy side to also fire DPICM. This is also HEAVILY recommended against unless you have a very strong PC."
+        },
+        "Set to false if you want Warsaw Pact artillery to fire DPICM as well. This will affect the prior two scripted fire configurations.": {
+          "zh-CN": "设为 false 则华约火炮同样发射 DPICM。此设置会影响前两项脚本化炮击配置。",
+          "en-US": "Set to false if you want Warsaw Pact artillery to fire DPICM as well. This will affect the prior two scripted fire configurations."
+        },
+        "Setting to true gives every grenade a truly random position. Set to false to get a Poisson distribution where grenades are mostly evenly spaced.": {
+          "zh-CN": "设为 true 时每枚子弹药的位置完全随机；设为 false 则按泊松分布，子弹药间距大体均匀。",
+          "en-US": "Setting to true gives every grenade a truly random position. Set to false to get a Poisson distribution where grenades are mostly evenly spaced."
+        },
+        "Setting to true shows tracers. Looks cooler even though it's not historically accurate.": {
+          "zh-CN": "设为 true 显示曳光。虽然不符合史实，但视觉效果更佳。",
+          "en-US": "Setting to true shows tracers. Looks cooler even though it's not historically accurate."
+        }
+      }
+    },
     "Fulda89": {
       "ModId": "Fulda89",
       "ConfigLabels": {
         "T-64AV Patch": {
           "zh-CN": "T-64AV 修改",
           "en-US": "T-64AV Patch"
-        },
-        "Kontakt-1 (T-64AV)": {
-          "zh-CN": "“接触-1”反应装甲 (T-64AV)",
-          "en-US": "Kontakt-1 (T-64AV)"
-        },
-        "T-64A 1981 -> T-64AV Chance (%)": {
-          "zh-CN": "T-64A 1981 转换为 T-64AV 的几率 (%)",
-          "en-US": "T-64A 1981 -> T-64AV Chance (%)"
-        },
-        "T-64A 1983 -> T-64AV Chance (%)": {
-          "zh-CN": "T-64A 1983 转换为 T-64AV 的几率 (%)",
-          "en-US": "T-64A 1983 -> T-64AV Chance (%)"
-        },
-        "T-64A 1984 -> T-64AV Chance (%)": {
-          "zh-CN": "T-64A 1984 转换为 T-64AV 的几率 (%)",
-          "en-US": "T-64A 1984 -> T-64AV Chance (%)"
         },
         "AP Round (T-64AV)": {
           "zh-CN": "穿甲弹 (T-64AV)",
@@ -5665,50 +5696,6 @@
           "zh-CN": "随机穿甲弹弹药池 (T-64BV)",
           "en-US": "Random AP Round Pool (T-64BV)"
         },
-        "Kontakt-1 (T-64BV & T-64B1V)": {
-          "zh-CN": "“接触-1”反应装甲 (T-64BV & T-64B1V)",
-          "en-US": "Kontakt-1 (T-64BV & T-64B1V)"
-        },
-        "T-64B 1981 -> T-64BV Chance": {
-          "zh-CN": "T-64B 1981 转换为 T-64BV 的几率",
-          "en-US": "T-64B 1981 -> T-64BV Chance"
-        },
-        "T-64B 1984 -> T-64BV Chance": {
-          "zh-CN": "T-64B 1984 转换为 T-64BV 的几率",
-          "en-US": "T-64B 1984 -> T-64BV Chance"
-        },
-        "T-64B1 1981 -> T-64BV Chance": {
-          "zh-CN": "T-64B1 1981 转换为 T-64BV 的几率",
-          "en-US": "T-64B1 1981 -> T-64BV Chance"
-        },
-        "T-64B1 1984 -> T-64BV Chance": {
-          "zh-CN": "T-64B1 1984 转换为 T-64BV 的几率",
-          "en-US": "T-64B1 1984 -> T-64BV Chance"
-        },
-        "Has Thermals (T-64BV)": {
-          "zh-CN": "配备热成像仪 (T-64BV)",
-          "en-US": "Has Thermals (T-64BV)"
-        },
-        "Thermals Quality (T-64BV & T-64BV1)": {
-          "zh-CN": "热成像质量 (T-64BV & T-64BV1)",
-          "en-US": "Thermals Quality (T-64BV & T-64BV1)"
-        },
-        "M60 ERA Enabled": {
-          "zh-CN": "启用M60爆反装甲",
-          "en-US": "M60 ERA Enabled"
-        },
-        "M1 ERA Enabled": {
-          "zh-CN": "启用M1爆反装甲",
-          "en-US": "M1 ERA Enabled"
-        },
-        "M60A1 RISE PASSIVE Conversion Chance (%)": {
-          "zh-CN": "M60A1 RISE PASSIVE 转换几率 (%)",
-          "en-US": "M60A1 RISE PASSIVE Conversion Chance (%)"
-        },
-        "M60A3 TTS Conversion Chance (%)": {
-          "zh-CN": "M60A3 TTS 转换几率 (%)",
-          "en-US": "M60A3 TTS Conversion Chance (%)"
-        },
         "BMP-2D Patch": {
           "zh-CN": "BMP-2D 修改",
           "en-US": "BMP-2D Patch"
@@ -5721,33 +5708,149 @@
           "zh-CN": "豹2K修改",
           "en-US": "Leopard 2K Patch"
         },
-        "Leopard 2K1 Enabled": {
-          "zh-CN": "启用豹2K1",
-          "en-US": "Leopard 2K1 Enabled"
+        "FRS | Master switch": {
+          "zh-CN": "FRS | 总开关",
+          "en-US": "FRS | Master switch"
         },
-        "Leopard 2K2 Enabled": {
-          "zh-CN": "启用豹2K2",
-          "en-US": "Leopard 2K2 Enabled"
+        "FRS | Log spawn swaps": {
+          "zh-CN": "FRS | 记录生成替换",
+          "en-US": "FRS | Log spawn swaps"
         },
-        "Leopard 2K3 Enabled": {
-          "zh-CN": "启用豹2K3",
-          "en-US": "Leopard 2K3 Enabled"
+        "FRS | Cascade": {
+          "zh-CN": "FRS | 级联替换",
+          "en-US": "FRS | Cascade"
         },
-        "Leopard 2K Spawnrate (Replaces Leopard 1A4) (%)": {
-          "zh-CN": "豹2K生成率（替换豹1A4）(%)",
-          "en-US": "Leopard 2K Spawnrate (Replaces Leopard 1A4) (%)"
+        "FRS | LEO2A4_140 (downgrade %)": {
+          "zh-CN": "FRS | NPzK-140 降级几率 (%)",
+          "en-US": "FRS | LEO2A4_140 (downgrade %)"
         },
-        "Conversion chance for Leopard 2K1 (%)": {
-          "zh-CN": "转换为豹2K1的几率 (%)",
-          "en-US": "Conversion chance for Leopard 2K1 (%)"
+        "FRS | LEO2A4_140 (guaranteed per platoon)": {
+          "zh-CN": "FRS | NPzK-140 每排保底数量",
+          "en-US": "FRS | LEO2A4_140 (guaranteed per platoon)"
         },
-        "Conversion chance for Leopard 2K2 (%)": {
-          "zh-CN": "转换为豹2K2的几率 (%)",
-          "en-US": "Conversion chance for Leopard 2K2 (%)"
+        "FRS | LEO2A4 (downgrade %)": {
+          "zh-CN": "FRS | 豹2A4(1988) 降级几率 (%)",
+          "en-US": "FRS | LEO2A4 (downgrade %)"
         },
-        "Conversion chance for Leopard 2K3 (%)": {
-          "zh-CN": "转换为豹2K3的几率 (%)",
-          "en-US": "Conversion chance for Leopard 2K3 (%)"
+        "FRS | LEO2A4 (guaranteed per platoon)": {
+          "zh-CN": "FRS | 豹2A4(1988) 每排保底数量",
+          "en-US": "FRS | LEO2A4 (guaranteed per platoon)"
+        },
+        "FRS | LEO2A4_86 (downgrade %)": {
+          "zh-CN": "FRS | 豹2A4(1986) 降级几率 (%)",
+          "en-US": "FRS | LEO2A4_86 (downgrade %)"
+        },
+        "FRS | LEO2A4_86 (guaranteed per platoon)": {
+          "zh-CN": "FRS | 豹2A4(1986) 每排保底数量",
+          "en-US": "FRS | LEO2A4_86 (guaranteed per platoon)"
+        },
+        "FRS | LEO2K (downgrade %)": {
+          "zh-CN": "FRS | 豹2K 降级几率 (%)",
+          "en-US": "FRS | LEO2K (downgrade %)"
+        },
+        "FRS | LEO2K (guaranteed per platoon)": {
+          "zh-CN": "FRS | 豹2K 每排保底数量",
+          "en-US": "FRS | LEO2K (guaranteed per platoon)"
+        },
+        "FRS | T64BV_1988 (downgrade %)": {
+          "zh-CN": "FRS | T-64BV(1988) 降级几率 (%)",
+          "en-US": "FRS | T64BV_1988 (downgrade %)"
+        },
+        "FRS | T64BV_1988 (guaranteed per platoon)": {
+          "zh-CN": "FRS | T-64BV(1988) 每排保底数量",
+          "en-US": "FRS | T64BV_1988 (guaranteed per platoon)"
+        },
+        "FRS | T64BV1_1988 (downgrade %)": {
+          "zh-CN": "FRS | T-64BV1(1988) 降级几率 (%)",
+          "en-US": "FRS | T64BV1_1988 (downgrade %)"
+        },
+        "FRS | T64BV1_1988 (guaranteed per platoon)": {
+          "zh-CN": "FRS | T-64BV1(1988) 每排保底数量",
+          "en-US": "FRS | T64BV1_1988 (guaranteed per platoon)"
+        },
+        "Random AP Round (T-64AV)": {
+          "zh-CN": "随机穿甲弹 (T-64AV)",
+          "en-US": "Random AP Round (T-64AV)"
+        },
+        "Random AP Round Pool (T-64AV)": {
+          "zh-CN": "随机穿甲弹弹药池 (T-64AV)",
+          "en-US": "Random AP Round Pool (T-64AV)"
+        },
+        "AP Round (T-64BV 1988)": {
+          "zh-CN": "穿甲弹 (T-64BV 1988)",
+          "en-US": "AP Round (T-64BV 1988)"
+        },
+        "HEAT Round (T-64BV 1988)": {
+          "zh-CN": "破甲弹 (T-64BV 1988)",
+          "en-US": "HEAT Round (T-64BV 1988)"
+        },
+        "Random AP Round (T-64BV 1988)": {
+          "zh-CN": "随机穿甲弹 (T-64BV 1988)",
+          "en-US": "Random AP Round (T-64BV 1988)"
+        },
+        "Random AP Round Pool (T-64BV 1988)": {
+          "zh-CN": "随机穿甲弹弹药池 (T-64BV 1988)",
+          "en-US": "Random AP Round Pool (T-64BV 1988)"
+        },
+        "Quick Zoom Switch (T-64BV)": {
+          "zh-CN": "快速倍镜切换 (T-64BV)",
+          "en-US": "Quick Zoom Switch (T-64BV)"
+        },
+        "M60 1991 Patch": {
+          "zh-CN": "M60 1991型修改",
+          "en-US": "M60 1991 Patch"
+        },
+        "M60s Use M833 APFSDS-T": {
+          "zh-CN": "M60使用M833 APFSDS-T穿甲弹",
+          "en-US": "M60s Use M833 APFSDS-T"
+        },
+        "M60A3 TTS 1991 Uses M900 APFSDS-T": {
+          "zh-CN": "M60A3 TTS 1991型使用M900 APFSDS-T穿甲弹",
+          "en-US": "M60A3 TTS 1991 Uses M900 APFSDS-T"
+        },
+        "M60A3 TTS 1991 M900 Chance (%)": {
+          "zh-CN": "M60A3 TTS 1991型换装M900的几率 (%)",
+          "en-US": "M60A3 TTS 1991 M900 Chance (%)"
+        },
+        "Leopard 2A4 Patch": {
+          "zh-CN": "豹2A4(1988)修改",
+          "en-US": "Leopard 2A4 Patch"
+        },
+        "Leopard 2A4 (1986) Patch": {
+          "zh-CN": "豹2A4(1986)修改",
+          "en-US": "Leopard 2A4 (1986) Patch"
+        },
+        "NPzK-140 (1991) Patch": {
+          "zh-CN": "NPzK-140(1991)修改",
+          "en-US": "NPzK-140 (1991) Patch"
+        },
+        "Leopard 2K Upgrades Use Olive Drab": {
+          "zh-CN": "豹2K升级型使用橄榄绿涂装",
+          "en-US": "Leopard 2K Upgrades Use Olive Drab"
+        },
+        "Leopard 2KA1 Enabled": {
+          "zh-CN": "启用豹2KA1",
+          "en-US": "Leopard 2KA1 Enabled"
+        },
+        "Leopard 2KA2 Enabled": {
+          "zh-CN": "启用豹2KA2",
+          "en-US": "Leopard 2KA2 Enabled"
+        },
+        "Leopard 2KA3 Enabled": {
+          "zh-CN": "启用豹2KA3",
+          "en-US": "Leopard 2KA3 Enabled"
+        },
+        "Conversion chance for Leopard 2KA1 (%)": {
+          "zh-CN": "转换为豹2KA1的几率 (%)",
+          "en-US": "Conversion chance for Leopard 2KA1 (%)"
+        },
+        "Conversion chance for Leopard 2KA2 (%)": {
+          "zh-CN": "转换为豹2KA2的几率 (%)",
+          "en-US": "Conversion chance for Leopard 2KA2 (%)"
+        },
+        "Conversion chance for Leopard 2KA3 (%)": {
+          "zh-CN": "转换为豹2KA3的几率 (%)",
+          "en-US": "Conversion chance for Leopard 2KA3 (%)"
         }
       },
       "ConfigComments": {
@@ -5759,77 +5862,169 @@
           "zh-CN": "3BK18M",
           "en-US": "3BK18M"
         },
-        "Enables T64BV Patch": {
-          "zh-CN": "启用T-64BV修改",
-          "en-US": "Enables T64BV Patch"
-        },
         "3BM26, 3BM32, 3BM42, 3BM46": {
           "zh-CN": "3BM26、3BM32、3BM42、3BM46",
           "en-US": "3BM26, 3BM32, 3BM42, 3BM46"
-        },
-        "Replaces night vision sight with thermal sight for T-64BV/B1V variants": {
-          "zh-CN": "为T-64BV/B1V型号将夜视瞄准镜替换为热成像瞄准镜",
-          "en-US": "Replaces night vision sight with thermal sight for T-64BV/B1V variants"
-        },
-        "Low, High": {
-          "zh-CN": "低、高",
-          "en-US": "Low, High"
-        },
-        "Enables the M60 ERA": {
-          "zh-CN": "启用M60爆反装甲",
-          "en-US": "Enables the M60 ERA"
-        },
-        "Enables/Disables ERA spawning on M60's": {
-          "zh-CN": "启用/禁用M60上爆反装甲的生成",
-          "en-US": "Enables/Disables ERA spawning on M60's"
-        },
-        "Random chance for an M60A1 RISE PASSIVE to spawn with ERA": {
-          "zh-CN": "M60A1 RISE PASSIVE 生成时附带爆反装甲的随机几率",
-          "en-US": "Random chance for an M60A1 RISE PASSIVE to spawn with ERA"
-        },
-        "Random chance for an M60A3 TTS to spawn with ERA": {
-          "zh-CN": "M60A3 TTS 生成时附带爆反装甲的随机几率",
-          "en-US": "Random chance for an M60A3 TTS to spawn with ERA"
         },
         "Enables the BMP-2D, which gives the BMP-2 applique side hull and turret armour.": {
           "zh-CN": "启用BMP-2D，为BMP-2加装车体侧面和炮塔附加装甲。",
           "en-US": "Enables the BMP-2D, which gives the BMP-2 applique side hull and turret armour."
         },
-        "Enables the Leopard 2K (THIS WILL FORCIBLY DISABLE CANADIAN LEOPARD'S 1A4 & UNDERDOGS ENHANCEDS' 1A4 CONVERTS FOR ALL VARIANTS!)": {
-          "zh-CN": "启用豹2K（这将强制禁用加拿大豹MOD的1A4和弱势载具增强模MOD对所有型号的1A4转换！）",
-          "en-US": "Enables the Leopard 2K (THIS WILL FORCIBLY DISABLE CANADIAN LEOPARD'S 1A4 & UNDERDOGS ENHANCEDS' 1A4 CONVERTS FOR ALL VARIANTS!)"
+        "Enables stand-alone T-64AV (vehicle customizer and explicit T64AV spawns); Kontakt-1 ERA is always applied.": {
+          "zh-CN": "启用独立T-64AV（可在载具定制器和显式T-64AV生成点中使用）；固定配备“接触-1”反应装甲。",
+          "en-US": "Enables stand-alone T-64AV (vehicle customizer and explicit T64AV spawns); Kontakt-1 ERA is always applied."
         },
-        "Enables/Disables Leopard 2K1's from spawning": {
-          "zh-CN": "启用/禁用豹2K1的生成",
-          "en-US": "Enables/Disables Leopard 2K1's from spawning"
+        "Stand-alone T-64BV / T-64BV1 (obr.1985 & obr.1988 Agava). Kontakt-1 ERA is always applied.": {
+          "zh-CN": "独立T-64BV / T-64BV1（1985型和1988型Agava热成像仪）；固定配备“接触-1”反应装甲。",
+          "en-US": "Stand-alone T-64BV / T-64BV1 (obr.1985 & obr.1988 Agava). Kontakt-1 ERA is always applied."
         },
-        "Enables/Disables Leopard 2K2's from spawning": {
-          "zh-CN": "启用/禁用豹2K2的生成",
-          "en-US": "Enables/Disables Leopard 2K2's from spawning"
+        "T-64BV / T-64BV1 obr.1985. 3BM32, 3BM26, 3BM42, 3BM46": {
+          "zh-CN": "T-64BV / T-64BV1 1985型。3BM32、3BM26、3BM42、3BM46",
+          "en-US": "T-64BV / T-64BV1 obr.1985. 3BM32, 3BM26, 3BM42, 3BM46"
         },
-        "Enables/Disables Leopard 2K3's from spawning": {
-          "zh-CN": "启用/禁用豹2K3的生成",
-          "en-US": "Enables/Disables Leopard 2K3's from spawning"
+        "T-64BV / T-64BV1 obr.1988. 3BM32, 3BM26, 3BM42, 3BM46": {
+          "zh-CN": "T-64BV / T-64BV1 1988型。3BM32、3BM26、3BM42、3BM46",
+          "en-US": "T-64BV / T-64BV1 obr.1988. 3BM32, 3BM26, 3BM42, 3BM46"
         },
-        "Random chance for a Leopard 1A4 to be converted into a Leopard 2K": {
-          "zh-CN": "豹1A4转换为豹2K的随机几率",
-          "en-US": "Random chance for a Leopard 1A4 to be converted into a Leopard 2K"
+        "Press middle mouse to instantly switch between low and high magnification on the daysight": {
+          "zh-CN": "按中键即可在白光瞄准镜的低倍率和高倍率之间即时切换",
+          "en-US": "Press middle mouse to instantly switch between low and high magnification on the daysight"
         },
-        "Random chance for a Leopard 2K to be converted into a Leopard 2K1 (1984) - Comes with an improved FCS (Thermals) and better 120mm ammunition.": {
-          "zh-CN": "豹2K转换为豹2K1（1984）的随机几率 - 配备改进的火控系统（热成像）和更好的120毫米弹药。",
-          "en-US": "Random chance for a Leopard 2K to be converted into a Leopard 2K1 (1984) - Comes with an improved FCS (Thermals) and better 120mm ammunition."
+        "Enables M60's equipped with ERA and stronger ammunition - standalone, found in the customiser.": {
+          "zh-CN": "启用配备爆反装甲和更强弹药的M60——独立载具，可在载具定制器中找到。",
+          "en-US": "Enables M60's equipped with ERA and stronger ammunition - standalone, found in the customiser."
         },
-        "Random chance for a Leopard 2K1 to be converted into a Leopard 2K2 (1986) - Further FCS improvements, better AP and HEAT for the 120mm, new armour package.": {
-          "zh-CN": "豹2K1转换为豹2K2（1986）的随机几率 - 进一步改进火控系统，120毫米炮配备更好的穿甲弹和破甲弹，新增装甲套件。",
-          "en-US": "Random chance for a Leopard 2K1 to be converted into a Leopard 2K2 (1986) - Further FCS improvements, better AP and HEAT for the 120mm, new armour package."
+        "Applies M833 APFSDS-T to M60 '91 vehicles.": {
+          "zh-CN": "为M60 1991型车辆配备M833 APFSDS-T穿甲弹。",
+          "en-US": "Applies M833 APFSDS-T to M60 '91 vehicles."
         },
-        "Random chance for a Leopard 2K2 to be converted into a Leopard 2K3 (1989) - Massive armour overhaul, EMES-12K FCS + PERI-R12K3 CITV - comes with rotate azimuth, experimental DM43K APFSDS round and DM63 APDS for the roof 20mm.": {
-          "zh-CN": "豹2K2转换为豹2K3（1989）的随机几率 - 大幅装甲改进，配备EMES-12K火控系统 + PERI-R12K3车长独立热像仪 - 带有方位旋转功能，实验型DM43K尾翼稳定脱壳穿甲弹和车顶20毫米机炮用DM63脱壳穿甲弹。",
-          "en-US": "Random chance for a Leopard 2K2 to be converted into a Leopard 2K3 (1989) - Massive armour overhaul, EMES-12K FCS + PERI-R12K3 CITV - comes with rotate azimuth, experimental DM43K APFSDS round and DM63 APDS for the roof 20mm."
+        "Allows M60A3 TTS 1991's to roll M900 instead of M833, changes main gun to M68A1 when successful.": {
+          "zh-CN": "允许M60A3 TTS 1991型随机换装M900代替M833，成功时主炮改为M68A1。",
+          "en-US": "Allows M60A3 TTS 1991's to roll M900 instead of M833, changes main gun to M68A1 when successful."
+        },
+        "Chance for an M60A3 TTS 1991 to receive M900 instead of M833.": {
+          "zh-CN": "M60A3 TTS 1991型换装M900（代替M833）的几率。",
+          "en-US": "Chance for an M60A3 TTS 1991 to receive M900 instead of M833."
+        },
+        "Enables the Leopard 2A4 1988 (Standalone - Found inside the vehicle customiser)": {
+          "zh-CN": "启用豹2A4 1988型（独立载具——可在载具定制器中找到）",
+          "en-US": "Enables the Leopard 2A4 1988 (Standalone - Found inside the vehicle customiser)"
+        },
+        "Enables the Leopard 2A4 (1986) stand-alone (2A3 hull, DM33 - no C-tech).": {
+          "zh-CN": "启用豹2A4(1986)独立载具（2A3车体，DM33弹药——无复合装甲技术）。",
+          "en-US": "Enables the Leopard 2A4 (1986) stand-alone (2A3 hull, DM33 - no C-tech)."
+        },
+        "Enables the NPzK-140 (Standalone - Found inside the vehicle customiser)": {
+          "zh-CN": "启用NPzK-140（独立载具——可在载具定制器中找到）",
+          "en-US": "Enables the NPzK-140 (Standalone - Found inside the vehicle customiser)"
+        },
+        "Enables the Leopard 2K (Standalone - Found inside the vehicle customiser)": {
+          "zh-CN": "启用豹2K（独立载具——可在载具定制器中找到）",
+          "en-US": "Enables the Leopard 2K (Standalone - Found inside the vehicle customiser)"
+        },
+        "Uses olive drab (Made by Illuminati and fcpx!) on Leopard 2KA1/2KA2/2KA3 instead of the standard tricolor camouflage.": {
+          "zh-CN": "豹2KA1/2KA2/2KA3使用橄榄绿涂装（由Illuminati和fcpx制作）代替标准三色迷彩。",
+          "en-US": "Uses olive drab (Made by Illuminati and fcpx!) on Leopard 2KA1/2KA2/2KA3 instead of the standard tricolor camouflage."
+        },
+        "Enables/Disables Leopard 2KA1's from spawning, this will also disable 2KA2's and 2KA3's from spawning.": {
+          "zh-CN": "启用/禁用豹2KA1的生成，同时将禁用2KA2和2KA3的生成。",
+          "en-US": "Enables/Disables Leopard 2KA1's from spawning, this will also disable 2KA2's and 2KA3's from spawning."
+        },
+        "Enables/Disables Leopard 2KA2's from spawning, this will also disable 2KA3's from spawning.": {
+          "zh-CN": "启用/禁用豹2KA2的生成，同时将禁用2KA3的生成。",
+          "en-US": "Enables/Disables Leopard 2KA2's from spawning, this will also disable 2KA3's from spawning."
+        },
+        "Enables/Disables Leopard 2KA3's from spawning": {
+          "zh-CN": "启用/禁用豹2KA3的生成",
+          "en-US": "Enables/Disables Leopard 2KA3's from spawning"
+        },
+        "Random chance for a Leopard 2K to be converted into a Leopard 2KA1 (1983) - Comes with an improved FCS (Thermals) and better 120mm ammunition.": {
+          "zh-CN": "豹2K转换为豹2KA1（1983）的随机几率——配备改进的火控系统（热成像）和更好的120毫米弹药。",
+          "en-US": "Random chance for a Leopard 2K to be converted into a Leopard 2KA1 (1983) - Comes with an improved FCS (Thermals) and better 120mm ammunition."
+        },
+        "Random chance for a Leopard 2KA1 to be converted into a Leopard 2KA2 (1986) - Further FCS improvements, better AP and HEAT for the 120mm, new armour package.": {
+          "zh-CN": "豹2KA1转换为豹2KA2（1986）的随机几率——进一步改进火控系统，120毫米炮配备更好的穿甲弹和破甲弹，新增装甲套件。",
+          "en-US": "Random chance for a Leopard 2KA1 to be converted into a Leopard 2KA2 (1986) - Further FCS improvements, better AP and HEAT for the 120mm, new armour package."
+        },
+        "Random chance for a Leopard 2KA2 to be converted into a Leopard 2KA3 (1989) - Massive armour overhaul, EMES-12K FCS + PERI-R12K3 CITV - comes with rotate azimuth, experimental DM43K APFSDS round and DM63 APDS for the roof 20mm.": {
+          "zh-CN": "豹2KA2转换为豹2KA3（1989）的随机几率——大幅装甲改进，配备EMES-12K火控系统 + PERI-R12K3车长独立热像仪——带有方位旋转功能，实验型DM43K尾翼稳定脱壳穿甲弹和车顶20毫米机炮用DM63脱壳穿甲弹。",
+          "en-US": "Random chance for a Leopard 2KA2 to be converted into a Leopard 2KA3 (1989) - Massive armour overhaul, EMES-12K FCS + PERI-R12K3 CITV - comes with rotate azimuth, experimental DM43K APFSDS round and DM63 APDS for the roof 20mm."
+        },
+        "When true, standalone vehicles listed in the Fail-Rate catalog may spawn as a different vehicle (downgrades / upgrades).": {
+          "zh-CN": "为真时，失败率目录中列出的独立载具可能以不同载具（降级/升级）生成。",
+          "en-US": "When true, standalone vehicles listed in the Fail-Rate catalog may spawn as a different vehicle (downgrades / upgrades)."
+        },
+        "Writes a MelonLoader message when FRS changes a unit prefab at spawn.": {
+          "zh-CN": "FRS在生成时更改单位预制体时写入一条MelonLoader日志。",
+          "en-US": "Writes a MelonLoader message when FRS changes a unit prefab at spawn."
+        },
+        "After a swap, roll again on the new vehicle type (e.g. NPzK-140 -> 2A4 '88 -> 2A4 '86). Platoon guarantees only apply on the first hop. Off = one roll per spawn.": {
+          "zh-CN": "替换后，对新载具类型再次掷骰（例如 NPzK-140 → 2A4 '88 → 2A4 '86）。排保底仅对第一跳生效。关闭 = 每次生成只掷骰一次。",
+          "en-US": "After a swap, roll again on the new vehicle type (e.g. NPzK-140 -> 2A4 '88 -> 2A4 '86). Platoon guarantees only apply on the first hop. Off = one roll per spawn."
+        },
+        "NPzK-140: Chance NPzK-140 spawns as Leopard 2A4 (1988) instead. Value is 0-100 (percent chance after platoon guarantees are used).": {
+          "zh-CN": "NPzK-140：NPzK-140改为生成豹2A4（1988）的几率。取值0-100（排保底用尽后的百分比几率）。",
+          "en-US": "NPzK-140: Chance NPzK-140 spawns as Leopard 2A4 (1988) instead. Value is 0-100 (percent chance after platoon guarantees are used)."
+        },
+        "How many NPzK-140 platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls.": {
+          "zh-CN": "NPzK-140排中（按编队顺序，排长优先）在掷骰前必定以该类型生成的成员数量。0 = 全员掷骰。",
+          "en-US": "How many NPzK-140 platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls."
+        },
+        "Leopard 2A4 (1988): Chance Leopard 2A4 (1988) spawns as Leopard 2A4 (1986) instead (no C-tech). Value is 0-100 (percent chance after platoon guarantees are used).": {
+          "zh-CN": "豹2A4(1988)：豹2A4(1988)改为生成豹2A4(1986)（无复合装甲技术）的几率。取值0-100（排保底用尽后的百分比几率）。",
+          "en-US": "Leopard 2A4 (1988): Chance Leopard 2A4 (1988) spawns as Leopard 2A4 (1986) instead (no C-tech). Value is 0-100 (percent chance after platoon guarantees are used)."
+        },
+        "How many Leopard 2A4 (1988) platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls.": {
+          "zh-CN": "豹2A4(1988)排中（按编队顺序，排长优先）在掷骰前必定以该类型生成的成员数量。0 = 全员掷骰。",
+          "en-US": "How many Leopard 2A4 (1988) platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls."
+        },
+        "Leopard 2A4 (1986): Chance Leopard 2A4 (1986) spawns as a Leopard 2A3 instead. Value is 0-100 (percent chance after platoon guarantees are used).": {
+          "zh-CN": "豹2A4(1986)：豹2A4(1986)改为生成豹2A3的几率。取值0-100（排保底用尽后的百分比几率）。",
+          "en-US": "Leopard 2A4 (1986): Chance Leopard 2A4 (1986) spawns as a Leopard 2A3 instead. Value is 0-100 (percent chance after platoon guarantees are used)."
+        },
+        "How many Leopard 2A4 (1986) platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls.": {
+          "zh-CN": "豹2A4(1986)排中（按编队顺序，排长优先）在掷骰前必定以该类型生成的成员数量。0 = 全员掷骰。",
+          "en-US": "How many Leopard 2A4 (1986) platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls."
+        },
+        "Leopard 2K: Chance that Leopard 2K's spawn as Leopard 1A4/1A3A3 stand-ins. Value is 0-100 (percent chance after platoon guarantees are used).": {
+          "zh-CN": "豹2K：豹2K改为生成豹1A4/1A3A3替代车的几率。取值0-100（排保底用尽后的百分比几率）。",
+          "en-US": "Leopard 2K: Chance that Leopard 2K's spawn as Leopard 1A4/1A3A3 stand-ins. Value is 0-100 (percent chance after platoon guarantees are used)."
+        },
+        "How many Leopard 2K platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls.": {
+          "zh-CN": "豹2K排中（按编队顺序，排长优先）在掷骰前必定以该类型生成的成员数量。0 = 全员掷骰。",
+          "en-US": "How many Leopard 2K platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls."
+        },
+        "T-64BV 1988: Chance T-64BV obr.1988 spawns as obr.1985 (no Agava) instead. Value is 0-100 (percent chance after platoon guarantees are used).": {
+          "zh-CN": "T-64BV 1988：T-64BV 1988型改为生成1985型（无Agava热成像仪）的几率。取值0-100（排保底用尽后的百分比几率）。",
+          "en-US": "T-64BV 1988: Chance T-64BV obr.1988 spawns as obr.1985 (no Agava) instead. Value is 0-100 (percent chance after platoon guarantees are used)."
+        },
+        "How many T-64BV 1988 platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls.": {
+          "zh-CN": "T-64BV 1988排中（按编队顺序，排长优先）在掷骰前必定以该类型生成的成员数量。0 = 全员掷骰。",
+          "en-US": "How many T-64BV 1988 platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls."
+        },
+        "T-64BV1 1988: Chance T-64BV1 obr.1988 spawns as obr.1985 (no Agava) instead. Value is 0-100 (percent chance after platoon guarantees are used).": {
+          "zh-CN": "T-64BV1 1988：T-64BV1 1988型改为生成1985型（无Agava热成像仪）的几率。取值0-100（排保底用尽后的百分比几率）。",
+          "en-US": "T-64BV1 1988: Chance T-64BV1 obr.1988 spawns as obr.1985 (no Agava) instead. Value is 0-100 (percent chance after platoon guarantees are used)."
+        },
+        "How many T-64BV1 1988 platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls.": {
+          "zh-CN": "T-64BV1 1988排中（按编队顺序，排长优先）在掷骰前必定以该类型生成的成员数量。0 = 全员掷骰。",
+          "en-US": "How many T-64BV1 1988 platoon members (formation order, leader first) always spawn as this type before fail-rate rolls. 0 = every member rolls."
         }
       },
       "multiplechoice": {
+        "Random AP Round Pool (T-64AV)": [
+          "3BM26",
+          "3BM32",
+          "3BM42",
+          "3BM46"
+        ],
         "Random AP Round Pool (T-64BV)": [
+          "3BM26",
+          "3BM32",
+          "3BM42",
+          "3BM46"
+        ],
+        "Random AP Round Pool (T-64BV 1988)": [
           "3BM26",
           "3BM32",
           "3BM42",
@@ -5849,15 +6044,20 @@
           "3BM42",
           "3BM46"
         ],
+        "AP Round (T-64BV 1988)": [
+          "3BM32",
+          "3BM26",
+          "3BM42",
+          "3BM46"
+        ],
         "HEAT Round (T-64AV)": [
           "3BK18M"
         ],
         "HEAT Round (T-64BV)": [
           "3BK18M"
         ],
-        "Thermals Quality (T-64BV & T-64BV1)": [
-          "Low",
-          "High"
+        "HEAT Round (T-64BV 1988)": [
+          "3BK18M"
         ]
       }
     },
