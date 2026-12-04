@@ -2917,7 +2917,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/Puma/releases/latest",
     "TargetFileNameKeyword": "Full.zip",
@@ -2945,7 +2945,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/Leopard2A7HU/releases/latest",
     "TargetFileNameKeyword": "Full.zip",
@@ -2960,8 +2960,8 @@
   {
     "Id": "BMPT72",
     "Name": {
-      "en-US": "BMPT-72 Terminator",
-      "zh-CN": "BMPT-72 终结者"
+      "en-US": "BMPT-72",
+      "zh-CN": "BMPT-72"
     },
     "Author": "AIM",
     "Description": {
@@ -2975,7 +2975,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/BMPT-72/releases/latest",
     "TargetFileNameKeyword": "GHPC-BMPT72-",
