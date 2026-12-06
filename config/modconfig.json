@@ -1,5 +1,31 @@
 [
   {
+    "Id": "AH64E",
+    "Name": {
+      "en-US": "AH-64E",
+      "zh-CN": "AH-64E 阿帕奇"
+    },
+    "Author": "AIM",
+    "Description": {
+      "en-US": "Adds a playable AH-64E helicopter to local single-player missions and supported training ranges. Includes both loadout models and textures. Requires MelonLoader. If upgrading from v0.3.70 or older, first move GhpcHeliMouse.dll out of Bin/Mods, but keep the GhpcHeliMouse asset folder.",
+      "zh-CN": "在本地单人任务和支持的靶场中加入可驾驶的 AH-64E 阿帕奇直升机，完整包含两种挂载的模型和贴图。需要 MelonLoader。从 v0.3.70 或更早版本升级时，请先将 GhpcHeliMouse.dll 移出 Bin/Mods，保留 GhpcHeliMouse 资源文件夹。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/AIM928/GHPC-AH-64E/releases/latest",
+    "TargetFileNameKeyword": "GHPC-AH-64E-v0.3.71.zip",
+    "MainBinaryFileName": "AH-64E.dll",
+    "ConfigSectionName": "GhpcHeliMouse",
+    "InstallMethod": "DirectRelease"
+  },
+  {
     "Id": "GHPCCO",
     "Name": {
       "en-US": "GHPC Combat Overhaul",
