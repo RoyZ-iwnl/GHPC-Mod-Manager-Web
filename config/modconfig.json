@@ -3037,5 +3037,33 @@
     "InstallMethod": "DirectRelease",
     "Requirements": [],
     "Conflicts": []
+  },
+  {
+    "Id": "ArieteC1",
+    "Name": {
+      "en-US": "Ariete C1 PSO",
+      "zh-CN": "公羊 C1 PSO"
+    },
+    "Author": "芝士大嘴蛙",
+    "Description": {
+      "en-US": "Adds the Ariete C1 PSO as a standalone playable vehicle for the tank range and custom missions, with X-ray interiors, composite armor, custom gunner and commander sights, and working tracks and suspension. Model and texture assets from War Thunder (Gaijin Entertainment), adapted for GHPC by DDDDWWWWDZW.",
+      "zh-CN": "新增独立可驾驶载具公羊 C1 PSO，可在坦克靶场和自定义任务中使用，包含 X 光内构、复合装甲、炮手瞄具、车长周视仪以及独立履带和悬挂。模型和贴图素材源自 Gaijin Entertainment 的《战争雷霆》，GHPC 适配由 DDDDWWWWDZW 完成。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/Ariete_C1_pso_mod_for_-GHPC-/releases/latest",
+    "TargetFileNameKeyword": "ArieteC1-",
+    "MainBinaryFileName": "ArieteC1.dll",
+    "ConfigSectionName": "ArieteC1",
+    "InstallMethod": "DirectRelease",
+    "Requirements": [],
+    "Conflicts": []
   }
 ]
