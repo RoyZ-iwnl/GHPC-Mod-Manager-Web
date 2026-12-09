@@ -6,9 +6,11 @@
 let currentLang = 'zh';
 let currentTheme = 'dark';
 let allMods = [];
+let allModsRaw = [];
 let activeTags = new Set();
 let searchQuery = '';
-let tagColorMap = {}; // tagKey → { bg, fg }
+let tagColorMap = {};
+let modI18n = null; // loaded once from mod_i18n.json
 
 // ---- Tag color palettes per theme (bg, fg) ----
 const TAG_PALETTES_BY_THEME = {
@@ -41,9 +43,21 @@ document.addEventListener('DOMContentLoaded', function () {
   initLang();
   initDetailModal();
   loadMods();
+  loadModI18n();
   initAnnouncement();
   initModal();
 });
+
+// Load mod_i18n.json once (for config preview in detail modal)
+async function loadModI18n() {
+  try {
+    const res = await fetch('/config/mod_i18n.json');
+    if (!res.ok) return;
+    modI18n = await res.json();
+  } catch (e) {
+    // Config preview simply stays hidden if the file can't be fetched
+  }
+}
 
 // ============================================
 // THEME
@@ -794,6 +808,143 @@ function renderDetailPage(mod) {
     document.getElementById('detailConflicts'),
     'conflict'
   );
+
+  // Config options preview (from mod_i18n.json)
+  renderConfigPreview(mod);
+}
+
+function renderConfigPreview(mod) {
+  const card = document.getElementById('detailConfigCard');
+  const list = document.getElementById('detailConfigList');
+  const toggleBtn = document.getElementById('detailConfigToggle');
+  const arrow = toggleBtn ? toggleBtn.querySelector('.config-toggle-arrow') : null;
+  if (!card || !list) return;
+
+  // Need both a ConfigSectionName and loaded i18n data
+  if (!mod.ConfigSectionName || !modI18n) {
+    card.hidden = true;
+    return;
+  }
+
+  // Find the i18n entry — first try mod.Id, then ConfigSectionName
+  const entry = modI18n.ModConfigs && (
+    modI18n.ModConfigs[mod.Id] ||
+    Object.values(modI18n.ModConfigs).find(e => e.ModId === mod.ConfigSectionName)
+  );
+
+  if (!entry) {
+    card.hidden = true;
+    return;
+  }
+
+  const lang = currentLang;
+  const labels = entry.ConfigLabels || {};
+  const comments = entry.ConfigComments || {};
+  const single = entry.singlechoice || {};
+  const multi = entry.multiplechoice || {};
+
+  // Build a lookup: configKey → choices array
+  // singlechoice keys may be "Key1,Key2" (multiple keys share same choices)
+  const choicesMap = {}; // configKey → { type, values[] }
+  for (const [rawKey, values] of Object.entries(single)) {
+    rawKey.split(',').map(k => k.trim()).forEach(k => {
+      choicesMap[k] = { type: 'single', values };
+    });
+  }
+  for (const [rawKey, values] of Object.entries(multi)) {
+    rawKey.split(',').map(k => k.trim()).forEach(k => {
+      choicesMap[k] = { type: 'multi', values };
+    });
+  }
+
+  if (!Object.keys(labels).length) {
+    card.hidden = true;
+    return;
+  }
+
+  list.innerHTML = '';
+
+  for (const [key, nameObj] of Object.entries(labels)) {
+    const zh = (nameObj && nameObj['zh-CN']) || key;
+    const en = (nameObj && nameObj['en-US']) || key;
+
+    // Find matching comment (comments keyed by comment text, not config key)
+    // The ConfigComments map is comment-text → translation; we can't directly link
+    // to a config key. The best we can do is show comment if key appears anywhere
+    // We'll skip per-key comment matching and just list them separately at the top.
+
+    const item = document.createElement('div');
+    item.className = 'config-item';
+
+    const header = document.createElement('div');
+    header.className = 'config-item-header';
+
+    const nameEl = document.createElement('div');
+    nameEl.className = 'config-item-name';
+
+    const zhEl = document.createElement('span');
+    zhEl.className = 'config-item-zh';
+    zhEl.textContent = lang === 'zh' ? zh : en;
+
+    const enEl = document.createElement('span');
+    enEl.className = 'config-item-en';
+    enEl.textContent = lang === 'zh' ? en : zh;
+
+    nameEl.appendChild(zhEl);
+    nameEl.appendChild(enEl);
+    header.appendChild(nameEl);
+    item.appendChild(header);
+
+    // Choices
+    const choices = choicesMap[key];
+    if (choices && choices.values && choices.values.length) {
+      const choicesEl = document.createElement('div');
+      choicesEl.className = 'config-item-choices';
+      choices.values.forEach(val => {
+        const badge = document.createElement('span');
+        badge.className = 'config-choice-badge';
+        badge.textContent = val;
+        choicesEl.appendChild(badge);
+      });
+      item.appendChild(choicesEl);
+    }
+
+    list.appendChild(item);
+  }
+
+  card.hidden = false;
+
+  // Update toggle btn label to reflect current state (collapsed by default)
+  if (toggleBtn) {
+    list.hidden = true;
+    if (arrow) arrow.classList.remove('is-open');
+    toggleBtn.dataset.zh = '展开 (' + Object.keys(labels).length + ')';
+    toggleBtn.dataset.en = 'Expand (' + Object.keys(labels).length + ')';
+    toggleBtn.querySelector('span[data-zh]').textContent =
+      lang === 'zh' ? toggleBtn.dataset.zh : toggleBtn.dataset.en;
+
+    // Remove old listener, add fresh one
+    const newBtn = toggleBtn.cloneNode(true);
+    toggleBtn.parentNode.replaceChild(newBtn, toggleBtn);
+    newBtn.addEventListener('click', function () {
+      const isOpen = !list.hidden;
+      list.hidden = isOpen;
+      const arr = newBtn.querySelector('.config-toggle-arrow');
+      if (arr) arr.classList.toggle('is-open', !isOpen);
+      const label = newBtn.querySelector('span[data-zh]');
+      if (label) {
+        const count = Object.keys(labels).length;
+        if (isOpen) {
+          label.dataset.zh = '展开 (' + count + ')';
+          label.dataset.en = 'Expand (' + count + ')';
+        } else {
+          label.dataset.zh = '收起';
+          label.dataset.en = 'Collapse';
+        }
+        label.textContent = currentLang === 'zh' ? label.dataset.zh : label.dataset.en;
+      }
+    });
+  }
 }
 
 function isDelisted(modId) {
@@ -801,9 +952,6 @@ function isDelisted(modId) {
   // Also count IDs that appear only in the raw full list (need to check all mods including delisted)
   return m ? !!m.Delisted : false;
 }
-
-// allModsRaw includes delisted — set after fetch
-let allModsRaw = [];
 
 function renderRelatedList(ids, cardEl, listEl, type) {
   if (!ids || !ids.length) {
