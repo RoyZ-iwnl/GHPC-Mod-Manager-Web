@@ -973,7 +973,14 @@ a:hover { color: var(--accent-hover); }
 /* Config modal */
 .config-panel { width: min(640px, calc(100vw - 32px)); }
 
-.config-modal-body { display: flex; flex-direction: column; gap: var(--space-8); }
+.config-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  overflow-y: auto;
+  flex: 1;
+  padding: var(--space-20) var(--space-24);
+}
 
 .config-item {
   border: 1px solid var(--border);
