@@ -39,6 +39,7 @@ function hashTagKey(key) {
 document.addEventListener('DOMContentLoaded', function () {
   initTheme();
   initLang();
+  initRouter();
   loadMods();
   initAnnouncement();
   initModal();
@@ -123,6 +124,13 @@ function initLang() {
     updateSearchPlaceholder();
     // Update modal title
     updateI18nNodes(document.querySelector('#announceModal'));
+    // If on detail page, re-render it
+    const hash = window.location.hash;
+    if (hash.startsWith('#mod/')) {
+      const modId = decodeURIComponent(hash.slice(5));
+      const mod = allMods.find(m => m.Id === modId);
+      if (mod) renderDetailPage(mod);
+    }
   });
 }
 
@@ -201,6 +209,7 @@ async function loadMods() {
   renderModCards();
   updateSearchPlaceholder();
   initSearch();
+  checkPendingRoute();
 }
 
 // ---- Tag chips ----
@@ -334,6 +343,7 @@ function renderModCards() {
 function buildModCard(mod) {
   const card = document.createElement('div');
   card.className = 'mod-card';
+  card.style.cursor = 'pointer';
   const tagKeys = mod.Tags ? Object.keys(mod.Tags) : [];
   card.dataset.tags = JSON.stringify(tagKeys);
 
@@ -358,11 +368,15 @@ function buildModCard(mod) {
   const header = document.createElement('div');
   header.className = 'mod-card-header';
 
-  const nameEl = document.createElement('div');
+  // Name as a link to detail
+  const nameEl = document.createElement('a');
   nameEl.className = 'mod-name';
+  nameEl.href = '#mod/' + encodeURIComponent(mod.Id);
   nameEl.textContent = name;
   nameEl.dataset.nameZh = nameZh;
   nameEl.dataset.nameEn = nameEn;
+  nameEl.style.color = 'inherit';
+  nameEl.addEventListener('click', e => e.stopPropagation());
   header.appendChild(nameEl);
 
   if (latestVer) {
@@ -454,6 +468,13 @@ function buildModCard(mod) {
   }
 
   card.appendChild(actions);
+
+  // Whole card click → detail page
+  card.addEventListener('click', function (e) {
+    if (e.target.closest('a, button')) return; // let inner links work
+    window.location.hash = '#mod/' + encodeURIComponent(mod.Id);
+  });
+
   return card;
 }
 
@@ -603,6 +624,243 @@ function initModal() {
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && !modal.hidden) closeAnnouncement();
   });
+}
+
+// ============================================
+// ROUTING — hash-based SPA navigation
+// ============================================
+
+function initRouter() {
+  window.addEventListener('hashchange', handleRoute);
+  handleRoute();
+  document.getElementById('detailBack').addEventListener('click', function () {
+    window.location.hash = '';
+  });
+}
+
+function handleRoute() {
+  const hash = window.location.hash; // e.g. #mod/PactIL
+  if (hash.startsWith('#mod/')) {
+    const modId = decodeURIComponent(hash.slice(5));
+    if (allMods.length) {
+      showDetail(modId);
+    } else {
+      // Mods not loaded yet — wait for them
+      pendingDetailId = modId;
+    }
+  } else {
+    showHome();
+  }
+}
+
+let pendingDetailId = null;
+
+// Called by loadMods() after allMods is populated
+function checkPendingRoute() {
+  if (pendingDetailId) {
+    const id = pendingDetailId;
+    pendingDetailId = null;
+    showDetail(id);
+  }
+}
+
+function showHome() {
+  document.getElementById('homeView').hidden = false;
+  document.getElementById('detailView').hidden = true;
+  updateI18nNodes(document.getElementById('homeView'));
+  updateTitle(currentLang);
+}
+
+function showDetail(modId) {
+  const mod = allMods.find(m => m.Id === modId);
+  if (!mod) {
+    // Unknown id — go home
+    window.location.hash = '';
+    return;
+  }
+
+  document.getElementById('homeView').hidden = true;
+  document.getElementById('detailView').hidden = false;
+  renderDetailPage(mod);
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  // Re-apply i18n to the newly visible section
+  updateI18nNodes(document.getElementById('detailView'));
+}
+
+// ============================================
+// DETAIL PAGE RENDERING
+// ============================================
+
+function renderDetailPage(mod) {
+  const lang = currentLang;
+  const nameZh = (mod.Name && mod.Name['zh-CN']) || mod.Id;
+  const nameEn = (mod.Name && mod.Name['en-US']) || mod.Id;
+  const descZh = (mod.Description && mod.Description['zh-CN']) || '';
+  const descEn = (mod.Description && mod.Description['en-US']) || '';
+
+  // Title
+  const titleEl = document.getElementById('detailTitle');
+  titleEl.textContent = lang === 'zh' ? nameZh : nameEn;
+  titleEl.dataset.nameZh = nameZh;
+  titleEl.dataset.nameEn = nameEn;
+
+  // Author
+  const authEl = document.getElementById('detailAuthor');
+  authEl.textContent = mod.Author ? 'by ' + mod.Author : '';
+
+  // Badges: tags
+  const badgesEl = document.getElementById('detailBadges');
+  badgesEl.innerHTML = '';
+  if (mod.Tags) {
+    Object.entries(mod.Tags).forEach(([key, names]) => {
+      const idx = hashTagKey(key);
+      const colors = getComputedTagColors(idx);
+      const b = document.createElement('span');
+      b.className = 'detail-badge detail-badge--tag';
+      b.style.background = colors.bg;
+      b.style.color = colors.fg;
+      b.dataset.tagKey = key;
+      b.dataset.nameZh = (names && names['zh-CN']) || key;
+      b.dataset.nameEn = (names && names['en-US']) || key;
+      b.textContent = lang === 'zh' ? b.dataset.nameZh : b.dataset.nameEn;
+      badgesEl.appendChild(b);
+    });
+  }
+
+  // Description
+  const descEl = document.getElementById('detailDesc');
+  const desc = lang === 'zh' ? descZh : descEn;
+  descEl.textContent = desc || (lang === 'zh' ? '暂无描述' : 'No description available.');
+  descEl.dataset.descZh = descZh;
+  descEl.dataset.descEn = descEn;
+
+  // Tags card (reuse badge nodes)
+  const tagsCard = document.getElementById('detailTagsCard');
+  const tagsEl = document.getElementById('detailTags');
+  if (mod.Tags && Object.keys(mod.Tags).length) {
+    tagsEl.innerHTML = badgesEl.innerHTML;
+    tagsCard.hidden = false;
+  } else {
+    tagsCard.hidden = true;
+  }
+
+  // Versions
+  const versCard = document.getElementById('detailVersionsCard');
+  const versEl = document.getElementById('detailVersions');
+  if (mod.SupportedGameVersions && mod.SupportedGameVersions.length) {
+    versEl.innerHTML = '';
+    mod.SupportedGameVersions.forEach(v => {
+      const badge = document.createElement('span');
+      badge.className = 'detail-badge';
+      badge.style.borderColor = 'var(--accent)';
+      badge.style.color = 'var(--accent)';
+      badge.textContent = v;
+      versEl.appendChild(badge);
+    });
+    versCard.hidden = false;
+  } else {
+    versCard.hidden = true;
+  }
+
+  // Actions: main file, config
+  const fileCode = document.getElementById('detailFileCode');
+  fileCode.textContent = mod.MainBinaryFileName || '—';
+  document.getElementById('detailMainFile').hidden = !mod.MainBinaryFileName;
+
+  const configState = document.getElementById('detailConfigState');
+  if (mod.ConfigSectionName) {
+    configState.dataset.zh = '有配置文件 [' + mod.ConfigSectionName + ']';
+    configState.dataset.en = 'Has config [' + mod.ConfigSectionName + ']';
+    configState.textContent = lang === 'zh' ? configState.dataset.zh : configState.dataset.en;
+  } else {
+    configState.dataset.zh = '无';
+    configState.dataset.en = 'None';
+    configState.textContent = lang === 'zh' ? '无' : 'None';
+  }
+
+  // Install button
+  const installBtn = document.getElementById('detailInstall');
+  installBtn.href = 'ghpcmm://mod/install/' + encodeURIComponent(mod.Id);
+  installBtn.dataset.modId = mod.Id;
+  installBtn.dataset.zh = '⬇ 安装';
+  installBtn.dataset.en = '⬇ Install';
+  installBtn.textContent = lang === 'zh' ? '⬇ 安装' : '⬇ Install';
+  installBtn.onclick = handleProtocolClick;
+
+  // GitHub button
+  const ghBtn = document.getElementById('detailGithub');
+  const ghUrl = repoUrl(mod.ReleaseUrl || '');
+  if (ghUrl) {
+    ghBtn.href = ghUrl;
+    ghBtn.hidden = false;
+  } else {
+    ghBtn.hidden = true;
+  }
+
+  // Dependencies
+  renderRelatedList(
+    mod.Requirements || [],
+    document.getElementById('detailDepsCard'),
+    document.getElementById('detailDeps'),
+    'dep'
+  );
+
+  // Conflicts
+  renderRelatedList(
+    mod.Conflicts || [],
+    document.getElementById('detailConflictsCard'),
+    document.getElementById('detailConflicts'),
+    'conflict'
+  );
+
+  // Browser title
+  document.title = (lang === 'zh' ? nameZh : nameEn) + ' — GHPC Mod Manager';
+}
+
+function renderRelatedList(ids, cardEl, listEl, type) {
+  if (!ids || !ids.length) {
+    cardEl.hidden = true;
+    return;
+  }
+
+  listEl.innerHTML = '';
+  ids.forEach(id => {
+    const related = allMods.find(m => m.Id === id);
+    const isDelisted = related && related.Delisted;
+    const nameZh = related ? ((related.Name && related.Name['zh-CN']) || id) : id;
+    const nameEn = related ? ((related.Name && related.Name['en-US']) || id) : id;
+    const displayName = currentLang === 'zh' ? nameZh : nameEn;
+
+    const item = document.createElement('div');
+    item.className = 'related-item' + (isDelisted ? ' is-delisted' : '');
+
+    const link = document.createElement('a');
+    link.href = '#mod/' + encodeURIComponent(id);
+    link.textContent = displayName;
+    link.dataset.nameZh = nameZh;
+    link.dataset.nameEn = nameEn;
+    item.appendChild(link);
+
+    if (isDelisted) {
+      const badge = document.createElement('span');
+      badge.className = 'related-badge related-badge--delisted';
+      badge.dataset.zh = '已下架';
+      badge.dataset.en = 'Delisted';
+      badge.textContent = currentLang === 'zh' ? '已下架' : 'Delisted';
+      item.appendChild(badge);
+    } else if (!related) {
+      const badge = document.createElement('span');
+      badge.className = 'related-badge related-badge--' + type;
+      badge.dataset.zh = '未在列表中';
+      badge.dataset.en = 'Not listed';
+      badge.textContent = currentLang === 'zh' ? '未在列表中' : 'Not listed';
+      item.appendChild(badge);
+    }
+
+    listEl.appendChild(item);
+  });
+
+  cardEl.hidden = false;
 }
 
 // ============================================
