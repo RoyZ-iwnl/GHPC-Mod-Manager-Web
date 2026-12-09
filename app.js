@@ -617,6 +617,18 @@ async function openAnnouncement() {
       </a></p>`;
   }
 
+  // Fix in-modal anchor links: intercept #fragment clicks and scroll within modal body
+  body.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      const targetId = this.getAttribute('href').slice(1);
+      const target = body.querySelector('#' + CSS.escape(targetId));
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
   // Focus the close button
   const closeBtn = modal.querySelector('.modal-close');
   if (closeBtn) closeBtn.focus();
