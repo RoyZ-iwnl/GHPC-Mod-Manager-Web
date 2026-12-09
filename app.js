@@ -39,7 +39,7 @@ function hashTagKey(key) {
 document.addEventListener('DOMContentLoaded', function () {
   initTheme();
   initLang();
-  initRouter();
+  initDetailModal();
   loadMods();
   initAnnouncement();
   initModal();
@@ -124,12 +124,18 @@ function initLang() {
     updateSearchPlaceholder();
     // Update modal title
     updateI18nNodes(document.querySelector('#announceModal'));
-    // If on detail page, re-render it
-    const hash = window.location.hash;
-    if (hash.startsWith('#mod/')) {
-      const modId = decodeURIComponent(hash.slice(5));
-      const mod = allMods.find(m => m.Id === modId);
-      if (mod) renderDetailPage(mod);
+    // If detail modal is open, re-render it
+    const detailModal = document.getElementById('detailModal');
+    if (detailModal && !detailModal.hidden) {
+      const titleEl = document.getElementById('detailTitle');
+      if (titleEl && titleEl.dataset.nameZh) {
+        // Find mod by name match — stored modId would be cleaner; use dataset
+        const modId = document.getElementById('detailInstall')?.dataset.modId;
+        if (modId) {
+          const mod = allMods.find(m => m.Id === modId);
+          if (mod) renderDetailPage(mod);
+        }
+      }
     }
   });
 }
@@ -199,6 +205,7 @@ async function loadMods() {
     if (!res.ok) throw new Error('HTTP ' + res.status);
     const data = await res.json();
     allMods = data.filter(m => !m.Delisted);
+    allModsRaw = data; // keep full list for dep/conflict name lookup
   } catch (e) {
     grid.innerHTML = `<p style="color:var(--text-muted);text-align:center;grid-column:1/-1;padding:40px 0">
       ${currentLang === 'zh' ? '无法加载模组列表，请刷新重试' : 'Failed to load mod list, please refresh'}</p>`;
@@ -209,7 +216,6 @@ async function loadMods() {
   renderModCards();
   updateSearchPlaceholder();
   initSearch();
-  checkPendingRoute();
 }
 
 // ---- Tag chips ----
@@ -368,15 +374,14 @@ function buildModCard(mod) {
   const header = document.createElement('div');
   header.className = 'mod-card-header';
 
-  // Name as a link to detail
-  const nameEl = document.createElement('a');
+  // Name as a button to open detail modal
+  const nameEl = document.createElement('button');
   nameEl.className = 'mod-name';
-  nameEl.href = '#mod/' + encodeURIComponent(mod.Id);
+  nameEl.type = 'button';
   nameEl.textContent = name;
   nameEl.dataset.nameZh = nameZh;
   nameEl.dataset.nameEn = nameEn;
-  nameEl.style.color = 'inherit';
-  nameEl.addEventListener('click', e => e.stopPropagation());
+  nameEl.addEventListener('click', e => { e.stopPropagation(); openDetailModal(mod.Id); });
   header.appendChild(nameEl);
 
   if (latestVer) {
@@ -469,10 +474,10 @@ function buildModCard(mod) {
 
   card.appendChild(actions);
 
-  // Whole card click → detail page
+  // Whole card click → detail modal
   card.addEventListener('click', function (e) {
-    if (e.target.closest('a, button')) return; // let inner links work
-    window.location.hash = '#mod/' + encodeURIComponent(mod.Id);
+    if (e.target.closest('a[target="_blank"], button')) return; // let install/github buttons work
+    openDetailModal(mod.Id);
   });
 
   return card;
@@ -627,64 +632,46 @@ function initModal() {
 }
 
 // ============================================
-// ROUTING — hash-based SPA navigation
+// MOD DETAIL MODAL
 // ============================================
 
-function initRouter() {
-  window.addEventListener('hashchange', handleRoute);
-  handleRoute();
-  document.getElementById('detailBack').addEventListener('click', function () {
-    window.location.hash = '';
+function initDetailModal() {
+  const modal = document.getElementById('detailModal');
+  if (!modal) return;
+
+  // Close via backdrop or ×
+  modal.addEventListener('click', function (e) {
+    if (e.target.hasAttribute('data-close')) closeDetailModal();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !modal.hidden) closeDetailModal();
   });
 }
 
-function handleRoute() {
-  const hash = window.location.hash; // e.g. #mod/PactIL
-  if (hash.startsWith('#mod/')) {
-    const modId = decodeURIComponent(hash.slice(5));
-    if (allMods.length) {
-      showDetail(modId);
-    } else {
-      // Mods not loaded yet — wait for them
-      pendingDetailId = modId;
-    }
-  } else {
-    showHome();
-  }
-}
-
-let pendingDetailId = null;
-
-// Called by loadMods() after allMods is populated
-function checkPendingRoute() {
-  if (pendingDetailId) {
-    const id = pendingDetailId;
-    pendingDetailId = null;
-    showDetail(id);
-  }
-}
-
-function showHome() {
-  document.getElementById('homeView').hidden = false;
-  document.getElementById('detailView').hidden = true;
-  updateI18nNodes(document.getElementById('homeView'));
-  updateTitle(currentLang);
-}
-
-function showDetail(modId) {
+function openDetailModal(modId) {
   const mod = allMods.find(m => m.Id === modId);
-  if (!mod) {
-    // Unknown id — go home
-    window.location.hash = '';
-    return;
-  }
+  if (!mod) return;
 
-  document.getElementById('homeView').hidden = true;
-  document.getElementById('detailView').hidden = false;
   renderDetailPage(mod);
-  window.scrollTo({ top: 0, behavior: 'instant' });
-  // Re-apply i18n to the newly visible section
-  updateI18nNodes(document.getElementById('detailView'));
+
+  const modal = document.getElementById('detailModal');
+  modal.hidden = false;
+  document.body.style.overflow = 'hidden';
+
+  // Reset scroll inside modal body
+  const body = modal.querySelector('.detail-body');
+  if (body) body.scrollTop = 0;
+
+  // Focus close button
+  const closeBtn = modal.querySelector('.modal-close');
+  if (closeBtn) closeBtn.focus();
+}
+
+function closeDetailModal() {
+  const modal = document.getElementById('detailModal');
+  if (modal) modal.hidden = true;
+  document.body.style.overflow = '';
 }
 
 // ============================================
@@ -716,7 +703,7 @@ function renderDetailPage(mod) {
       const idx = hashTagKey(key);
       const colors = getComputedTagColors(idx);
       const b = document.createElement('span');
-      b.className = 'detail-badge detail-badge--tag';
+      b.className = 'detail-badge';
       b.style.background = colors.bg;
       b.style.color = colors.fg;
       b.dataset.tagKey = key;
@@ -734,7 +721,7 @@ function renderDetailPage(mod) {
   descEl.dataset.descZh = descZh;
   descEl.dataset.descEn = descEn;
 
-  // Tags card (reuse badge nodes)
+  // Tags card
   const tagsCard = document.getElementById('detailTagsCard');
   const tagsEl = document.getElementById('detailTags');
   if (mod.Tags && Object.keys(mod.Tags).length) {
@@ -754,6 +741,7 @@ function renderDetailPage(mod) {
       badge.className = 'detail-badge';
       badge.style.borderColor = 'var(--accent)';
       badge.style.color = 'var(--accent)';
+      badge.style.background = 'var(--accent-glow)';
       badge.textContent = v;
       versEl.appendChild(badge);
     });
@@ -762,60 +750,60 @@ function renderDetailPage(mod) {
     versCard.hidden = true;
   }
 
-  // Actions: main file, config
+  // Main file
   const fileCode = document.getElementById('detailFileCode');
   fileCode.textContent = mod.MainBinaryFileName || '—';
   document.getElementById('detailMainFile').hidden = !mod.MainBinaryFileName;
 
+  // Config
   const configState = document.getElementById('detailConfigState');
   if (mod.ConfigSectionName) {
     configState.dataset.zh = '有配置文件 [' + mod.ConfigSectionName + ']';
     configState.dataset.en = 'Has config [' + mod.ConfigSectionName + ']';
-    configState.textContent = lang === 'zh' ? configState.dataset.zh : configState.dataset.en;
   } else {
     configState.dataset.zh = '无';
     configState.dataset.en = 'None';
-    configState.textContent = lang === 'zh' ? '无' : 'None';
   }
+  configState.textContent = lang === 'zh' ? configState.dataset.zh : configState.dataset.en;
 
   // Install button
   const installBtn = document.getElementById('detailInstall');
   installBtn.href = 'ghpcmm://mod/install/' + encodeURIComponent(mod.Id);
   installBtn.dataset.modId = mod.Id;
-  installBtn.dataset.zh = '⬇ 安装';
-  installBtn.dataset.en = '⬇ Install';
   installBtn.textContent = lang === 'zh' ? '⬇ 安装' : '⬇ Install';
   installBtn.onclick = handleProtocolClick;
 
   // GitHub button
   const ghBtn = document.getElementById('detailGithub');
   const ghUrl = repoUrl(mod.ReleaseUrl || '');
-  if (ghUrl) {
-    ghBtn.href = ghUrl;
-    ghBtn.hidden = false;
-  } else {
-    ghBtn.hidden = true;
-  }
+  ghBtn.href = ghUrl || '#';
+  ghBtn.hidden = !ghUrl;
 
-  // Dependencies
+  // Dependencies — skip delisted
   renderRelatedList(
-    mod.Requirements || [],
+    (mod.Requirements || []).filter(id => !isDelisted(id)),
     document.getElementById('detailDepsCard'),
     document.getElementById('detailDeps'),
     'dep'
   );
 
-  // Conflicts
+  // Conflicts — skip delisted
   renderRelatedList(
-    mod.Conflicts || [],
+    (mod.Conflicts || []).filter(id => !isDelisted(id)),
     document.getElementById('detailConflictsCard'),
     document.getElementById('detailConflicts'),
     'conflict'
   );
-
-  // Browser title
-  document.title = (lang === 'zh' ? nameZh : nameEn) + ' — GHPC Mod Manager';
 }
+
+function isDelisted(modId) {
+  const m = allMods.find(x => x.Id === modId);
+  // Also count IDs that appear only in the raw full list (need to check all mods including delisted)
+  return m ? !!m.Delisted : false;
+}
+
+// allModsRaw includes delisted — set after fetch
+let allModsRaw = [];
 
 function renderRelatedList(ids, cardEl, listEl, type) {
   if (!ids || !ids.length) {
@@ -825,37 +813,28 @@ function renderRelatedList(ids, cardEl, listEl, type) {
 
   listEl.innerHTML = '';
   ids.forEach(id => {
-    const related = allMods.find(m => m.Id === id);
-    const isDelisted = related && related.Delisted;
+    const related = allModsRaw.find(m => m.Id === id);
     const nameZh = related ? ((related.Name && related.Name['zh-CN']) || id) : id;
     const nameEn = related ? ((related.Name && related.Name['en-US']) || id) : id;
     const displayName = currentLang === 'zh' ? nameZh : nameEn;
 
     const item = document.createElement('div');
-    item.className = 'related-item' + (isDelisted ? ' is-delisted' : '');
+    item.className = 'related-item';
 
-    const link = document.createElement('a');
-    link.href = '#mod/' + encodeURIComponent(id);
-    link.textContent = displayName;
-    link.dataset.nameZh = nameZh;
-    link.dataset.nameEn = nameEn;
-    item.appendChild(link);
-
-    if (isDelisted) {
-      const badge = document.createElement('span');
-      badge.className = 'related-badge related-badge--delisted';
-      badge.dataset.zh = '已下架';
-      badge.dataset.en = 'Delisted';
-      badge.textContent = currentLang === 'zh' ? '已下架' : 'Delisted';
-      item.appendChild(badge);
-    } else if (!related) {
-      const badge = document.createElement('span');
-      badge.className = 'related-badge related-badge--' + type;
-      badge.dataset.zh = '未在列表中';
-      badge.dataset.en = 'Not listed';
-      badge.textContent = currentLang === 'zh' ? '未在列表中' : 'Not listed';
-      item.appendChild(badge);
+    // Clickable name button opens that mod's detail modal
+    const btn = document.createElement('button');
+    btn.className = 'related-name';
+    btn.textContent = displayName;
+    btn.dataset.nameZh = nameZh;
+    btn.dataset.nameEn = nameEn;
+    if (related && !related.Delisted) {
+      btn.addEventListener('click', () => openDetailModal(id));
+    } else {
+      btn.disabled = true;
+      btn.style.opacity = '0.5';
+      btn.style.cursor = 'default';
     }
+    item.appendChild(btn);
 
     listEl.appendChild(item);
   });

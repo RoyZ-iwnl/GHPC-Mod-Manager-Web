@@ -111,8 +111,8 @@
     <div id="homeView">
 
     <!-- Mods Section -->
-    <main class="mods-section">
-        <div class="container">
+    <main class="mods-section" id="modsSection">
+
             <h2 class="section-title" data-zh="模组目录" data-en="Mod Catalog">模组目录</h2>
             <p class="section-sub" data-zh="数据自动同步自配置仓库，点击「安装」通过客户端一键完成" data-en="Synced automatically from the config repo. Click Install to do it in one click via the desktop client">数据自动同步自配置仓库，点击「安装」通过客户端一键完成</p>
 
@@ -135,73 +135,73 @@
             </div>
         </div>
     </main>
-    </div><!-- /#homeView -->
 
-    <!-- Mod Detail View (SPA page) -->
-    <main class="detail-view" id="detailView" hidden>
-        <div class="container">
+
+    <!-- Mod Detail Modal -->
+    <div class="modal detail-modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-panel detail-panel">
             <!-- Detail Hero -->
             <div class="detail-hero">
                 <div class="detail-hero-left">
                     <p class="detail-eyebrow" data-zh="模组详情" data-en="MOD DETAIL">模组详情</p>
-                    <h1 class="detail-title" id="detailTitle">—</h1>
+                    <h2 class="detail-title" id="detailTitle">—</h2>
                     <p class="detail-author" id="detailAuthor"></p>
                     <div class="detail-badges" id="detailBadges"></div>
                 </div>
-                <button class="btn btn--secondary detail-back" id="detailBack" type="button">
-                    <span aria-hidden="true">←</span>
-                    <span data-zh="返回" data-en="Go Back">返回</span>
-                </button>
+                <button class="modal-close detail-close" data-close aria-label="Close">×</button>
             </div>
 
-            <div class="detail-layout">
-                <!-- Left column: description, tags, versions -->
-                <div class="detail-main">
-                    <div class="detail-card">
-                        <h3 class="detail-card-title" data-zh="模组描述" data-en="Description">模组描述</h3>
-                        <div class="detail-desc" id="detailDesc"></div>
+            <div class="detail-body">
+                <div class="detail-layout">
+                    <!-- Left column: description, tags, versions -->
+                    <div class="detail-main">
+                        <div class="detail-card">
+                            <h3 class="detail-card-title" data-zh="模组描述" data-en="Description">模组描述</h3>
+                            <div class="detail-desc" id="detailDesc"></div>
+                        </div>
+
+                        <div class="detail-card" id="detailTagsCard" hidden>
+                            <h3 class="detail-card-title" data-zh="标签" data-en="Tags">标签</h3>
+                            <div class="detail-tags" id="detailTags"></div>
+                        </div>
+
+                        <div class="detail-card" id="detailVersionsCard" hidden>
+                            <h3 class="detail-card-title" data-zh="支持的游戏版本" data-en="Supported Game Versions">支持的游戏版本</h3>
+                            <div class="detail-versions" id="detailVersions"></div>
+                        </div>
                     </div>
 
-                    <div class="detail-card" id="detailTagsCard" hidden>
-                        <h3 class="detail-card-title" data-zh="标签" data-en="Tags">标签</h3>
-                        <div class="detail-tags" id="detailTags"></div>
-                    </div>
+                    <!-- Right column: actions, related mods -->
+                    <aside class="detail-side">
+                        <div class="detail-card detail-actions-card">
+                            <h3 class="detail-card-title" data-zh="操作" data-en="Actions">操作</h3>
+                            <div class="detail-info-row" id="detailMainFile">
+                                <span class="detail-info-label" data-zh="主文件" data-en="Main file">主文件</span>
+                                <code class="detail-info-value" id="detailFileCode">—</code>
+                            </div>
+                            <div class="detail-info-row">
+                                <span class="detail-info-label" data-zh="配置项" data-en="Config">配置项</span>
+                                <span class="detail-info-value" id="detailConfigState">—</span>
+                            </div>
+                            <a class="mod-btn mod-btn--install detail-install" id="detailInstall" href="#">⬇ 安装</a>
+                            <a class="mod-btn mod-btn--github" id="detailGithub" href="#" target="_blank" rel="noopener">↗ GitHub</a>
+                        </div>
 
-                    <div class="detail-card" id="detailVersionsCard" hidden>
-                        <h3 class="detail-card-title" data-zh="支持的游戏版本" data-en="Supported Game Versions">支持的游戏版本</h3>
-                        <div class="detail-versions" id="detailVersions"></div>
-                    </div>
+                        <div class="detail-card" id="detailDepsCard" hidden>
+                            <h3 class="detail-card-title" data-zh="依赖模组" data-en="Dependencies">依赖模组</h3>
+                            <div class="detail-related" id="detailDeps"></div>
+                        </div>
+
+                        <div class="detail-card" id="detailConflictsCard" hidden>
+                            <h3 class="detail-card-title" data-zh="冲突模组" data-en="Conflicts">冲突模组</h3>
+                            <div class="detail-related" id="detailConflicts"></div>
+                        </div>
+                    </aside>
                 </div>
-
-                <!-- Right column: actions, related mods -->
-                <aside class="detail-side">
-                    <div class="detail-card detail-actions-card">
-                        <h3 class="detail-card-title" data-zh="操作" data-en="Actions">操作</h3>
-                        <div class="detail-info-row" id="detailMainFile">
-                            <span class="detail-info-label" data-zh="主文件" data-en="Main file">主文件</span>
-                            <code class="detail-info-value" id="detailFileCode">—</code>
-                        </div>
-                        <div class="detail-info-row">
-                            <span class="detail-info-label" data-zh="配置项" data-en="Config">配置项</span>
-                            <span class="detail-info-value" id="detailConfigState">—</span>
-                        </div>
-                        <a class="mod-btn mod-btn--install detail-install" id="detailInstall" href="#">⬇ 安装</a>
-                        <a class="mod-btn mod-btn--github" id="detailGithub" href="#" target="_blank" rel="noopener">↗ GitHub</a>
-                    </div>
-
-                    <div class="detail-card" id="detailDepsCard" hidden>
-                        <h3 class="detail-card-title" data-zh="依赖模组" data-en="Dependencies">依赖模组</h3>
-                        <div class="detail-related" id="detailDeps"></div>
-                    </div>
-
-                    <div class="detail-card" id="detailConflictsCard" hidden>
-                        <h3 class="detail-card-title" data-zh="冲突模组" data-en="Conflicts">冲突模组</h3>
-                        <div class="detail-related" id="detailConflicts"></div>
-                    </div>
-                </aside>
             </div>
         </div>
-    </main>
+    </div>
 
     <!-- About Section -->
     <section class="about">
