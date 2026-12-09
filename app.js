@@ -42,6 +42,7 @@ document.addEventListener('DOMContentLoaded', function () {
   initTheme();
   initLang();
   initDetailModal();
+  initConfigModal();
   loadMods();
   loadModI18n();
   initAnnouncement();
@@ -770,15 +771,16 @@ function renderDetailPage(mod) {
   document.getElementById('detailMainFile').hidden = !mod.MainBinaryFileName;
 
   // Config
+  const configRow = document.getElementById('detailConfigRow');
+  const configBtn = document.getElementById('detailConfigBtn');
   const configState = document.getElementById('detailConfigState');
   if (mod.ConfigSectionName) {
-    configState.dataset.zh = '有配置文件 [' + mod.ConfigSectionName + ']';
-    configState.dataset.en = 'Has config [' + mod.ConfigSectionName + ']';
+    configState.textContent = '[' + mod.ConfigSectionName + ']';
+    configBtn.onclick = () => openConfigModal(mod);
+    configRow.hidden = false;
   } else {
-    configState.dataset.zh = '无';
-    configState.dataset.en = 'None';
+    configRow.hidden = true;
   }
-  configState.textContent = lang === 'zh' ? configState.dataset.zh : configState.dataset.en;
 
   // Install button
   const installBtn = document.getElementById('detailInstall');
@@ -809,69 +811,89 @@ function renderDetailPage(mod) {
     'conflict'
   );
 
-  // Config options preview (from mod_i18n.json)
-  renderConfigPreview(mod);
+  // Config options modal — opened via button click
+  // (see openConfigModal)
 }
 
-function renderConfigPreview(mod) {
-  const card = document.getElementById('detailConfigCard');
-  const list = document.getElementById('detailConfigList');
-  const toggleBtn = document.getElementById('detailConfigToggle');
-  const arrow = toggleBtn ? toggleBtn.querySelector('.config-toggle-arrow') : null;
-  if (!card || !list) return;
+// ============================================
+// CONFIG MODAL
+// ============================================
 
-  // Need both a ConfigSectionName and loaded i18n data
-  if (!mod.ConfigSectionName || !modI18n) {
-    card.hidden = true;
+function initConfigModal() {
+  const modal = document.getElementById('configModal');
+  if (!modal) return;
+  modal.addEventListener('click', e => {
+    if (e.target.hasAttribute('data-close-config')) closeConfigModal();
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !modal.hidden) closeConfigModal();
+  });
+}
+
+function openConfigModal(mod) {
+  const modal = document.getElementById('configModal');
+  const body = document.getElementById('configModalBody');
+  const title = document.getElementById('configModalTitle');
+  if (!modal || !body) return;
+
+  const lang = currentLang;
+  const nameZh = (mod.Name && mod.Name['zh-CN']) || mod.Id;
+  const nameEn = (mod.Name && mod.Name['en-US']) || mod.Id;
+  title.textContent = (lang === 'zh' ? nameZh : nameEn) + ' — ' + mod.ConfigSectionName;
+
+  body.innerHTML = '';
+
+  if (!modI18n) {
+    body.innerHTML = `<p style="color:var(--text-muted);text-align:center;padding:24px">${lang === 'zh' ? '配置翻译文件加载中…' : 'Loading config data…'}</p>`;
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
     return;
   }
 
-  // Find the i18n entry — first try mod.Id, then ConfigSectionName
   const entry = modI18n.ModConfigs && (
     modI18n.ModConfigs[mod.Id] ||
     Object.values(modI18n.ModConfigs).find(e => e.ModId === mod.ConfigSectionName)
   );
 
-  if (!entry) {
-    card.hidden = true;
+  if (!entry || !Object.keys(entry.ConfigLabels || {}).length) {
+    body.innerHTML = `<p style="color:var(--text-muted);text-align:center;padding:24px">${lang === 'zh' ? '暂无配置项翻译数据' : 'No config translation data available'}</p>`;
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
     return;
   }
 
-  const lang = currentLang;
   const labels = entry.ConfigLabels || {};
   const comments = entry.ConfigComments || {};
   const single = entry.singlechoice || {};
   const multi = entry.multiplechoice || {};
 
-  // Build a lookup: configKey → choices array
-  // singlechoice keys may be "Key1,Key2" (multiple keys share same choices)
-  const choicesMap = {}; // configKey → { type, values[] }
+  // Build choices map: configKey → { type, values[] }
+  const choicesMap = {};
   for (const [rawKey, values] of Object.entries(single)) {
-    rawKey.split(',').map(k => k.trim()).forEach(k => {
-      choicesMap[k] = { type: 'single', values };
-    });
+    rawKey.split(',').map(k => k.trim()).forEach(k => { choicesMap[k] = { type: 'single', values }; });
   }
   for (const [rawKey, values] of Object.entries(multi)) {
-    rawKey.split(',').map(k => k.trim()).forEach(k => {
-      choicesMap[k] = { type: 'multi', values };
-    });
+    rawKey.split(',').map(k => k.trim()).forEach(k => { choicesMap[k] = { type: 'multi', values }; });
   }
 
-  if (!Object.keys(labels).length) {
-    card.hidden = true;
-    return;
-  }
-
-  list.innerHTML = '';
-
+  // Build comment lookup by partial key match — comments keyed by comment text
+  // We show all comments as a summary section, then per-item choices below label
   for (const [key, nameObj] of Object.entries(labels)) {
     const zh = (nameObj && nameObj['zh-CN']) || key;
     const en = (nameObj && nameObj['en-US']) || key;
 
-    // Find matching comment (comments keyed by comment text, not config key)
-    // The ConfigComments map is comment-text → translation; we can't directly link
-    // to a config key. The best we can do is show comment if key appears anywhere
-    // We'll skip per-key comment matching and just list them separately at the top.
+    // Find a comment that might be associated (best effort: comment text contains key or key contains comment fragment)
+    let commentZh = '';
+    let commentEn = '';
+    for (const [commentEn_key, commentObj] of Object.entries(comments)) {
+      // comments are indexed by EN text; associate if comment key is referenced near the config key
+      // Since there's no direct link, we match by seeing if the en config label appears in comment key
+      if (commentEn_key.length > 0 && (en.includes(commentEn_key.slice(0, 20)) || commentEn_key.includes(en.slice(0, 20)))) {
+        commentZh = (commentObj && commentObj['zh-CN']) || '';
+        commentEn = (commentObj && commentObj['en-US']) || commentEn_key;
+        break;
+      }
+    }
 
     const item = document.createElement('div');
     item.className = 'config-item';
@@ -900,6 +922,12 @@ function renderConfigPreview(mod) {
     if (choices && choices.values && choices.values.length) {
       const choicesEl = document.createElement('div');
       choicesEl.className = 'config-item-choices';
+      const typeLabel = document.createElement('span');
+      typeLabel.className = 'config-choice-label';
+      typeLabel.textContent = choices.type === 'multi'
+        ? (lang === 'zh' ? '多选' : 'multi')
+        : (lang === 'zh' ? '单选' : 'single');
+      choicesEl.appendChild(typeLabel);
       choices.values.forEach(val => {
         const badge = document.createElement('span');
         badge.className = 'config-choice-badge';
@@ -909,42 +937,18 @@ function renderConfigPreview(mod) {
       item.appendChild(choicesEl);
     }
 
-    list.appendChild(item);
+    body.appendChild(item);
   }
 
-  card.hidden = false;
+  modal.hidden = false;
+  document.body.style.overflow = 'hidden';
+  modal.querySelector('.modal-close').focus();
+}
 
-  // Update toggle btn label to reflect current state (collapsed by default)
-  if (toggleBtn) {
-    list.hidden = true;
-    if (arrow) arrow.classList.remove('is-open');
-    toggleBtn.dataset.zh = '展开 (' + Object.keys(labels).length + ')';
-    toggleBtn.dataset.en = 'Expand (' + Object.keys(labels).length + ')';
-    toggleBtn.querySelector('span[data-zh]').textContent =
-      lang === 'zh' ? toggleBtn.dataset.zh : toggleBtn.dataset.en;
-
-    // Remove old listener, add fresh one
-    const newBtn = toggleBtn.cloneNode(true);
-    toggleBtn.parentNode.replaceChild(newBtn, toggleBtn);
-    newBtn.addEventListener('click', function () {
-      const isOpen = !list.hidden;
-      list.hidden = isOpen;
-      const arr = newBtn.querySelector('.config-toggle-arrow');
-      if (arr) arr.classList.toggle('is-open', !isOpen);
-      const label = newBtn.querySelector('span[data-zh]');
-      if (label) {
-        const count = Object.keys(labels).length;
-        if (isOpen) {
-          label.dataset.zh = '展开 (' + count + ')';
-          label.dataset.en = 'Expand (' + count + ')';
-        } else {
-          label.dataset.zh = '收起';
-          label.dataset.en = 'Collapse';
-        }
-        label.textContent = currentLang === 'zh' ? label.dataset.zh : label.dataset.en;
-      }
-    });
-  }
+function closeConfigModal() {
+  const modal = document.getElementById('configModal');
+  if (modal) modal.hidden = true;
+  // Don't restore overflow — detail modal may still be open
 }
 
 function isDelisted(modId) {

@@ -170,17 +170,6 @@
                             <h3 class="detail-card-title" data-zh="支持的游戏版本" data-en="Supported Game Versions">支持的游戏版本</h3>
                             <div class="detail-versions" id="detailVersions"></div>
                         </div>
-
-                        <div class="detail-card" id="detailConfigCard" hidden>
-                            <div class="detail-config-header">
-                                <h3 class="detail-card-title" data-zh="配置项预览" data-en="Config Options">配置项预览</h3>
-                                <button class="detail-config-toggle" id="detailConfigToggle" type="button">
-                                    <span data-zh="展开" data-en="Expand">展开</span>
-                                    <span class="config-toggle-arrow">▶</span>
-                                </button>
-                            </div>
-                            <div class="detail-config-list" id="detailConfigList" hidden></div>
-                        </div>
                     </div>
 
                     <!-- Right column: actions, related mods -->
@@ -191,9 +180,12 @@
                                 <span class="detail-info-label" data-zh="主文件" data-en="Main file">主文件</span>
                                 <code class="detail-info-value" id="detailFileCode">—</code>
                             </div>
-                            <div class="detail-info-row">
+                            <div class="detail-info-row" id="detailConfigRow" hidden>
                                 <span class="detail-info-label" data-zh="配置项" data-en="Config">配置项</span>
-                                <span class="detail-info-value" id="detailConfigState">—</span>
+                                <button class="detail-config-link" id="detailConfigBtn" type="button">
+                                    <span id="detailConfigState">—</span>
+                                    <span class="detail-config-link-arrow">↗</span>
+                                </button>
                             </div>
                             <a class="mod-btn mod-btn--install detail-install" id="detailInstall" href="#">⬇ 安装</a>
                             <a class="mod-btn mod-btn--github" id="detailGithub" href="#" target="_blank" rel="noopener">↗ GitHub</a>
@@ -238,6 +230,18 @@
             </div>
         </div>
     </footer>
+
+    <!-- Config Options Modal -->
+    <div class="modal" id="configModal" role="dialog" aria-modal="true" aria-labelledby="configModalTitle" hidden>
+        <div class="modal-backdrop" data-close-config></div>
+        <div class="modal-panel config-panel">
+            <div class="modal-header">
+                <h3 class="modal-title" id="configModalTitle">配置项</h3>
+                <button class="modal-close" data-close-config aria-label="Close">×</button>
+            </div>
+            <div class="modal-body config-modal-body" id="configModalBody"></div>
+        </div>
+    </div>
 
     <!-- Announcement Modal -->
     <div class="modal" id="announceModal" role="dialog" aria-modal="true" aria-labelledby="announceModalTitle" hidden>

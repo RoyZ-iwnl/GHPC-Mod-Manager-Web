@@ -946,43 +946,34 @@ a:hover { color: var(--accent-hover); }
   .detail-hero, .detail-body { padding-left: var(--space-16); padding-right: var(--space-16); }
 }
 
-/* Config preview */
-.detail-config-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 0;
-}
-
-.detail-config-toggle {
-  background: none;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-full);
-  color: var(--text-muted);
-  font-size: 0.75rem;
-  font-family: var(--font-base);
-  padding: 2px 10px;
-  cursor: pointer;
-  display: flex;
+/* Config link button in actions card */
+.detail-config-link {
+  display: inline-flex;
   align-items: center;
   gap: var(--space-4);
-  transition: color var(--duration-fast), border-color var(--duration-fast);
+  background: var(--accent-glow);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-full);
+  color: var(--accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  padding: 2px 10px;
+  cursor: pointer;
+  transition: background var(--duration-fast), color var(--duration-fast);
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
-.detail-config-toggle:hover { color: var(--accent); border-color: var(--accent); }
+.detail-config-link:hover { background: var(--accent); color: var(--text-on-accent); }
 
-.config-toggle-arrow {
-  display: inline-block;
-  font-size: 0.6rem;
-  transition: transform var(--duration-fast);
-}
-.config-toggle-arrow.is-open { transform: rotate(90deg); }
+.detail-config-link-arrow { font-size: 0.7rem; }
 
-.detail-config-list {
-  margin-top: var(--space-12);
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-2);
-}
+/* Config modal */
+.config-panel { width: min(640px, calc(100vw - 32px)); }
+
+.config-modal-body { display: flex; flex-direction: column; gap: var(--space-8); }
 
 .config-item {
   border: 1px solid var(--border);
@@ -994,56 +985,62 @@ a:hover { color: var(--accent-hover); }
   display: flex;
   align-items: flex-start;
   gap: var(--space-8);
-  padding: var(--space-8) var(--space-10);
-  background: var(--bg-card);
+  padding: var(--space-10);
+  background: var(--bg-secondary);
 }
 
-.config-item-name {
-  flex: 1;
-  min-width: 0;
-}
+.config-item-name { flex: 1; min-width: 0; }
 
 .config-item-zh {
-  font-size: 0.82rem;
+  font-size: 0.84rem;
   font-weight: 600;
   color: var(--text-primary);
   display: block;
 }
 
 .config-item-en {
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   color: var(--text-muted);
   display: block;
-  margin-top: 1px;
+  margin-top: 2px;
   font-family: var(--font-mono);
+  word-break: break-all;
 }
 
 .config-item-comment {
-  padding: var(--space-6) var(--space-10);
+  padding: var(--space-8) var(--space-10);
   font-size: 0.78rem;
-  color: var(--text-muted);
-  line-height: 1.5;
+  color: var(--text-secondary);
+  line-height: 1.55;
   border-top: 1px dashed var(--border);
-  background: var(--bg-secondary);
+  background: var(--bg-card);
 }
 
 .config-item-choices {
-  padding: var(--space-6) var(--space-10);
+  padding: var(--space-8) var(--space-10);
   border-top: 1px dashed var(--border);
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-4);
-  background: var(--bg-secondary);
+  background: var(--bg-card);
 }
 
 .config-choice-badge {
   font-size: 0.7rem;
   padding: 1px 7px;
   border-radius: var(--radius-full);
-  background: var(--bg-card);
+  background: var(--bg-secondary);
   border: 1px solid var(--border);
   color: var(--text-secondary);
   font-family: var(--font-mono);
+}
+
+.config-choice-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--accent);
+  align-self: center;
+  margin-right: var(--space-2);
 }
 
 /* ---- About ---- */
