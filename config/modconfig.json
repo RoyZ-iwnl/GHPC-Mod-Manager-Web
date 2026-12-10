@@ -20,7 +20,7 @@
       "20261130"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/GHPC-AH-64E/releases/latest",
-    "TargetFileNameKeyword": "GHPC-AH-64E-v0.3.71.zip",
+    "TargetFileNameKeyword": ".zip",
     "MainBinaryFileName": "AH-64E.dll",
     "ConfigSectionName": "GhpcHeliMouse",
     "InstallMethod": "DirectRelease"
