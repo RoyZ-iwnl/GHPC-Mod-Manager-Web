@@ -3094,5 +3094,31 @@
     "MainBinaryFileName": "AH-64E.dll",
     "ConfigSectionName": "GhpcHeliMouse",
     "InstallMethod": "DirectRelease"
+  },
+  {
+    "Id": "T72B3A",
+    "Name": {
+      "en-US": "T-72 B3A",
+      "zh-CN": "T-72 B3A"
+    },
+    "Author": "KARE",
+    "Description": {
+      "en-US": "T-72B3A adds a standalone, playable vehicle to Gunner, HEAT, PC! Developed by KARE for personal play, this first release includes a rebuilt exterior and interior, Sosna-U day and thermal sights, a laser warning panel with optional audio, and an Arena-M counter with rectangular and circular layouts.",
+      "zh-CN": "T-72B3A 为《Gunner, HEAT, PC!》（GHPC）新增了一辆可独立选择和驾驶的载具。模组由 KARE 出于个人游玩需求开发，包含重构的整车模型、可在内构视图中查看的内部组件、Sosna-U 昼间与热成像瞄具，以及自制的激光照射告警和竞技场-M 仪表。玩家可在载具选择界面直接选择 T-72B3A。展示关卡会保留原有车辆，场地允许时在 T-80B 或 T-72M1 附近增加一辆 T-72B3A。任务替换功能默认关闭。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/kare984/GHPC-T72B3A/releases/latest",
+    "TargetFileNameKeyword": ".zip",
+    "MainBinaryFileName": "T72B3A.dll",
+    "ConfigSectionName": "T-72B3A",
+    "InstallMethod": "DirectRelease"
   }
 ]

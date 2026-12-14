@@ -8769,7 +8769,237 @@
       "ConfigComments": {},
       "multiplechoice": {},
       "singlechoice": {}
+    },
+    "T72B3A": {
+      "ModId": "T72B3A",
+      "ConfigLabels": {
+        "Ammo Mode": {"zh-CN": "弹药模式", "en-US": "Ammo Mode"},
+        "Preset APFSDS": {"zh-CN": "预设穿甲弹", "en-US": "Preset APFSDS"},
+        "Preset HEAT": {"zh-CN": "预设破甲弹", "en-US": "Preset HEAT"},
+        "Preset HE": {"zh-CN": "预设榴弹", "en-US": "Preset HE"},
+        "Preset ATGM": {"zh-CN": "预设导弹", "en-US": "Preset ATGM"},
+        "Custom 3BM60": {"zh-CN": "自定义 3BM60 发数", "en-US": "Custom 3BM60"},
+        "Custom 3BM42": {"zh-CN": "自定义 3BM42 发数", "en-US": "Custom 3BM42"},
+        "Custom 3BM22": {"zh-CN": "自定义 3BM22 发数", "en-US": "Custom 3BM22"},
+        "Custom 3BK14M": {"zh-CN": "自定义 3BK14M 发数", "en-US": "Custom 3BK14M"},
+        "Custom 3BK18M": {"zh-CN": "自定义 3BK18M 发数", "en-US": "Custom 3BK18M"},
+        "Custom 3BK29M": {"zh-CN": "自定义 3BK29M 发数", "en-US": "Custom 3BK29M"},
+        "Custom 3OF26": {"zh-CN": "自定义 3OF26 发数", "en-US": "Custom 3OF26"},
+        "Custom 3OF26_AINET": {"zh-CN": "自定义 3OF26_AINET 发数", "en-US": "Custom 3OF26_AINET"},
+        "Custom 9M119M": {"zh-CN": "自定义 9M119M 发数", "en-US": "Custom 9M119M"},
+        "Custom 9M119M1": {"zh-CN": "自定义 9M119M1 发数", "en-US": "Custom 9M119M1"},
+        "Ainet Airburst Before Target (m)": {"zh-CN": "AINET 空爆提前距离（米）", "en-US": "Ainet Airburst Before Target (m)"},
+        "Arena Panel Style": {"zh-CN": "竞技场面板样式", "en-US": "Arena Panel Style"},
+        "Arena Panel Language": {"zh-CN": "竞技场面板语言", "en-US": "Arena Panel Language"},
+        "Arena Enabled": {"zh-CN": "竞技场启用", "en-US": "Arena Enabled"},
+        "Arena Effects": {"zh-CN": "竞技场特效", "en-US": "Arena Effects"},
+        "Arena Speed Mode": {"zh-CN": "竞技场速度模式", "en-US": "Arena Speed Mode"},
+        "Arena Minimum Speed (m/s)": {"zh-CN": "竞技场最小拦截速度（m/s）", "en-US": "Arena Minimum Speed (m/s)"},
+        "Arena Maximum Speed (m/s)": {"zh-CN": "竞技场最大拦截速度（m/s）", "en-US": "Arena Maximum Speed (m/s)"},
+        "Arena Horizontal Half Angle (deg)": {"zh-CN": "竞技场水平半角（度）", "en-US": "Arena Horizontal Half Angle (deg)"},
+        "Arena Vertical Half Angle (deg)": {"zh-CN": "竞技场垂直半角（度）", "en-US": "Arena Vertical Half Angle (deg)"},
+        "Arena Vertical Center Elevation (deg)": {"zh-CN": "竞技场垂直中心仰角（度）", "en-US": "Arena Vertical Center Elevation (deg)"},
+        "Arena Detection Radius (m)": {"zh-CN": "竞技场探测半径（米）", "en-US": "Arena Detection Radius (m)"},
+        "Arena Intercept Radius (m)": {"zh-CN": "竞技场拦截半径（米）", "en-US": "Arena Intercept Radius (m)"},
+        "Arena Maximum Miss Distance (m)": {"zh-CN": "竞技场最大脱靶距离（米）", "en-US": "Arena Maximum Miss Distance (m)"},
+        "Arena Minimum Caliber (mm)": {"zh-CN": "竞技场最小口径（毫米）", "en-US": "Arena Minimum Caliber (mm)"},
+        "Arena Band 1 Minimum (m/s)": {"zh-CN": "竞技场第1档速度下限（m/s）", "en-US": "Arena Band 1 Minimum (m/s)"},
+        "Arena Band 1 Maximum (m/s)": {"zh-CN": "竞技场第1档速度上限（m/s）", "en-US": "Arena Band 1 Maximum (m/s)"},
+        "Arena Band 1 Chance (%)": {"zh-CN": "竞技场第1档拦截概率（%）", "en-US": "Arena Band 1 Chance (%)"},
+        "Arena Band 2 Minimum (m/s)": {"zh-CN": "竞技场第2档速度下限（m/s）", "en-US": "Arena Band 2 Minimum (m/s)"},
+        "Arena Band 2 Maximum (m/s)": {"zh-CN": "竞技场第2档速度上限（m/s）", "en-US": "Arena Band 2 Maximum (m/s)"},
+        "Arena Band 2 Chance (%)": {"zh-CN": "竞技场第2档拦截概率（%）", "en-US": "Arena Band 2 Chance (%)"},
+        "Arena Band 3 Minimum (m/s)": {"zh-CN": "竞技场第3档速度下限（m/s）", "en-US": "Arena Band 3 Minimum (m/s)"},
+        "Arena Band 3 Maximum (m/s)": {"zh-CN": "竞技场第3档速度上限（m/s）", "en-US": "Arena Band 3 Maximum (m/s)"},
+        "Arena Band 3 Chance (%)": {"zh-CN": "竞技场第3档拦截概率（%）", "en-US": "Arena Band 3 Chance (%)"},
+        "Mission T-72 Replacement Chance (%)": {"zh-CN": "任务T-72替换概率（%）", "en-US": "Mission T-72 Replacement Chance (%)"},
+        "Side Protection Kit": {"zh-CN": "侧裙防护套件", "en-US": "Side Protection Kit"},
+        "Turret Front Relikt": {"zh-CN": "炮塔正面化石套件", "en-US": "Turret Front Relikt"},
+        "Front Protection Kit": {"zh-CN": "车体前部防护套件", "en-US": "Front Protection Kit"},
+        "Field Kontakt-1 Kit": {"zh-CN": "接触一补强套件", "en-US": "Field Kontakt-1 Kit"},
+        "Engine": {"zh-CN": "发动机", "en-US": "Engine"},
+        "Transmission": {"zh-CN": "变速器", "en-US": "Transmission"},
+        "Laser Warning Enabled": {"zh-CN": "激光告警启用", "en-US": "Laser Warning Enabled"},
+        "Laser Warning Sound": {"zh-CN": "激光告警提示音", "en-US": "Laser Warning Sound"},
+        "Laser Warning Language": {"zh-CN": "激光告警面板语言", "en-US": "Laser Warning Language"},
+        "FCS Panel Enabled": {"zh-CN": "火控面板启用", "en-US": "FCS Panel Enabled"},
+        "FCS Panel Language": {"zh-CN": "火控面板语言", "en-US": "FCS Panel Language"},
+        "Turret Azimuth Enabled": {"zh-CN": "炮塔方向仪表启用", "en-US": "Turret Azimuth Enabled"},
+        "Turret Azimuth Language": {"zh-CN": "炮塔方向仪表语言", "en-US": "Turret Azimuth Language"}
+      },
+      "ConfigComments": {
+        "preset 或 custom。仅影响新生成载具；总上限45发，首次轮盘22发多样化分配，之后补弹由玩家选择。": {
+          "zh-CN": "preset 或 custom。仅影响新生成载具；总上限45发，首次轮盘22发多样化分配，之后补弹由玩家选择。",
+          "en-US": "preset or custom. Affects newly spawned vehicles only; total capacity 45 rounds, initial carousel loads 22 with varied types, subsequent replenishment is player-chosen."
+        },
+        "preset配弹：穿甲22发。可选3BM60、3BM42、3BM22。": {
+          "zh-CN": "preset配弹：穿甲22发。可选3BM60、3BM42、3BM22。",
+          "en-US": "Preset loadout: 22 APFSDS rounds. Options: 3BM60, 3BM42, 3BM22."
+        },
+        "preset配弹：破甲8发。可选3BK14M、3BK18M、3BK29M。": {
+          "zh-CN": "preset配弹：破甲8发。可选3BK14M、3BK18M、3BK29M。",
+          "en-US": "Preset loadout: 8 HEAT rounds. Options: 3BK14M, 3BK18M, 3BK29M."
+        },
+        "preset配弹：榴弹11发。可选3OF26、3OF26_AINET（测距定时空爆）。": {
+          "zh-CN": "preset配弹：榴弹11发。可选3OF26、3OF26_AINET（测距定时空爆）。",
+          "en-US": "Preset loadout: 11 HE rounds. Options: 3OF26, 3OF26_AINET (rangefinder-timed airburst)."
+        },
+        "preset配弹：导弹4发。可选9M119M、9M119M1。": {
+          "zh-CN": "preset配弹：导弹4发。可选9M119M、9M119M1。",
+          "en-US": "Preset loadout: 4 ATGM rounds. Options: 9M119M, 9M119M1."
+        },
+        "custom模式下的发数，非负整数；全部弹种合计0–45，非法配弹整套回退preset。": {
+          "zh-CN": "custom模式下的发数，非负整数；全部弹种合计0–45，非法配弹整套回退preset。",
+          "en-US": "Round count in custom mode, non-negative integer; all types combined 0–45, invalid loadout falls back to preset entirely."
+        },
+        "定时空爆提前目标距离（米）；无有效测距时碰炸。": {
+          "zh-CN": "定时空爆提前目标距离（米）；无有效测距时碰炸。",
+          "en-US": "Airburst distance before target (meters); impact-fused when no valid rangefinder reading."
+        },
+        "竞技场仪表可选 Panel 面板、Dial 圆盘或 Off 隐藏。": {
+          "zh-CN": "竞技场仪表可选 Panel 面板、Dial 圆盘或 Off 隐藏。",
+          "en-US": "Arena indicator style: Panel, Dial, or Off."
+        },
+        "竞技场面板语言可选 ZH、EN、RU。": {
+          "zh-CN": "竞技场面板语言可选 ZH、EN、RU。",
+          "en-US": "Arena panel language: ZH, EN, or RU."
+        },
+        "竞技场启用。有效修改保存后约2秒生效；非法参数保留上次有效值。": {
+          "zh-CN": "竞技场启用。有效修改保存后约2秒生效；非法参数保留上次有效值。",
+          "en-US": "Enable Arena APS. Valid changes take effect ~2 seconds after saving; invalid values retain the last valid setting."
+        },
+        "竞技场拦截特效。": {
+          "zh-CN": "竞技场拦截特效。",
+          "en-US": "Arena interception visual effects."
+        },
+        "Range 或 Bands，互斥；仅选中的速度方案生效。": {
+          "zh-CN": "Range 或 Bands，互斥；仅选中的速度方案生效。",
+          "en-US": "Range or Bands, mutually exclusive; only the selected speed scheme is active."
+        },
+        "Range模式最小拦截速度，m/s。": {
+          "zh-CN": "Range模式最小拦截速度，m/s。",
+          "en-US": "Range mode minimum intercept speed, m/s."
+        },
+        "Range模式最大拦截速度，m/s。": {
+          "zh-CN": "Range模式最大拦截速度，m/s。",
+          "en-US": "Range mode maximum intercept speed, m/s."
+        },
+        "每发拦截弹固定方位左右半角，度。": {
+          "zh-CN": "每发拦截弹固定方位左右半角，度。",
+          "en-US": "Fixed azimuth half-angle per interceptor round, degrees."
+        },
+        "垂直防护半角，度。": {
+          "zh-CN": "垂直防护半角，度。",
+          "en-US": "Vertical protection half-angle, degrees."
+        },
+        "垂直防护中心仰角，度；上下边界必须位于-90至90度。": {
+          "zh-CN": "垂直防护中心仰角，度；上下边界必须位于-90至90度。",
+          "en-US": "Vertical protection center elevation, degrees; upper and lower bounds must be within -90 to 90 degrees."
+        },
+        "探测半径，米；不得小于拦截半径。": {
+          "zh-CN": "探测半径，米；不得小于拦截半径。",
+          "en-US": "Detection radius, meters; must not be less than the intercept radius."
+        },
+        "拦截半径，米，范围3–100。": {
+          "zh-CN": "拦截半径，米，范围3–100。",
+          "en-US": "Intercept radius, meters, range 3–100."
+        },
+        "威胁弹道与载具的最大脱靶距离，米。": {
+          "zh-CN": "威胁弹道与载具的最大脱靶距离，米。",
+          "en-US": "Maximum miss distance of threat trajectory from the vehicle, meters."
+        },
+        "威胁筛选的最小等效口径，毫米。": {
+          "zh-CN": "威胁筛选的最小等效口径，毫米。",
+          "en-US": "Minimum equivalent caliber for threat filtering, millimeters."
+        },
+        "Bands模式：本档速度下限（包含）。": {
+          "zh-CN": "Bands模式：本档速度下限（包含）。",
+          "en-US": "Bands mode: lower bound of this speed tier (inclusive)."
+        },
+        "本档速度上限；仅最后一档包含上限。三档不能重叠。": {
+          "zh-CN": "本档速度上限；仅最后一档包含上限。三档不能重叠。",
+          "en-US": "Upper bound of this speed tier; only the last tier is upper-bound inclusive. The three tiers must not overlap."
+        },
+        "本档拦截概率，0–100。": {
+          "zh-CN": "本档拦截概率，0–100。",
+          "en-US": "Intercept probability for this tier, 0–100."
+        },
+        "任务中每辆原版T-72M/T-72M1独立抽取一次：0不替换，100全部替换，50各有一半概率。展示关卡保留原车，额外独立生成T-72B3A。仅影响之后生成的载具或新进入的任务。": {
+          "zh-CN": "任务中每辆原版T-72M/T-72M1独立抽取一次：0不替换，100全部替换，50各有一半概率。展示关卡保留原车，额外独立生成T-72B3A。仅影响之后生成的载具或新进入的任务。",
+          "en-US": "Per vanilla T-72M/T-72M1 in a mission, one independent roll: 0 = never replace, 100 = always replace, 50 = 50/50. Showcase levels keep the original; extra T-72B3A spawns independently. Affects only vehicles spawned after the change or missions entered afterward."
+        },
+        "侧裙外加软包化石及侧后/车尾格栅；保留硬质内层。与前部套件独立，可同时开启；仅影响新生成载具。": {
+          "zh-CN": "侧裙外加软包化石及侧后/车尾格栅；保留硬质内层。与前部套件独立，可同时开启；仅影响新生成载具。",
+          "en-US": "Side skirts with soft-pack Relikt ERA and rear/side grill guards; hard inner layer retained. Independent of the front kit; both can be enabled simultaneously. Affects newly spawned vehicles only."
+        },
+        "新生成载具使用炮塔正面化石套件。关闭时保留接触五，顶甲及车体套件独立。": {
+          "zh-CN": "新生成载具使用炮塔正面化石套件。关闭时保留接触五，顶甲及车体套件独立。",
+          "en-US": "Newly spawned vehicles use the turret front Relikt ERA kit. When off, Kontakt-5 is kept; roof and hull kits are independent."
+        },
+        "首上化石及首下接触1套件；仅影响新生成载具。": {
+          "zh-CN": "首上化石及首下接触1套件；仅影响新生成载具。",
+          "en-US": "Upper glacis Relikt ERA and lower glacis Kontakt-1 kit; affects newly spawned vehicles only."
+        },
+        "独立接触一补强：Off 关闭、Light 轻度、Medium 中度、Heavy 重度。炮塔标注处在三档中共同安装；车体按完整安装排增加，保留原车装甲与APS净空。旧数字40/60/64/100仍作兼容别名。可与侧裙/前部改装同时开启。仅影响新生成载具。": {
+          "zh-CN": "独立接触一补强：Off 关闭、Light 轻度、Medium 中度、Heavy 重度。炮塔标注处在三档中共同安装；车体按完整安装排增加，保留原车装甲与APS净空。旧数字40/60/64/100仍作兼容别名。可与侧裙/前部改装同时开启。仅影响新生成载具。",
+          "en-US": "Standalone Kontakt-1 reinforcement: Off, Light, Medium, Heavy. Turret marked positions share installation across all three levels; hull adds complete rows progressively while preserving original armor and APS clearance. Legacy numeric aliases 40/60/64/100 remain valid. Compatible with the side and front kits. Affects newly spawned vehicles only."
+        },
+        "可选V46_780、V84_840、V92S2_1000、V92S2F_1130；Enhanced_1250、Competition_1500为游戏强化方案。仅影响新生成载具。": {
+          "zh-CN": "可选V46_780、V84_840、V92S2_1000、V92S2F_1130；Enhanced_1250、Competition_1500为游戏强化方案。仅影响新生成载具。",
+          "en-US": "Options: V46_780, V84_840, V92S2_1000, V92S2F_1130; Enhanced_1250, Competition_1500 are game-enhanced variants. Affects newly spawned vehicles only."
+        },
+        "Classic_4原生传动；Modern_15、Modern_25为约15/25km/h倒车的游戏改进方案。仅影响新生成载具。": {
+          "zh-CN": "Classic_4原生传动；Modern_15、Modern_25为约15/25km/h倒车的游戏改进方案。仅影响新生成载具。",
+          "en-US": "Classic_4 is stock transmission; Modern_15, Modern_25 are game-improved variants with ~15/25 km/h reverse. Affects newly spawned vehicles only."
+        },
+        "启用激光照射告警。游戏扩展：360度来向、照射保持与多源告警；不自动发射烟幕。": {
+          "zh-CN": "启用激光照射告警。游戏扩展：360度来向、照射保持与多源告警；不自动发射烟幕。",
+          "en-US": "Enable laser warning receiver. Game extension: 360° bearing, hold indication, and multi-source alerts; does not auto-launch smoke."
+        },
+        "玩家当前载具的激光告警提示音。": {
+          "zh-CN": "玩家当前载具的激光告警提示音。",
+          "en-US": "Laser warning alert sound for the player's current vehicle."
+        },
+        "激光告警面板语言 / Language / Язык: ZH 中文, EN English, RU Русский。": {
+          "zh-CN": "激光告警面板语言 / Language / Язык: ZH 中文, EN English, RU Русский。",
+          "en-US": "Laser warning panel language / Language / Язык: ZH 中文, EN English, RU Русский."
+        },
+        "瞄具显示实际测距、弹种、装填状态与热像预锁定提示。": {
+          "zh-CN": "瞄具显示实际测距、弹种、装填状态与热像预锁定提示。",
+          "en-US": "Sight display showing actual range, ammo type, loading status, and thermal pre-lock indicator."
+        },
+        "火控面板语言 / Language / Язык: ZH 中文, EN English, RU Русский。": {
+          "zh-CN": "火控面板语言 / Language / Язык: ZH 中文, EN English, RU Русский。",
+          "en-US": "FCS panel language / Language / Язык: ZH 中文, EN English, RU Русский."
+        },
+        "炮镜显示炮塔相对车体方向仪表。": {
+          "zh-CN": "炮镜显示炮塔相对车体方向仪表。",
+          "en-US": "Gun sight shows turret-to-hull azimuth indicator."
+        },
+        "炮塔方向仪表语言 / Language / Язык: ZH 中文, EN English, RU Русский。": {
+          "zh-CN": "炮塔方向仪表语言 / Language / Язык: ZH 中文, EN English, RU Русский。",
+          "en-US": "Turret azimuth indicator language / Language / Язык: ZH 中文, EN English, RU Русский."
+        }
+      },
+      "multiplechoice": {},
+      "singlechoice": {
+        "Ammo Mode": ["preset", "custom"],
+        "Preset APFSDS": ["3BM60", "3BM42", "3BM22"],
+        "Preset HEAT": ["3BK14M", "3BK18M", "3BK29M"],
+        "Preset HE": ["3OF26", "3OF26_AINET"],
+        "Preset ATGM": ["9M119M", "9M119M1"],
+        "Arena Panel Style": ["Panel", "Dial", "Off"],
+        "Arena Panel Language": ["ZH", "EN", "RU"],
+        "Arena Speed Mode": ["Range", "Bands"],
+        "Field Kontakt-1 Kit": ["Off", "Light", "Medium", "Heavy"],
+        "Engine": ["V46_780", "V84_840", "V92S2_1000", "V92S2F_1130", "Enhanced_1250", "Competition_1500"],
+        "Transmission": ["Classic_4", "Modern_15", "Modern_25"],
+        "Laser Warning Language": ["ZH", "EN", "RU"],
+        "FCS Panel Language": ["ZH", "EN", "RU"],
+        "Turret Azimuth Language": ["ZH", "EN", "RU"]
+      }
     }
   }
 }
+
 
