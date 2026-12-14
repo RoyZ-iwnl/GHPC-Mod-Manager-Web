@@ -1,31 +1,5 @@
 [
   {
-    "Id": "AH64E",
-    "Name": {
-      "en-US": "AH-64E",
-      "zh-CN": "AH-64E 阿帕奇"
-    },
-    "Author": "AIM",
-    "Description": {
-      "en-US": "Adds a playable AH-64E helicopter to local single-player missions and supported training ranges. Includes both loadout models and textures. Requires MelonLoader. If upgrading from v0.3.70 or older, first move GhpcHeliMouse.dll out of Bin/Mods, but keep the GhpcHeliMouse asset folder.",
-      "zh-CN": "在本地单人任务和支持的靶场中加入可驾驶的 AH-64E 阿帕奇直升机，完整包含两种挂载的模型和贴图。需要 MelonLoader。从 v0.3.70 或更早版本升级时，请先将 GhpcHeliMouse.dll 移出 Bin/Mods，保留 GhpcHeliMouse 资源文件夹。"
-    },
-    "Tags": {
-      "NewVehicle": {
-        "zh-CN": "载具添加",
-        "en-US": "New Vehicle"
-      }
-    },
-    "SupportedGameVersions": [
-      "20261130"
-    ],
-    "ReleaseUrl": "https://api.github.com/repos/AIM928/GHPC-AH-64E/releases/latest",
-    "TargetFileNameKeyword": "GHPC-AH-64E-v0.3.71.zip",
-    "MainBinaryFileName": "AH-64E.dll",
-    "ConfigSectionName": "GhpcHeliMouse",
-    "InstallMethod": "DirectRelease"
-  },
-  {
     "Id": "GHPCCO",
     "Name": {
       "en-US": "GHPC Combat Overhaul",
@@ -2325,6 +2299,35 @@
     "InstallMethod": "DirectRelease"
   },
   {
+    "Id": "ZATACR",
+    "Name": {
+      "en-US": "Ziron's Any Tank Any Campaign Rewritten",
+      "zh-CN": "Ziron的自定义战役坦克"
+    },
+    "Author": "Ziron",
+    "Description": {
+      "en-US": "English: Ziron's Any Tank Any Campaign Rewritten (ZATACR) dynamically tweaks campaign vehicle spawns via the game's vanilla TheaterMetaData instead of ATAC's crude mission-vehicle replacement, letting players customize campaigns with any vehicle; PREVALENCE = how often a vehicle is picked (higher = more likely, 0 = disabled, not a percentage and does not guarantee a set number), BLOCKUNTILMISSIONSCOMPLETED = campaign missions required before a vehicle becomes available (0 = available from start, 3 = after 3 missions).",
+      "zh-CN": "Ziron's Any Tank Any Campaign Rewritten（ZATACR）通过游戏原版 TheaterMetaData 动态调整战役载具生成，取代 ATAC 粗暴替换任务载具的方式，让玩家用任意载具自定义战役；PREVALENCE=载具被选中频率（越高越常见，0=禁用，非百分比且不保证数量），BLOCKUNTILMISSIONSCOMPLETED=载具解锁前需完成的战役任务数（0=开局可用，3=需完成3场）。"
+    },
+    "Tags": {
+      "utility": {
+        "zh-CN": "实用工具",
+        "en-US": "Utility"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/seagullwilleatyoursandwich-netizen/Zirons-Any-Tank-Any-Campaign-Rewrite/releases/latest",
+    "TargetFileNameKeyword": ".dll",
+    "MainBinaryFileName": "ZATACR.dll",
+    "ConfigSectionName": "\"Zirons ATAC Rewrite\"",
+    "InstallMethod": "DirectRelease",
+    "Conflicts": [
+      "ATAC"
+    ]
+  },
+  {
     "Id": "GMPC",
     "Name": {
       "en-US": "Gunner Mod PC",
@@ -3065,5 +3068,31 @@
     "InstallMethod": "DirectRelease",
     "Requirements": [],
     "Conflicts": []
+  },
+  {
+    "Id": "AH64E",
+    "Name": {
+      "en-US": "AH-64E",
+      "zh-CN": "AH-64E 阿帕奇"
+    },
+    "Author": "AIM",
+    "Description": {
+      "en-US": "Adds a playable AH-64E helicopter to local single-player missions and supported training ranges. Includes both loadout models and textures. Requires MelonLoader. If upgrading from v0.3.70 or older, first move GhpcHeliMouse.dll out of Bin/Mods, but keep the GhpcHeliMouse asset folder.",
+      "zh-CN": "在本地单人任务和支持的靶场中加入可驾驶的 AH-64E 阿帕奇直升机，完整包含两种挂载的模型和贴图。需要 MelonLoader。从 v0.3.70 或更早版本升级时，请先将 GhpcHeliMouse.dll 移出 Bin/Mods，保留 GhpcHeliMouse 资源文件夹。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/AIM928/GHPC-AH-64E/releases/latest",
+    "TargetFileNameKeyword": "GHPC-AH-64E-v0.3.71.zip",
+    "MainBinaryFileName": "AH-64E.dll",
+    "ConfigSectionName": "GhpcHeliMouse",
+    "InstallMethod": "DirectRelease"
   }
 ]
