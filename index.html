@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -24,15 +24,47 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3785370259549065"
      crossorigin="anonymous"></script>
 
+    <!-- Markdown renderer for announcements -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
     <link rel="stylesheet" href="style.css">
+    <script>
+        // Apply saved theme before first paint to avoid flash
+        (function () {
+            try {
+                var t = localStorage.getItem('ghpcmm-theme');
+                if (t === 'light' || t === 'endfield' || t === 'dark') {
+                    document.documentElement.setAttribute('data-theme', t);
+                }
+            } catch (e) { /* private mode */ }
+        })();
+    </script>
 </head>
 <body>
-    <!-- Language Toggle -->
-    <div class="lang-toggle">
-        <button id="langToggle" class="lang-btn" aria-label="Switch Language">
-            <span class="lang-text">EN</span>
-        </button>
-    </div>
+    <!-- Top Navigation -->
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a href="#" class="brand">
+                <span class="brand-mark">GHPC</span>
+                <span class="brand-name" data-zh="模组管理器" data-en="Mod Manager">模组管理器</span>
+            </a>
+            <div class="topbar-actions">
+                <button class="announce-btn" id="announceBtn" type="button" aria-haspopup="dialog">
+                    <span class="announce-icon">📢</span>
+                    <span data-zh="公告" data-en="News">公告</span>
+                </button>
+                <div class="theme-switcher" role="group" aria-label="Theme">
+                    <button class="theme-btn" data-theme-value="dark" title="Dark" aria-label="Dark theme">🌙</button>
+                    <button class="theme-btn" data-theme-value="light" title="Light" aria-label="Light theme">☀️</button>
+                    <!--<button class="theme-btn" data-theme-value="endfield" title="Endfield" aria-label="Endfield theme">⚡</button>-->
+                </div>
+                <button id="langToggle" class="lang-btn" aria-label="Switch Language">
+                    <span class="lang-text">EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-background"></div>
@@ -40,206 +72,147 @@
             <div class="hero-content">
                 <h1 class="hero-title">GHPC Mod Manager</h1>
                 <p class="hero-subtitle" data-zh="Gunner HEAT PC 模组管理工具" data-en="Mod Management for Gunner HEAT PC">Gunner HEAT PC 模组管理工具</p>
-                <p class="hero-description" data-zh="支持多线程下载、一键安装翻译插件，让您专注于游戏体验" data-en="Multi-threaded downloads, one-click translation plugin installation for enhanced gaming experience">支持多线程下载、一键安装翻译插件，让您专注于游戏体验</p>
-                <!-- Interface Screenshot Placeholder -->
+                <p class="hero-description" data-zh="浏览并一键安装社区模组，多线程下载、内置汉化翻译，让您专注于游戏体验" data-en="Browse and install community mods with one click. Multi-threaded downloads and built-in translation, so you can focus on the game">浏览并一键安装社区模组，多线程下载、内置汉化翻译，让您专注于游戏体验</p>
                 <div class="interface-preview">
-                    <img src="interface-screenshot-CN.png" alt="GHPC Mod Manager Interface" class="interface-img" data-zh-src="interface-screenshot-CN.png" data-en-src="interface-screenshot-EN.png" data-zh-alt="GHPC 模组管理器界面" data-en-alt="GHPC Mod Manager Interface">
+                    <img src="interface-screenshot-CN.png" alt="GHPC 模组管理器界面" class="interface-img" data-zh-src="interface-screenshot-CN.png" data-en-src="interface-screenshot-EN.png" data-zh-alt="GHPC 模组管理器界面" data-en-alt="GHPC Mod Manager Interface">
                 </div>
                 <div class="hero-buttons">
-                    <a href="https://github.com/RoyZ-iwnl/GHPC-Mod-Manager/releases" target="_blank" class="btn btn--primary btn--hero">
+                    <a href="https://github.com/RoyZ-iwnl/GHPC-Mod-Manager/releases" target="_blank" rel="noopener" class="btn btn--primary btn--hero">
                         <span data-zh="GitHub 下载" data-en="Download Now">GitHub 下载</span>
                     </a>
-                    <a href="https://royz.lanzoub.com/b0koicq7i" target="_blank" class="btn btn--secondary btn--hero btn--mirror" data-lang-only="zh">
+                    <a href="https://royz.lanzoub.com/b0koicq7i" target="_blank" rel="noopener" class="btn btn--secondary btn--hero btn--mirror" data-lang-only="zh">
                         <span data-zh="蓝奏云下载" data-en="LanZou Download">蓝奏云下载</span>
                         <span class="download-note" data-zh="提取码：GHPC" data-en="Password: GHPC">提取码：GHPC</span>
                     </a>
-                    <a href="https://discord.gg/FTKVyHDzRj" target="_blank" class="btn btn--discord btn--hero">
+                    <a href="https://discord.gg/FTKVyHDzRj" target="_blank" rel="noopener" class="btn btn--discord btn--hero">
                         <span data-zh="加入 Discord 社群" data-en="Join Discord Community">加入 Discord 社群</span>
                     </a>
+                    <a href="https://ifdian.net/a/GHPCMM" target="_blank" rel="noopener" class="btn btn--sponsor btn--hero">
+                        <span data-zh="❤ 赞助支持" data-en="❤ Sponsor">❤ 赞助支持</span>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="features">
-        <div class="container">
-            <h2 class="section-title" data-zh="核心功能" data-en="Core Features">核心功能</h2>
-            <div class="features-grid">
-                <div class="feature-card" data-feature="install">
-                    <div class="feature-icon">🚀</div>
-                    <h3 class="feature-title" data-zh="多线程下载" data-en="Multi-threaded Downloads">多线程下载</h3>
-                    <p class="feature-description" data-zh="并发下载技术，大幅提升模组下载速度" data-en="Concurrent download technology for significantly faster mod downloads">并发下载技术，大幅提升模组下载速度</p>
-                </div>
-                <div class="feature-card" data-feature="translation">
-                    <div class="feature-icon">🌍</div>
-                    <h3 class="feature-title" data-zh="一键翻译插件" data-en="One-Click Translation Plugin">一键翻译插件</h3>
-                    <p class="feature-description" data-zh="内置XUnityAutoTranslator，一键安装多语言支持" data-en="Built-in XUnityAutoTranslator with one-click multi-language support">内置XUnityAutoTranslator，一键安装多语言支持</p>
-                </div>
-                <div class="feature-card" data-feature="management">
-                    <div class="feature-icon">⚙️</div>
-                    <h3 class="feature-title" data-zh="智能管理" data-en="Smart Management">智能管理</h3>
-                    <p class="feature-description" data-zh="MelonLoader集成、配置管理一体化" data-en="Integrated MelonLoader, and configuration management">MelonLoader集成、配置管理一体化</p>
-                </div>
-            </div>
+    <!-- Announce Bar -->
+    <section class="announce-bar" id="announceBar" hidden>
+        <div class="container announce-bar-inner">
+            <span class="announce-dot" aria-hidden="true"></span>
+            <span class="announce-latest" id="announceLatest"></span>
+            <button class="announce-more" id="announceMore" type="button">
+                <span data-zh="查看全部公告" data-en="View all announcements">查看全部公告</span>
+                <span aria-hidden="true">→</span>
+            </button>
         </div>
     </section>
 
-    <!-- Supported Mods Section -->
-    <section class="supported-mods">
-        <div class="container">
-            <h2 class="section-title" data-zh="支持的模组列表" data-en="Supported Mods">支持的模组列表</h2>
-            <div class="mods-grid">
-                <div class="mod-card">
-                    <div class="mod-icon">🎯</div>
-                    <h3 class="mod-title" data-zh="华约增强模组" data-en="Pact Increased Lethality">华约增强模组</h3>
-                    <p class="mod-description" data-zh="增强华约阵营装备性能，提升战斗体验" data-en="Enhances Warsaw Pact equipment performance for improved combat experience">增强华约阵营装备性能，提升战斗体验</p>
-                    <a href="https://github.com/thebeninator/Pact-Increased-Lethality" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
+    <!-- Home container wraps hero + mods section, hidden on detail view -->
+    <div id="homeView">
+
+    <!-- Mods Section -->
+    <main class="mods-section" id="modsSection">
+
+            <h2 class="section-title" data-zh="模组目录" data-en="Mod Catalog">模组目录</h2>
+            <p class="section-sub" data-zh="数据自动同步自配置仓库，点击「安装」通过客户端一键完成" data-en="Synced automatically from the config repo. Click Install to do it in one click via the desktop client">数据自动同步自配置仓库，点击「安装」通过客户端一键完成</p>
+
+            <div class="mods-toolbar">
+                <div class="search-wrap">
+                    <span class="search-icon" aria-hidden="true">🔍</span>
+                    <input id="modSearch" class="search-input" type="search"
+                        data-zh-placeholder="搜索模组名称或描述…" data-en-placeholder="Search mods by name or description…"
+                        placeholder="搜索模组名称或描述…">
                 </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🚗</div>
-                    <h3 class="mod-title" data-zh="M1A1艾布拉姆斯" data-en="M1A1 Abrams">M1A1艾布拉姆斯</h3>
-                    <p class="mod-description" data-zh="M1A1主战坦克模组" data-en="M1A1 main battle tank mod">M1A1主战坦克模组</p>
-                    <a href="https://github.com/thebeninator/M1A1Abrams" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🔥</div>
-                    <h3 class="mod-title" data-zh="M1A1艾布拉姆斯AMP" data-en="M1A1 Abrams AMP">M1A1艾布拉姆斯AMP</h3>
-                    <p class="mod-description" data-zh="M1A1增强版模组，提供更多功能和配置选项" data-en="Enhanced M1A1 mod with more features and configuration options">M1A1增强版模组，提供更多功能和配置选项</p>
-                    <a href="https://github.com/Cyances/M1A1AbramsAMP" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🚀</div>
-                    <h3 class="mod-title" data-zh="M6A2超级布雷德利" data-en="M6A2 ADATS">M6A2超级布雷德利</h3>
-                    <p class="mod-description" data-zh="M6A2防空反装甲系统模组" data-en="M6A2 Air Defense Anti-Tank System mod">M6A2防空反装甲系统模组</p>
-                    <a href="https://github.com/Cyances/M6A2-ADATS" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🛡️</div>
-                    <h3 class="mod-title" data-zh="北约爆反" data-en="NATO ERA">北约爆反</h3>
-                    <p class="mod-description" data-zh="为北约载具添加爆炸反应装甲模组" data-en="Adds Explosive Reactive Armor to NATO vehicles">为北约载具添加爆炸反应装甲模组</p>
-                    <a href="https://github.com/Cyances/NATO-ERA" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">⚔️</div>
-                    <h3 class="mod-title" data-zh="自定义战役坦克" data-en="Any Tank Any Campaign">自定义战役坦克</h3>
-                    <p class="mod-description" data-zh="在任何战役中使用任意坦克" data-en="Use any tank in any campaign">在任何战役中使用任意坦克</p>
-                    <a href="https://github.com/Cyances/Any-Tank-Any-Campaign" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🚗</div>
-                    <h3 class="mod-title" data-zh="M3A2 超级布雷德利" data-en="M3A2 Bradley">M3A2 超级布雷德利</h3>
-                    <p class="mod-description" data-zh="M3A2布雷德利步兵战车模组" data-en="M3A2 Bradley Infantry Fighting Vehicle mod">M3A2布雷德利步兵战车模组</p>
-                    <a href="https://github.com/SovGrenadier/M3A2-Bradley-GHPC" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🔫</div>
-                    <h3 class="mod-title" data-zh="50毫米布雷德利" data-en="50mm Bradley">50毫米布雷德利</h3>
-                    <p class="mod-description" data-zh="50毫米炮装布雷德利战车模组" data-en="50mm cannon Bradley vehicle mod">50毫米炮装布雷德利战车模组</p>
-                    <a href="https://github.com/thebeninator/50mm-Bradley" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🔊</div>
-                    <h3 class="mod-title" data-zh="M2布雷德利声音替换" data-en="M2 Bradley Sound Replacement">M2布雷德利声音替换</h3>
-                    <p class="mod-description" data-zh="为M2布雷德利替换更真实的音效" data-en="Replace M2 Bradley with more realistic sound effects">为M2布雷德利替换更真实的音效</p>
-                    <a href="https://github.com/thebeninator/M2-Bradley-Sound-Replacement" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">⚡</div>
-                    <h3 class="mod-title" data-zh="B键M2/BMP2射速切换" data-en="M2/BMP2 Fire Rate Toggle">B键M2/BMP2射速切换</h3>
-                    <p class="mod-description" data-zh="按B键切换M2/BMP2射速模式" data-en="Press B to toggle M2/BMP2 fire rate mode">按B键切换M2/BMP2射速模式</p>
-                    <a href="https://github.com/thebeninator/FireRateToggle" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🌙</div>
-                    <h3 class="mod-title" data-zh="随机夜战" data-en="Random Night Battles">随机夜战</h3>
-                    <p class="mod-description" data-zh="为战斗添加随机夜间作战环境" data-en="Add random night combat environments to battles">为战斗添加随机夜间作战环境</p>
-                    <a href="https://github.com/thebeninator/Random-Night-Battles" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🎯</div>
-                    <h3 class="mod-title" data-zh="M113 "陶"" data-en="M113 TOW">M113 "陶"</h3>
-                    <p class="mod-description" data-zh="M113反坦克导弹载具模组" data-en="M113 anti-tank missile vehicle mod">M113反坦克导弹载具模组</p>
-                    <a href="https://github.com/thebeninator/M113-TOW" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🎛️</div>
-                    <h3 class="mod-title" data-zh="无限制自定义" data-en="Customizer Unrestricted">无限制自定义</h3>
-                    <p class="mod-description" data-zh="解除自定义限制" data-en="Unlocks Customizer limits">解除自定义限制</p>
-                    <a href="https://github.com/thebeninator/CustomizerUnrestricted" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🎨</div>
-                    <h3 class="mod-title" data-zh="贴图更换工具" data-en="GMPC Texture Loader">贴图更换工具</h3>
-                    <p class="mod-description" data-zh="自定义游戏贴图和材质" data-en="Customize game textures and materials">自定义游戏贴图和材质</p>
-                    <a href="https://github.com/Andrix44/GMPCTextureLoader" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🛠️</div>
-                    <h3 class="mod-title" data-zh="GMPC增强插件" data-en="Gunner Mod PC">GMPC增强插件</h3>
-                    <p class="mod-description" data-zh="为Gunner HEAT PC提供增强功能" data-en="Enhanced features for Gunner HEAT PC">为Gunner HEAT PC提供增强功能</p>
-                    <a href="https://github.com/Andrix44/GunnerModPC" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🚗</div>
-                    <h3 class="mod-title" data-zh="超级M60" data-en="Gunner Mod PC">超级M60</h3>
-                    <p class="mod-description" data-zh="加强M60系列" data-en="Enhanced features for Gunner HEAT PC">加强M60系列</p>
-                    <a href="https://github.com/Cyances/Super-M60" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
-                <div class="mod-card">
-                    <div class="mod-icon">🚗</div>
-                    <h3 class="mod-title" data-zh="BMP-1 稳定器" data-en="Stabilized BMP-1">BMP-1 稳定器</h3>
-                    <p class="mod-description" data-zh="为 BMP-1 添加炮稳定功能，提升瞄准表现" data-en="Adds gun stabilization to the BMP-1 for smoother aiming">为 BMP-1 添加炮稳定功能，提升瞄准表现</p>
-                    <a href="https://github.com/thebeninator/Stabilized-BMP-1" target="_blank" class="btn btn--outline btn--sm mod-link">
-                        <span data-zh="查看模组" data-en="View Mod">查看模组</span>
-                    </a>
-                </div>
+                <div class="mod-count" id="modCount"></div>
             </div>
-            <div class="more-mods-notice">
-                <p class="notice-text" data-zh="更多MOD适配中..." data-en="More MOD adaptations coming...">更多MOD适配中...</p>
+
+            <div class="tag-chips" id="tagChips" role="group" aria-label="Tag filter"></div>
+
+            <div class="mods-grid" id="modsGrid" aria-live="polite"></div>
+
+            <div class="mods-empty" id="modsEmpty" hidden>
+                <p data-zh="没有匹配的模组" data-en="No matching mods">没有匹配的模组</p>
             </div>
         </div>
-    </section>
+    </main>
+
+
+    <!-- Mod Detail Modal -->
+    <div class="modal detail-modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-panel detail-panel">
+            <!-- Detail Hero -->
+            <div class="detail-hero">
+                <div class="detail-hero-left">
+                    <p class="detail-eyebrow" data-zh="模组详情" data-en="MOD DETAIL">模组详情</p>
+                    <h2 class="detail-title" id="detailTitle">—</h2>
+                    <p class="detail-author" id="detailAuthor"></p>
+                    <div class="detail-badges" id="detailBadges"></div>
+                </div>
+                <button class="modal-close detail-close" data-close aria-label="Close">×</button>
+            </div>
+
+            <div class="detail-body">
+                <div class="detail-layout">
+                    <!-- Left column: description, tags, versions -->
+                    <div class="detail-main">
+                        <div class="detail-card">
+                            <h3 class="detail-card-title" data-zh="模组描述" data-en="Description">模组描述</h3>
+                            <div class="detail-desc" id="detailDesc"></div>
+                        </div>
+
+                        <div class="detail-card" id="detailTagsCard" hidden>
+                            <h3 class="detail-card-title" data-zh="标签" data-en="Tags">标签</h3>
+                            <div class="detail-tags" id="detailTags"></div>
+                        </div>
+
+                        <div class="detail-card" id="detailVersionsCard" hidden>
+                            <h3 class="detail-card-title" data-zh="支持的游戏版本" data-en="Supported Game Versions">支持的游戏版本</h3>
+                            <div class="detail-versions" id="detailVersions"></div>
+                        </div>
+                    </div>
+
+                    <!-- Right column: actions, related mods -->
+                    <aside class="detail-side">
+                        <div class="detail-card detail-actions-card">
+                            <h3 class="detail-card-title" data-zh="操作" data-en="Actions">操作</h3>
+                            <div class="detail-info-row" id="detailMainFile">
+                                <span class="detail-info-label" data-zh="主文件" data-en="Main file">主文件</span>
+                                <code class="detail-info-value" id="detailFileCode">—</code>
+                            </div>
+                            <div class="detail-info-row" id="detailConfigRow" hidden>
+                                <span class="detail-info-label" data-zh="配置项" data-en="Config">配置项</span>
+                                <button class="detail-config-link" id="detailConfigBtn" type="button">
+                                    <span id="detailConfigState">—</span>
+                                    <span class="detail-config-link-arrow">↗</span>
+                                </button>
+                            </div>
+                            <a class="mod-btn mod-btn--install detail-install" id="detailInstall" href="#">⬇ 安装</a>
+                            <a class="mod-btn mod-btn--github" id="detailGithub" href="#" target="_blank" rel="noopener">↗ GitHub</a>
+                        </div>
+
+                        <div class="detail-card" id="detailDepsCard" hidden>
+                            <h3 class="detail-card-title" data-zh="依赖模组" data-en="Dependencies">依赖模组</h3>
+                            <div class="detail-related" id="detailDeps"></div>
+                        </div>
+
+                        <div class="detail-card" id="detailConflictsCard" hidden>
+                            <h3 class="detail-card-title" data-zh="冲突模组" data-en="Conflicts">冲突模组</h3>
+                            <div class="detail-related" id="detailConflicts"></div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- About Section -->
     <section class="about">
         <div class="container">
             <div class="about-content">
-                <h2 class="section-title" data-zh="关于GHPC Mod Manager" data-en="About GHPC Mod Manager">关于GHPC Mod Manager</h2>
+                <h2 class="section-title" data-zh="关于 GHPC Mod Manager" data-en="About GHPC Mod Manager">关于 GHPC Mod Manager</h2>
                 <p class="about-text" data-zh="GHPC Mod Manager 是专为 Gunner HEAT PC 设计的现代化模组管理工具，采用 .NET 8.0 和 Material Design 3 构建，提供直观的用户界面和强大的功能。" data-en="GHPC Mod Manager is a modern mod management tool designed specifically for Gunner HEAT PC, built with .NET 8.0 and Material Design 3, offering an intuitive user interface and powerful features.">GHPC Mod Manager 是专为 Gunner HEAT PC 设计的现代化模组管理工具，采用 .NET 8.0 和 Material Design 3 构建，提供直观的用户界面和强大的功能。</p>
-                <p class="about-text" data-zh="支持多线程下载加速、自动检测游戏进程、内置翻译系统管理，以及完整的模组生命周期管理。" data-en="Features multi-threaded download acceleration, automatic game process detection, built-in translation system management, and complete mod lifecycle management. ">支持多线程下载加速、自动检测游戏进程、内置翻译系统管理，以及完整的模组生命周期管理。</p>
+                <p class="about-text" data-zh="支持多线程下载加速、自动检测游戏进程、内置翻译系统管理，以及完整的模组生命周期管理。" data-en="Features multi-threaded download acceleration, automatic game process detection, built-in translation system management, and complete mod lifecycle management.">支持多线程下载加速、自动检测游戏进程、内置翻译系统管理，以及完整的模组生命周期管理。</p>
             </div>
         </div>
     </section>
@@ -250,12 +223,45 @@
             <div class="footer-content">
                 <p class="footer-text">By: DrakeX_ (AKA RoyZ)</p>
                 <div class="footer-links">
-                    <a href="https://space.bilibili.com/3493285595187364" target="_blank" class="footer-link">Bilibili</a>
-                    <a href="https://github.com/RoyZ-iwnl/GHPC-Mod-Manager" target="_blank" class="footer-link">GitHub</a>
+                    <a href="https://space.bilibili.com/3493285595187364" target="_blank" rel="noopener" class="footer-link">Bilibili</a>
+                    <a href="https://github.com/RoyZ-iwnl/GHPC-Mod-Manager" target="_blank" rel="noopener" class="footer-link">GitHub</a>
+                    <a href="https://ifdian.net/a/GHPCMM" target="_blank" rel="noopener" class="footer-link footer-link--sponsor" data-zh="❤ 赞助" data-en="❤ Sponsor">❤ 赞助</a>
                 </div>
             </div>
         </div>
     </footer>
+
+    <!-- Config Options Modal -->
+    <div class="modal" id="configModal" role="dialog" aria-modal="true" aria-labelledby="configModalTitle" hidden>
+        <div class="modal-backdrop" data-close-config></div>
+        <div class="modal-panel config-panel">
+            <div class="modal-header">
+                <h3 class="modal-title" id="configModalTitle">配置项</h3>
+                <button class="modal-close" data-close-config aria-label="Close">×</button>
+            </div>
+            <div class="modal-body config-modal-body" id="configModalBody"></div>
+        </div>
+    </div>
+
+    <!-- Announcement Modal -->
+    <div class="modal" id="announceModal" role="dialog" aria-modal="true" aria-labelledby="announceModalTitle" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-panel">
+            <div class="modal-header">
+                <h3 class="modal-title" id="announceModalTitle" data-zh="公告" data-en="Announcements">公告</h3>
+                <button class="modal-close" data-close aria-label="Close">×</button>
+            </div>
+            <div class="modal-body" id="announceBody">
+                <div class="modal-loading" data-zh="加载中…" data-en="Loading…">加载中…</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" hidden>
+        <span id="toastMsg"></span>
+        <a id="toastLink" href="https://github.com/RoyZ-iwnl/GHPC-Mod-Manager/releases" target="_blank" rel="noopener" class="toast-link" data-zh="下载客户端" data-en="Get the client">下载客户端</a>
+    </div>
 
     <script src="app.js"></script>
 </body>
