@@ -626,7 +626,7 @@
     "ReleaseUrl": "https://api.github.com/repos/seagullwilleatyoursandwich-netizen/Fulda-Expansion-Pack/releases/latest",
     "TargetFileNameKeyword": ".zip",
     "MainBinaryFileName": "FuldaExpansion1989.dll",
-    "ConfigSectionName": "\"Fulda 1989 | Expansion Pack\"",
+    "ConfigSectionName": "\"Fulda Expansion Pack\"",
     "InstallMethod": "DirectRelease",
     "Requirements": [
       "VanillaAssetUtil"
