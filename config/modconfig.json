@@ -3120,5 +3120,33 @@
     "MainBinaryFileName": "T72B3A.dll",
     "ConfigSectionName": "T-72B3A",
     "InstallMethod": "DirectRelease"
+  },
+  {
+    "Id": "Challenger2TES",
+    "Name": {
+      "en-US": "Challenger 2 TES",
+      "zh-CN": "挑战者 2 TES"
+    },
+    "Author": "芝士大嘴蛙",
+    "Description": {
+      "en-US": "Adds the Challenger 2 TES as a standalone vehicle for the gunnery range and custom missions. Features animated tracks, a working suspension, X-ray interiors, gunner day and thermal sights, and a daylight commander panorama. War Thunder models and textures by Gaijin Entertainment, adapted for GHPC by DDDDWWWWDZW.",
+      "zh-CN": "新增独立载具挑战者 2 TES，可在靶场和自定义任务中使用。包含逐节履带动画、独立悬挂、X 光内构、炮手白光与热成像瞄具，以及车长白光周视仪。模型和贴图来自 Gaijin Entertainment 的《战争雷霆》，由 DDDDWWWWDZW 适配至 GHPC。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/Challenger-2-TES-Mods-For-GHPC/releases/latest",
+    "TargetFileNameKeyword": "Challenger2TES-",
+    "MainBinaryFileName": "Challenger2TES.dll",
+    "ConfigSectionName": "Challenger2TES",
+    "InstallMethod": "DirectRelease",
+    "Requirements": [],
+    "Conflicts": []
   }
 ]

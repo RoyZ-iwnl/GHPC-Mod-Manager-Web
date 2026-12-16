@@ -8998,6 +8998,21 @@
         "FCS Panel Language": ["ZH", "EN", "RU"],
         "Turret Azimuth Language": ["ZH", "EN", "RU"]
       }
+    },
+    "Challenger2TES": {
+      "ModId": "Challenger2TES",
+      "ConfigLabels": {
+        "CommanderSightKey": {
+          "zh-CN": "车长周视仪切换键",
+          "en-US": "Commander sight toggle key"
+        }
+      },
+      "ConfigComments": {
+        "Toggle the commander panoramic sight (Unity KeyCode)": {
+          "zh-CN": "切换车长周视仪（使用 Unity KeyCode 键名）",
+          "en-US": "Toggle the commander panoramic sight (Unity KeyCode)"
+        }
+      }
     }
   }
 }
