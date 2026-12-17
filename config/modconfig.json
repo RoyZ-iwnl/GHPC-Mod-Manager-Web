@@ -3148,5 +3148,60 @@
     "InstallMethod": "DirectRelease",
     "Requirements": [],
     "Conflicts": []
+  },
+  {
+    "Id": "Type59",
+    "Name": {
+      "en-US": "Type 59",
+      "zh-CN": "59式坦克"
+    },
+    "Author": "buaaerxuyang",
+    "Description": {
+      "en-US": "Adds a PRC Type 59 tank to the unit list: PRC emblem and hull numbers, Chinese gunner-sight reticle, Luna IR searchlight removed, reworked 100 mm gun and coaxial MG ammunition data",
+      "zh-CN": "在单位列表里加入 PRC 阵营的 59 式坦克：PRC 军徽与车号、中文炮长镜分划、拆掉 Luna 红外探照灯、重做 100 mm 炮与并列机枪的弹药数据"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/buaaerxuyang/ghpc_type-59/releases/latest",
+    "TargetFileNameKeyword": ".zip",
+    "MainBinaryFileName": "Type59Mod.dll",
+    "InstallMethod": "DirectRelease",
+    "Requirements": [],
+    "Conflicts": []
+  },
+  {
+    "Id": "HJ9",
+    "Name": {
+      "en-US": "HJ9/WZ550",
+      "zh-CN": "红箭-9/WZ550"
+    },
+    "Author": "buaaerxuyang",
+    "Description": {
+      "en-US": "chinese heavy ATGM launcher vehicle HJ9/WZ550 for gunner heat pc.",
+      "zh-CN": "中国重型反坦克导弹发射装置HJ9/WZ550"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/buaaerxuyang/ghpc_HJ9/releases/latest",
+    "TargetFileNameKeyword": ".zip",
+    "MainBinaryFileName": "HJ9.dll",
+    "InstallMethod": "DirectRelease",
+    "ConfigSectionName": "HJ-9",
+    "Requirements": [],
+    "Conflicts": []
   }
 ]

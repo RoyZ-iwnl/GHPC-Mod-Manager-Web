@@ -9013,6 +9013,75 @@
           "en-US": "Toggle the commander panoramic sight (Unity KeyCode)"
         }
       }
+    },
+    "HJ9": {
+      "ModId": "HJ9",
+      "ConfigLabels": {
+        "Enabled": {"zh-CN": "启用模组", "en-US": "Enabled"},
+        "Add to campaign roster": {"zh-CN": "添加至战役名单", "en-US": "Add to campaign roster"},
+        "Campaign prevalence": {"zh-CN": "战役出现权重", "en-US": "Campaign prevalence"},
+        "Campaign unlock after missions": {"zh-CN": "战役解锁所需任务数", "en-US": "Campaign unlock after missions"},
+        "ATGM trigger hold (seconds)": {"zh-CN": "导弹触发按压时长（秒）", "en-US": "ATGM trigger hold (seconds)"},
+        "ATGM max speed to fire (m/s)": {"zh-CN": "导弹发射最大速度（m/s）", "en-US": "ATGM max speed to fire (m/s)"},
+        "Paint shade": {"zh-CN": "涂装阴影", "en-US": "Paint shade"},
+        "Paint FLIR emission": {"zh-CN": "热成像发射强度", "en-US": "Paint FLIR emission"},
+        "Guidance timeout (seconds)": {"zh-CN": "制导超时（秒）", "en-US": "Guidance timeout (seconds)"},
+        "Missile speed": {"zh-CN": "导弹速度（m/s）", "en-US": "Missile speed"},
+        "Missile penetration": {"zh-CN": "导弹穿深（毫米）", "en-US": "Missile penetration"},
+        "Show guidance wire": {"zh-CN": "显示制导导线", "en-US": "Show guidance wire"}
+      },
+      "ConfigComments": {
+        "Enable the HJ-9 mod.": {
+          "zh-CN": "启用 HJ-9 模组。",
+          "en-US": "Enable the HJ-9 mod."
+        },
+        "Adds the HJ-9 to the Soviet campaign roster.": {
+          "zh-CN": "将 HJ-9 加入苏联战役名单。",
+          "en-US": "Adds the HJ-9 to the Soviet campaign roster."
+        },
+        "How common it is compared to other tanks (1 = as common as a typical tank).": {
+          "zh-CN": "与其他载具的相对出现频率（1 = 与普通载具相同）。",
+          "en-US": "How common it is compared to other tanks (1 = as common as a typical tank)."
+        },
+        "How many campaign missions you have to finish before it can turn up (0 = from the first mission).": {
+          "zh-CN": "载具解锁前需完成的战役任务数（0 = 从首 mission 可用）。",
+          "en-US": "How many campaign missions you have to finish before it can turn up (0 = from the first mission)."
+        },
+        "How long the fire button has to be held before a missile launches (the M2 Bradley TOW uses 1.5). 0 fires immediately.": {
+          "zh-CN": "按住发射按钮至导弹发射的时长（M2布拉德利TOW为1.5秒）。0 立即发射。",
+          "en-US": "How long the fire button has to be held before a missile launches (the M2 Bradley TOW uses 1.5). 0 fires immediately."
+        },
+        "The HJ-9 will not launch a missile above this speed (the M2 Bradley TOW uses 0.1, i.e. almost stopped).": {
+          "zh-CN": "载具速度超过此值时无法发射导弹（M2布拉德利TOW为0.1 m/s，即几乎静止）。",
+          "en-US": "The HJ-9 will not launch a missile above this speed (the M2 Bradley TOW uses 0.1, i.e. almost stopped)."
+        },
+        "Flat occlusion on the AFT09 paint: lower makes the whole vehicle darker, 1.0 is vanilla brightness (range 0.05-1).": {
+          "zh-CN": "AFT09涂装的平阴影：数值越低载具越暗，1.0为原版亮度（范围0.05-1）。",
+          "en-US": "Flat occlusion on the AFT09 paint: lower makes the whole vehicle darker, 1.0 is vanilla brightness (range 0.05-1)."
+        },
+        "How bright the vehicle reads in the thermal sight (the vanilla BRDM-2 uses 0.8).": {
+          "zh-CN": "热成像瞄具中的载具亮度（原版BRDM-2为0.8）。",
+          "en-US": "How bright the vehicle reads in the thermal sight (the vanilla BRDM-2 uses 0.8)."
+        },
+        "SACLOS guidance is ended this long after launch even if the missile is still flying, so the next missile can be loaded.": {
+          "zh-CN": "即使导弹仍在飞行，SACLOS制导也会在此时长后结束，以便装填下一枚导弹。",
+          "en-US": "SACLOS guidance is ended this long after launch even if the missile is still flying, so the next missile can be loaded."
+        },
+        "Flight speed of the HJ-9 missile in m/s. A guided missile in GHPC moves exactly at its ammo type's muzzle velocity every physics step, so this is the real flight speed (the vanilla TOW uses 278).": {
+          "zh-CN": "HJ-9导弹飞行速度（m/s）。GHPC中制导导弹每物理步严格按弹药类型的枪口速度移动，因此这是真实飞行速度（原版TOW为278）。",
+          "en-US": "Flight speed of the HJ-9 missile in m/s. A guided missile in GHPC moves exactly at its ammo type's muzzle velocity every physics step, so this is the real flight speed (the vanilla TOW uses 278)."
+        },
+        "RHA penetration of the HJ-9 missile in millimetres (the vanilla TOW uses 630). Everything else about the round stays vanilla TOW.": {
+          "zh-CN": "HJ-9导弹的RHA穿深（毫米）（原版TOW为630）。弹药其他特性保持原版TOW。",
+          "en-US": "RHA penetration of the HJ-9 missile in millimetres (the vanilla TOW uses 630). Everything else about the round stays vanilla TOW."
+        },
+        "Draw the missile's trailing guidance wire like the M2 Bradley's TOW does. The HJ-9 is radio-commanded, so the wire is hidden by default.": {
+          "zh-CN": "绘制导弹 trailing 制导导线（如M2布拉德利TOW）。HJ-9为无线电指令制导，因此导线默认隐藏。",
+          "en-US": "Draw the missile's trailing guidance wire like the M2 Bradley's TOW does. The HJ-9 is radio-commanded, so the wire is hidden by default."
+        }
+      },
+      "multiplechoice": {},
+      "singlechoice": {}
     }
   }
 }
