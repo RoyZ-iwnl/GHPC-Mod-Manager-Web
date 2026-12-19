@@ -2249,13 +2249,13 @@
   {
     "Id": "FSR4",
     "Name": {
-      "en-US": "FSR 4 Upscaling",
-      "zh-CN": "FSR 4上采样"
+      "en-US": "FSR 4 Upscaling + XeSS Frame Generation",
+      "zh-CN": "FSR 4 上采样 + XeSS 帧生成"
     },
-    "Author": "marsattackk",
+    "Author": "marsattackk, rhino2024",
     "Description": {
-      "en-US": "AMD FSR 4.1 in GHPC. The game renders at a lower resolution and FSR rebuilds the full picture, so you get more frames and better anti-aliasing than the game's own. Cards without FSR 4 get FSR 3.1.\nThis is a janky mod. GHPC is Direct3D 11 and FSR 4 only runs on Direct3D 12, so the mod runs FSR on a second device next to the game's and passes the frame back and forth every frame. It's a hack and it might give you glitches, crashes or worse performance. I've only tested it on my own PC (RX 9070 XT at 4K). If it doesn't work on yours, delete the DLL and you're back to the normal game.",
-      "zh-CN": "AMD FSR 4.1 技术应用于 GHPC 游戏中。该游戏在较低分辨率下运行，而 FSR 则能够重建完整的画面效果，因此相比游戏本身，使用该显卡可以获得更多的帧数以及更出色的抗锯齿效果。不具备 FSR 4 技术的显卡则只能使用 FSR 3.1 版本。最小化UI是一个轻量级界面优化模组，能隐藏版本号、控件提示和时间缩放显示，并提供默认启用的配置选项，如自定义HUD透明度和按键绑定，方便调整显示偏好。\n 这是一个有问题的模组。GHPC 支持 Direct3D 11，而 FSR 4 则仅能在 Direct3D 12 上运行。因此，这个模组会在游戏的另一个设备上运行 FSR，从而逐帧传递画面。这是一种作弊手段，可能会导致各种问题、崩溃，甚至性能下降。我只在我自己的电脑上测试过这个模组（使用的是 RX 9070 XT 显卡，分辨率 4K）。如果你的电脑无法运行这个模组，请删除，这样就能恢复到正常游戏状态了。"
+      "en-US": "AMD FSR 4.1 upscaling in GHPC, plus Intel XeSS frame generation (XeFG) from the XeSS FG fork. By default XeSS frame generation is on and FSR super resolution is off (FSR stays at 1x and only supplies the depth/motion data XeSS needs); turn on 'SuperResolution' in the mod settings to restore FSR upscaling. XeSS FG inserts one generated frame between every two rendered frames through a second D3D12 swap chain and works on AMD and other DirectX 12 GPUs. Cards without FSR 4 get FSR 3.1. F9 cycles modes (NativeAA/Quality/Balanced/Performance/UltraPerformance/Auto/Off); while XeSS FG is active the game is switched from exclusive fullscreen to borderless.\nThis is a janky mod. GHPC is Direct3D 11 and FSR 4 only runs on Direct3D 12, so the mod runs FSR on a second device next to the game's and passes the frame back and forth every frame. It's a hack and it might give you glitches, crashes or worse performance. Intel XeSS frame generation is an optional component powered by Intel XeSS; this mod is not affiliated with or endorsed by Intel. If it doesn't work on your machine, delete the DLL and you're back to the normal game. Requires MelonLoader 0.7.3+; tested on 0.1.0-alpha+20261014. Ships no game models or textures: only native DLLs (AMD FidelityFX and Intel XeSS) are embedded in the mod.",
+      "zh-CN": "在 GHPC 中使用 AMD FSR 4.1 上采样，并集成 Intel XeSS 帧生成（XeFG）。默认开启 XeSS 帧生成、关闭 FSR 超分辨率（此时 FSR 保持 1x，仅提供 XeSS 所需的深度/运动数据）；在模组设置中打开 SuperResolution 即可恢复 FSR 上采样。XeSS 帧生成通过第二个 D3D12 交换链在每两帧渲染帧之间插入一帧生成帧，适用于 AMD 及其他 DirectX 12 显卡。不支持 FSR 4 的显卡使用 FSR 3.1。F9 循环切换模式（NativeAA/Quality/Balanced/Performance/UltraPerformance/Auto/Off）；XeSS 帧生成开启时，游戏会从独占全屏自动切换到无边框全屏。\n这是一个实验性模组。GHPC 使用 Direct3D 11，而 FSR 4 只在 Direct3D 12 上运行，所以模组会在游戏设备之外再开一个设备运行 FSR，并逐帧传递画面。这属于 hack 手段，可能出现画面异常、崩溃或性能下降。Intel XeSS 帧生成是由 Intel XeSS 提供的可选组件，本模组与 Intel 无关联，也未获 Intel 认可。如果你的机器无法运行，删除 DLL 即可恢复原版游戏。需要 MelonLoader 0.7.3+，已在 0.1.0-alpha+20261014 测试。模组不含游戏模型或贴图，仅在程序内嵌了原生 DLL（AMD FidelityFX 与 Intel XeSS）。"
     },
     "Tags": {
       "utility": {
@@ -2266,10 +2266,13 @@
     "SupportedGameVersions": [
       "20261014"
     ],
-    "ReleaseUrl": "https://api.github.com/repos/marsattackk/GHPC-FSR4/releases/latest",
+    "ReleaseUrl": "https://api.github.com/repos/rhino2024/GHPC-FSR4-XeFG/releases/latest",
     "TargetFileNameKeyword": ".zip",
     "MainBinaryFileName": "FSR4.dll",
-    "ConfigSectionName": "FSR4_Performance",
+    "ConfigSectionName": [
+      "FSR 4",
+      "FSR4_Performance"
+    ],
     "InstallMethod": "DirectRelease"
   },
   {

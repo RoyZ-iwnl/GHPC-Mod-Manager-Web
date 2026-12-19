@@ -8067,47 +8067,115 @@
     "FSR4": {
       "ModId": "FSR4",
       "ConfigLabels": {
+        "Enabled": {
+          "zh-CN": "总开关",
+          "en-US": "Enabled"
+        },
+        "Quality": {
+          "zh-CN": "画质模式",
+          "en-US": "Quality"
+        },
+        "Sharpness": {
+          "zh-CN": "锐化强度",
+          "en-US": "Sharpness"
+        },
+        "FrameGeneration": {
+          "zh-CN": "AMD 帧生成",
+          "en-US": "AMD frame generation"
+        },
+        "XeSSFrameGeneration": {
+          "zh-CN": "XeSS 帧生成",
+          "en-US": "XeSS frame generation"
+        },
+        "SuperResolution": {
+          "zh-CN": "FSR 超分辨率",
+          "en-US": "FSR super resolution"
+        },
+        "Cycle key": {
+          "zh-CN": "切换模式按键",
+          "en-US": "Cycle key"
+        },
+        "Show mode on screen": {
+          "zh-CN": "在屏幕上显示模式",
+          "en-US": "Show mode on screen"
+        },
+        "Target frame rate": {
+          "zh-CN": "目标帧率",
+          "en-US": "Target frame rate"
+        },
+        "Auto minimum scale": {
+          "zh-CN": "自动最小缩放",
+          "en-US": "Auto minimum scale"
+        },
+        "Auto maximum scale": {
+          "zh-CN": "自动最大缩放",
+          "en-US": "Auto maximum scale"
+        },
         "FpCameraIdle": {
           "zh-CN": "第一人称相机空闲时停止渲染",
-          "en-US": "FpCameraIdle"
+          "en-US": "First-person camera off while it draws nothing"
         },
         "FpCameraNoShadows": {
           "zh-CN": "第一人称相机不渲染阴影",
-          "en-US": "FpCameraNoShadows"
+          "en-US": "First-person camera: no shadow map"
         },
         "InstancerCameraFilter": {
           "zh-CN": "实例化器相机过滤",
-          "en-US": "InstancerCameraFilter"
+          "en-US": "Vegetation instancer: only cameras that show it"
         },
         "DistortionCameraForward": {
           "zh-CN": "畸变相机使用正向渲染",
-          "en-US": "DistortionCameraForward"
+          "en-US": "Heat-haze camera: forward rendering"
         },
         "MapCameraIdle": {
           "zh-CN": "地图相机空闲时停止渲染",
-          "en-US": "MapCameraIdle"
+          "en-US": "Map camera off while the map is closed"
         }
       },
       "ConfigComments": {
-        "The game's first-person camera (binoculars, hands) renders every frame even when it has nothing to draw. Off while the first-person figure is hidden (or its culling mask is empty), back the same frame it shows.": {
-          "zh-CN": "游戏的第一人称相机（望远镜、手部）即使没有可绘制内容也会每帧渲染。第一人称模型隐藏时（或其剔除遮罩为空）停止渲染，显示的同一帧恢复渲染。",
-          "en-US": "The game's first-person camera (binoculars, hands) renders every frame even when it has nothing to draw. Off while the first-person figure is hidden (or its culling mask is empty), back the same frame it shows."
+        "Upscale the game with AMD FSR 4.1 (FSR 3.1 on GPUs without FSR 4).": {
+          "zh-CN": "用 AMD FSR 4.1 为游戏做上采样（不支持 FSR 4 的显卡使用 FSR 3.1）。",
+          "en-US": "Upscale the game with AMD FSR 4.1 (FSR 3.1 on GPUs without FSR 4)."
         },
-        "While the first-person camera renders, the sun's shadow map is not rendered a second time for it.": {
-          "zh-CN": "第一人称相机渲染时，不再为它重复渲染太阳的阴影贴图。",
-          "en-US": "While the first-person camera renders, the sun's shadow map is not rendered a second time for it."
+        "NativeAA (1x, anti-aliasing only), Quality (1.5x), Balanced (1.7x), Performance (2x), UltraPerformance (3x), or Auto (the scale follows 'Target frame rate', between 'Auto minimum scale' and 'Auto maximum scale').": {
+          "zh-CN": "NativeAA（1x，仅抗锯齿）、Quality（1.5x）、Balanced（1.7x）、Performance（2x）、UltraPerformance（3x），或 Auto（按目标帧率在自动最小缩放和自动最大缩放之间自动调节）。",
+          "en-US": "NativeAA (1x, anti-aliasing only), Quality (1.5x), Balanced (1.7x), Performance (2x), UltraPerformance (3x), or Auto (the scale follows 'Target frame rate', between 'Auto minimum scale' and 'Auto maximum scale')."
         },
-        "The game's grass and detail instancer prepares its meshes for every camera, also cameras that cannot show them (the first-person camera, the rain-distortion camera, the track-marks camera, FSR's presenter). Those are skipped.": {
-          "zh-CN": "游戏的草地和细节实例化器会为每个相机准备网格，包括无法显示这些内容的相机（第一人称相机、雨水畸变相机、履带印相机、FSR呈现器）。这些相机会被跳过。",
-          "en-US": "The game's grass and detail instancer prepares its meshes for every camera, also cameras that cannot show them (the first-person camera, the rain-distortion camera, the track-marks camera, FSR's presenter). Those are skipped."
+        "Extra sharpening, 0 (none) to 1.": {
+          "zh-CN": "额外锐化，0（无）到 1。",
+          "en-US": "Extra sharpening, 0 (none) to 1."
         },
-        "The game's heat-haze / exhaust-shimmer / rain-distortion camera renders a full-screen deferred pass for objects that are all transparent. Forward rendering gives the same picture without that pass.": {
-          "zh-CN": "游戏的热浪/排气闪烁/雨水畸变相机会为完全透明的物体执行全屏延迟渲染通道。正向渲染无需该通道即可获得相同画面。",
-          "en-US": "The game's heat-haze / exhaust-shimmer / rain-distortion camera renders a full-screen deferred pass for objects that are all transparent. Forward rendering gives the same picture without that pass."
+        "AMD frame generation: one generated frame between every two rendered ones (needs FSR on, any mode). Off by default.": {
+          "zh-CN": "AMD 帧生成：每两帧渲染帧之间插入一帧生成帧（需要开启 FSR，任意模式）。默认关闭。",
+          "en-US": "AMD frame generation: one generated frame between every two rendered ones (needs FSR on, any mode). Off by default."
         },
-        "The game's map camera redraws the map every frame, also while the map screen is closed. Off while the map is not on screen, back the same frame it opens.": {
-          "zh-CN": "游戏的地图相机会每帧重绘地图，即使地图界面处于关闭状态。地图不在屏幕上时停止渲染，打开地图的同一帧恢复渲染。",
-          "en-US": "The game's map camera redraws the map every frame, also while the map screen is closed. Off while the map is not on screen, back the same frame it opens."
+        "XeSS frame generation (Intel XeFG): one generated frame between every two rendered ones, using a second D3D12 swap chain. Works on AMD and other DirectX 12 GPUs and takes priority over AMD frame generation when both are on.": {
+          "zh-CN": "XeSS 帧生成（Intel XeFG）：使用第二个 D3D12 交换链，在每两帧渲染帧之间插入一帧生成帧。可用于 AMD 及其他 DirectX 12 显卡，在两者同时开启时优先于 AMD 帧生成。",
+          "en-US": "XeSS frame generation (Intel XeFG): one generated frame between every two rendered ones, using a second D3D12 swap chain. Works on AMD and other DirectX 12 GPUs and takes priority over AMD frame generation when both are on."
+        },
+        "FSR upscaling. Off by default: FSR stays at 1x (no resolution increase) and only provides the depth/motion data XeSS frame generation needs.": {
+          "zh-CN": "FSR 上采样。默认关闭：关闭时 FSR 保持 1x（不提升分辨率），只提供 XeSS 帧生成所需的深度/运动数据。",
+          "en-US": "FSR upscaling. Off by default: FSR stays at 1x (no resolution increase) and only provides the depth/motion data XeSS frame generation needs."
+        },
+        "Key that steps through the modes while playing: NativeAA, Quality, Balanced, Performance, UltraPerformance, Auto, Off (a Unity KeyCode name; None for no key).": {
+          "zh-CN": "游戏中切换模式的按键：NativeAA、Quality、Balanced、Performance、UltraPerformance、Auto、Off（Unity KeyCode 名称；None 表示不绑定）。",
+          "en-US": "Key that steps through the modes while playing: NativeAA, Quality, Balanced, Performance, UltraPerformance, Auto, Off (a Unity KeyCode name; None for no key)."
+        },
+        "Show the new mode at the top of the screen for a moment when the cycle key is pressed.": {
+          "zh-CN": "按下切换键时，在屏幕顶部短暂显示新模式的名称。",
+          "en-US": "Show the new mode at the top of the screen for a moment when the cycle key is pressed."
+        },
+        "Auto mode: the frame rate the render scale aims for; 0 = the display's refresh rate.": {
+          "zh-CN": "Auto 模式：渲染缩放的目标帧率；0 表示显示器刷新率。",
+          "en-US": "Auto mode: the frame rate the render scale aims for; 0 = the display's refresh rate."
+        },
+        "Auto mode: the smallest upscaling ratio (1.0 = render at display size, as NativeAA).": {
+          "zh-CN": "Auto 模式：最小上采样倍率（1.0 = 以显示分辨率渲染，等同 NativeAA）。",
+          "en-US": "Auto mode: the smallest upscaling ratio (1.0 = render at display size, as NativeAA)."
+        },
+        "Auto mode: the largest upscaling ratio (2.0 = half the display's width and height, as Performance).": {
+          "zh-CN": "Auto 模式：最大上采样倍率（2.0 = 以显示宽度和高度的一半渲染，等同 Performance）。",
+          "en-US": "Auto mode: the largest upscaling ratio (2.0 = half the display's width and height, as Performance)."
         }
       },
       "multiplechoice": {},
