@@ -2273,6 +2273,39 @@
     "InstallMethod": "DirectRelease"
   },
   {
+    "Id": "FSR4XeSS",
+    "Name": {
+      "en-US": "FSR 4 + XeSS Frame Generation",
+      "zh-CN": "FSR 4 + XeSS 帧生成"
+    },
+    "Author": "rhino2024",
+    "Description": {
+      "en-US": "Standalone fork of marsattackk's FSR 4 Upscaling with Intel XeSS frame generation (XeFG) added. Do not install together with 'FSR 4 Upscaling' (both hook the same present/upscaler path) - use one or the other. By default XeSS frame generation is on and FSR super resolution is off (FSR stays at 1x and only supplies the depth/motion data XeSS needs); turn on 'SuperResolution' in the mod settings to restore FSR upscaling. XeSS FG inserts one generated frame between every two rendered frames through a second D3D12 swap chain; it works on AMD and other DirectX 12 GPUs and takes priority over AMD frame generation when both are on. Cards without FSR 4 get FSR 3.1. F9 cycles modes (NativeAA/Quality/Balanced/Performance/UltraPerformance/Auto/Off); while XeSS FG is active the game is switched from exclusive fullscreen to borderless.\nThis is a janky mod. GHPC is Direct3D 11 and FSR 4 only runs on Direct3D 12, so the mod runs FSR on a second device next to the game's and passes the frame back and forth every frame. It's a hack and it might give you glitches, crashes or worse performance. Intel XeSS frame generation is an optional component powered by Intel XeSS; this mod is not affiliated with or endorsed by Intel. Based on marsattackk's FSR 4 Upscaling (GPL-3.0). Requires MelonLoader 0.7.3+; tested on 0.1.0-alpha+20261014. Ships no game models or textures: only code and native DLLs (AMD FidelityFX and Intel XeSS) embedded in the mod.",
+      "zh-CN": "独立模组：在 marsattackk 的 FSR 4 上采样基础上加入 Intel XeSS 帧生成（XeFG）。不要与原版「FSR 4 上采样」同时安装（两者挂接同一条 Present/上采样路径），二选一。默认开启 XeSS 帧生成、关闭 FSR 超分辨率，此时 FSR 保持 1x，只提供 XeSS 需要的深度/运动数据；在模组设置里打开 SuperResolution 可恢复 FSR 上采样。XeSS 帧生成通过第二个 D3D12 交换链在每两帧渲染帧之间插入一帧生成帧，AMD 和其他 DirectX 12 显卡都能用，同时开启 AMD 帧生成时以 XeSS 为准。不支持 FSR 4 的显卡使用 FSR 3.1。F9 循环切换模式（NativeAA/Quality/Balanced/Performance/UltraPerformance/Auto/Off）；XeSS 帧生成开启时，游戏会从独占全屏自动切换到无边框全屏。\n这是一个很糙的模组（hack）。GHPC 使用 Direct3D 11，而 FSR 4 只能在 Direct3D 12 上运行，所以模组在游戏设备旁边另开一个设备跑 FSR，每帧来回传递帧数据。它可能会带来画面异常、崩溃或性能下降。Intel XeSS 帧生成是 Intel XeSS 提供的可选组件，本模组与 Intel 无关，也未获 Intel 认可。基于 marsattackk 的 FSR 4 Upscaling（GPL-3.0）。需要 MelonLoader 0.7.3+；在 0.1.0-alpha+20261014 上测试。模组不包含游戏模型或贴图：只有代码和内嵌的原生 DLL（AMD FidelityFX 与 Intel XeSS）。"
+    },
+    "Tags": {
+      "utility": {
+        "zh-CN": "实用工具",
+        "en-US": "Utility"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261014",
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/rhino2024/GHPC-FSR4-XeFG/releases/latest",
+    "TargetFileNameKeyword": ".zip",
+    "MainBinaryFileName": "FSR4XeSS.dll",
+    "ConfigSectionName": [
+      "FSR 4",
+      "FSR4_Performance"
+    ],
+    "InstallMethod": "DirectRelease",
+    "Conflicts": [
+      "FSR4"
+    ]
+  },
+  {
     "Id": "ATAC",
     "Name": {
       "en-US": "Any Tank Any Campaign",
