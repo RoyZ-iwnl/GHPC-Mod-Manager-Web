@@ -7,6 +7,9 @@
 
 ## Announcement
 
+### 2026-12-21
+- v1.4.1 is now available with support for MelonLoader v0.7.4 and a new TOML code editor. You can also opt in to prerelease versions of mods in Settings. See the [changelog](#v141).
+
 ### 2026-12-01
 - v1.4.0 stable release is now available with no-admin by default, atom-feed version check, mod recommendations, game version auto-disable, and UX polish. See the [changelog](#v140) below for details.
 
@@ -114,6 +117,28 @@
 - GHPC version 20250902 has been released. Some mods may not be compatible. Please install or update accordingly.
 
 ## Changelog
+
+### v1.4.1
+
+#### MelonLoader compatibility and safer upgrades
+- The manager now recognizes winhttp.dll in MelonLoader v0.7.4 and still supports version.dll and dobby.dll in older versions. It correctly detects whether MelonLoader is installed and enabled without mistaking it for BepInEx.
+- Before removing the current version, the manager downloads and verifies the new package and checks for loader conflicts. It stops the upgrade if removal is unsafe and protects other loaders’ winhttp.dll files from deletion or replacement.
+
+#### Mod configuration editor
+- Switch between the visual editor and the new TOML code editor. Edit just the current mod’s settings or the entire file. Code mode offers syntax highlighting, Ctrl+Space for autocomplete, and Ctrl+S to save.
+- The editor checks for external changes before saving to avoid overwriting them. It stays open if saving fails and warns you before closing with unsaved changes.
+- Improved TOML handling for unquoted MelonLoader setting names containing non-ASCII characters, including Chinese characters.
+
+#### Mod versions and browsing
+- Choose stable releases only or include mod prereleases in Settings. Saving your choice immediately refreshes the version list and update results.
+- Long mod lists scroll more smoothly, and the browser switches to two columns only when there’s enough room for the cards.
+
+#### Other fixes
+- Downloads now retry after proxy timeouts or connection resets, but not when you cancel them yourself.
+- Fixed misplaced error messages in the download manager. Hover over a truncated status message to read it in full.
+- Detailed logs for individual settings and comments now appear only in developer mode.
+
+Release Version: Si (祀)
 
 ### v1.4.0
 #### feat: Release version 1.4.0 with no-admin by default, atom-feed version check, mod recommendations, game version auto-disable, and UX polish
