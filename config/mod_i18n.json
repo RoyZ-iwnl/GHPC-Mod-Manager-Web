@@ -9199,7 +9199,65 @@
       },
       "multiplechoice": {},
       "singlechoice": {}
+    },
+    "Leopard2A8Trophy": {
+      "ModId": "Leopard2A8Trophy",
+      "ConfigLabels": {
+        "Skin": {
+          "zh-CN": "涂装方案",
+          "en-US": "Paint scheme"
+        },
+        "TextureResolution": {
+          "zh-CN": "贴图精度",
+          "en-US": "Texture resolution"
+        },
+        "ArmorCoefficient": {
+          "zh-CN": "装甲强度系数",
+          "en-US": "Armour multiplier"
+        },
+        "Ammo": {
+          "zh-CN": "APFSDS 弹种",
+          "en-US": "APFSDS round"
+        }
+      },
+      "ConfigComments": {
+        "Paint scheme: factory, nato, desert, winter, parade": {
+          "zh-CN": "涂装方案：factory / nato / desert / winter / parade",
+          "en-US": "Paint scheme: factory, nato, desert, winter, parade"
+        },
+        "Texture detail: 2k or 4k. 4k is sharper up close but needs far more video memory and load time": {
+          "zh-CN": "贴图精度：2k 或 4k。4k 近看更清晰，但显存和加载时间消耗大得多",
+          "en-US": "Texture detail: 2k or 4k. 4k is sharper up close but needs far more video memory and load time"
+        },
+        "Armour strength multiplier over the L2A8 candidate values (1 = unvalidated authoring baseline, 0.3-3; not measured real-world protection)": {
+          "zh-CN": "在 L2A8 候选装甲数值上的强度倍率（1 = 未验证的作者基线，范围 0.3-3；不是实测真实防护）",
+          "en-US": "Armour strength multiplier over the L2A8 candidate values (1 = unvalidated authoring baseline, 0.3-3; not measured real-world protection)"
+        },
+        "APFSDS round: dm53 (1750 m/s) or dm73 (1780 m/s)": {
+          "zh-CN": "APFSDS 弹种：dm53（1750 m/s）或 dm73（1780 m/s）",
+          "en-US": "APFSDS round: dm53 (1750 m/s) or dm73 (1780 m/s)"
+        }
+      },
+      "multiplechoice": {},
+      "singlechoice": {
+        "Skin": [
+          "factory",
+          "nato",
+          "desert",
+          "winter",
+          "parade"
+        ],
+        "TextureResolution": [
+          "2k",
+          "4k"
+        ],
+        "Ammo": [
+          "dm53",
+          "dm73"
+        ]
+      }
     }
+
   }
 }
 
