@@ -3236,5 +3236,31 @@
     "ConfigSectionName": "HJ-9",
     "Requirements": [],
     "Conflicts": []
+  },
+  {
+    "Id": "Leopard2A8Trophy",
+    "Name": {
+      "en-US": "Leopard 2A8 (Trophy Test)",
+      "zh-CN": "豹 2A8（Trophy 测试版）"
+    },
+    "Author": "yuanshan2800",
+    "Description": {
+      "en-US": "Adds a standalone Leopard 2A8 test vehicle (unit key LEO2A8T) for the gunnery range and custom missions, built on the vanilla LEO2A3 donor. Includes bundled A8 exterior/interior art, Trophy APS v0.1 with ring HUD, enhanced lighting, CITV sector scan and cover, LWR threat warning and audio, an automatic roof AA MG station (2 km, enemy infantry/ATGM prioritized, line-of-sight gated), stationary five-round burst loading (5.2 s reloads), suspension/overdrive tuning, and flexible antennas and mud flaps. Test build: some recent features are not fully re-verified in game; see README and Release notes for known issues and credits. Do not load the old Leopard2A8.dll at the same time.",
+      "zh-CN": "新增独立豹 2A8 测试载具（单位键 LEO2A8T），可在靶场和自定义任务中使用，使用本体 LEO2A3 作为供体。包含随包提供的 A8 外观/内饰素材、带环形 HUD 的 Trophy 主动防御 v0.1、增强灯光、CITV 扇区扫视与遮光罩、LWR 威胁告警与音效、车顶 AA 高机自动武器站（2 km，优先反坦克/ATGM 步兵，受视线遮挡限制）、停车五发爆发装填（每发 5.2 秒装填）、悬挂/超速调校，以及柔性天线和挡泥板摆动。测试版：部分近期功能尚未完全进游戏复测；已知问题与素材署名见 README 和 Release 说明。不要与原版 Leopard2A8.dll 同时加载。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/yuanshan2800/Leopard2A8Trophy/releases/latest",
+    "TargetFileNameKeyword": "Leopard2A8Trophy",
+    "MainBinaryFileName": "Leopard2A8Trophy.dll",
+    "ConfigSectionName": "Leopard2A8Trophy",
+    "InstallMethod": "DirectRelease"
   }
 ]
