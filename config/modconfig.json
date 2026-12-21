@@ -3263,4 +3263,34 @@
     "ConfigSectionName": "Leopard2A8Trophy",
     "InstallMethod": "DirectRelease"
   }
+  ,
+  {
+    "Id": "Leopard2A8NO",
+    "Name": {
+      "en-US": "Leopard 2A8NO",
+      "zh-CN": "豹 2A8NO"
+    },
+    "Author": "roma19s1",
+    "Description": {
+      "en-US": "Standalone Leopard 2A8NO full package featuring Laser Warning System (LWS), fully functional Trophy APS, DM73 APFSDS, D-Tech armor, and automatic target tracking. Replaces the stock Leopard 2A2. Retopologized War Thunder model and textures: Gaijin Entertainment; base framework: AIM.",
+      "zh-CN": "独立豹 2A8NO 完整包，配备激光告警系统（LWS）、完整可用的 Trophy 主动防御系统、DM73 尾翼稳定脱壳穿甲弹、D-Tech 复合装甲以及自动目标跟踪功能，替换原版豹 2A2。模型与贴图源自《战争雷霆》（Gaijin Entertainment），基础框架来自 AIM。"
+    },
+    "Tags": {
+      "ReplaceVehicle": {
+        "zh-CN": "载具替换",
+        "en-US": "Replace Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/roma19s1/Leopard2A8NO-for-GHPC/releases/latest",
+    "TargetFileNameKeyword": ".zip",
+    "MainBinaryFileName": "Leopard2A8NO.dll",
+    "InstallMethod": "DirectRelease",
+    "Requirements": [],
+    "Conflicts": [
+      "Leopard2A7HU"
+    ]
+  }
 ]
