@@ -1894,6 +1894,7 @@
   },
   {
     "Id": "CameraTrans",
+    "Author": "QwertyRyo",
     "Name": {
       "en-US": "Camera Transitions",
       "zh-CN": "载具间平滑切换"
@@ -1914,6 +1915,32 @@
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/Camera-Transitions-Mod/releases/latest",
     "TargetFileNameKeyword": ".dll",
     "MainBinaryFileName": "Camera_Rework.dll",
+    "InstallMethod": "DirectRelease"
+  },
+  {
+    "Id": "HitCamera",
+    "Author": "QwertyRyo",
+    "Name": {
+      "en-US": "Hit Camera",
+      "zh-CN": "命中特写"
+    },
+    "Description": {
+      "en-US": "This mod adds a hit camera feature to the game, allowing you to see close-up slow-motion shots of your hits or near misses on enemy units, as well as shots of flying at or near your vehicle.\nBy default, the minimum caliber to qualify for a slow-motion hit is 65mm. You can change thi\nThis mod also supports slow-motion hitcams on Drozd interceptions from the Pact Increased Lethality (PIL) mod by ATLAS. A feature to disable hitcams from Drozd interceptions is in the works, but is not yet implemented.\nTo install; download the .DLL from the latest release and place it in your MelonLoader/Mods folder. The mod will automatically create a settings file in the MelonPreferences.cfg file on game startup.\nKnown Issues:\nSometimes the hit camera will position itself through a building. If this happens commonly, please turn on debug logs in the MelonPreferences.cfg settings.",
+      "zh-CN": "该模组为游戏添加了一个命中镜头功能，让你能够看到对敌方单位造成命中或擦肩的特写慢动作画面，以及飞行中或在车辆附近发生的射击画面。\n默认情况下，符合慢动作命中的最小口径为65毫米。你可以在模组的设置中更改此数值。不过我强烈建议将其保持在50毫米以上，否则自动炮火射击会过于频繁地触发命中镜头。\n你还可以在Q菜单中切换游戏中命中镜头的触发频率。0%表示命中镜头永远不会触发；100%表示符合条件的命中将始终触发命中镜头。\n该模组还支持由ATLAS的Pact Increased Lethality（PIL）模组提供的来自Drozd拦截时的慢动作命中镜头。目前有一项功能正在开发中，用于禁用来自Drozd拦截时的命中镜头，但尚未实现。\n安装方法：从最新版本下载.DLL文件，并将其放置在你的MelonLoader/Mods文件夹中。该模组将在游戏启动时自动在 MelonPreferences.cfg 文件中创建一个设置文件。\n已知问题：\n有时命中摄像机会通过建筑物自行定位。如果这种情况较为常见，请在 MelonPreferences.cfg 设置中开启调试日志。"
+    },
+    "Tags": {
+      "enhancement": {
+        "zh-CN": "游戏增强",
+        "en-US": "Game Enhancement"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261130"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC-Hit-Camera-Mod/releases/latest",
+    "TargetFileNameKeyword": ".dll",
+    "MainBinaryFileName": "GHPC_Hit_Camera_Mod.dll",
+    "ConfigSectionName": "",
     "InstallMethod": "DirectRelease"
   },
   {

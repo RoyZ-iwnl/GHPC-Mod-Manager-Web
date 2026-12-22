@@ -9256,6 +9256,25 @@
           "dm73"
         ]
       }
+    },
+    "HitCamera": {
+      "ModId": "HitCamera",
+      "ConfigLabels": {
+        "Enable Debug Logging": {"zh-CN": "启用调试日志", "en-US": "Enable Debug Logging"},
+        "Minimum Hitcam Caliber": {"zh-CN": "最小击中摄像机口径", "en-US": "Minimum Hitcam Caliber"}
+      },
+      "ConfigComments": {
+        "Setting to True logs the timestamp, shot origin, target and every camera placement attempt each time the hit camera starts. Turning this feature on will help with debugging and reporting issues.": {
+          "zh-CN": "设为 true 时，在击中摄像机启动时记录时间戳、射击起点、目标，以及每次摄像机放置尝试。启用此功能有助于调试和报告问题。",
+          "en-US": "Setting to True logs the timestamp, shot origin, target and every camera placement attempt each time the hit camera starts. Turning this feature on will help with debugging and reporting issues."
+        },
+        "The minimum caliber (in mm) of rounds that will trigger the hit camera. Rounds smaller than caliber will not trigger the hit camera.": {
+          "zh-CN": "触发击中摄像机的最小口径（毫米）。口径小于该值的弹药不会触发击中摄像机。",
+          "en-US": "The minimum caliber (in mm) of rounds that will trigger the hit camera. Rounds smaller than caliber will not trigger the hit camera."
+        }
+      },
+      "multiplechoice": {},
+      "singlechoice": {}
     }
 
   }
