@@ -17,7 +17,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Dami1189/ghpc-combat-overhaul/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -43,7 +43,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Dami1189/ghpc-task-force/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -69,7 +69,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Dami1189/phase-line/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -126,7 +126,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/Pact-Increased-Lethality/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -160,7 +160,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/M1A1Abrams/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -257,7 +257,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/RoyZ-iwnl/UnderdogsEnhanced/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -316,7 +316,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/Stabilized-BMP-1/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -404,7 +404,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/M2BradleyExtended/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -621,7 +621,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/seagullwilleatyoursandwich-netizen/Fulda-Expansion-Pack/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -707,7 +707,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/M113-TOW/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -948,7 +948,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/bigmalesheep/GHPC_T-90M/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -977,7 +977,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/CanadianLeopards/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -1006,7 +1006,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_Accurate_BMP2/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1031,7 +1031,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Vical-GD/GHPC-Weapon-Sound-Replacement-Mod/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -1059,7 +1059,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/M2-Bradley-Sound-Replacement/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -1122,7 +1122,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_Music_Controller/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1148,7 +1148,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/NVA-Voice-Patch/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1199,7 +1199,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/FireRateToggle/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1228,7 +1228,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/BinoAim/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1254,7 +1254,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/lucaspevidor/FastRestock/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1280,7 +1280,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/RoyZ-iwnl/LoadoutManager/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1306,7 +1306,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/aeiou6-db/AmmoUpgradePack/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1335,7 +1335,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/HE-Frag-Variable-Fuses/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1360,7 +1360,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/Faster-Ballistics-Indexing/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1385,7 +1385,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/Pact-Night-Sight-Illumination/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1410,7 +1410,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/SquadLeaders/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -1435,7 +1435,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/VDV-Soviet-Airborne/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -1461,7 +1461,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/Pact-Azimuth-Indicator/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1512,7 +1512,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/PactGreenTracers/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1538,7 +1538,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/CustomizerUnrestricted/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1563,7 +1563,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_Ammo_UI_Extended/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1648,7 +1648,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_MOD_Guaranteed_Camo_Net/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1674,7 +1674,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/Dust-Reducer-Mod/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1700,7 +1700,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/WpsxX/GHPC-CustomFireSupport/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -1728,7 +1728,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_Artillery_Rework/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1756,7 +1756,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC-DPICM-Mod/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1782,7 +1782,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_Crew_Panic_Customizer/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1808,7 +1808,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC-Chat-Rework/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1860,7 +1860,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_Exclude_Autocannon_AAR/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -1935,7 +1935,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC-Hit-Camera-Mod/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2016,7 +2016,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/InfiniteAmmo/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2099,7 +2099,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/k4yt3x/GHPCESP/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2127,7 +2127,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/No-Smoking-on-the-Range/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2152,7 +2152,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/Always-Restock/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2178,7 +2178,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/Random-Night-Battles/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2204,7 +2204,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/VanillaAssetUtil/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2262,7 +2262,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/thebeninator/MinHud/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2318,7 +2318,7 @@
     },
     "SupportedGameVersions": [
       "20261014",
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/rhino2024/GHPC-FSR4-XeFG/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2350,7 +2350,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Cyances/Any-Tank-Any-Campaign/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2376,7 +2376,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/seagullwilleatyoursandwich-netizen/Zirons-Any-Tank-Any-Campaign-Rewrite/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2405,7 +2405,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Andrix44/GunnerModPC/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2431,7 +2431,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/RoyZ-iwnl/CinematicTools/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2457,7 +2457,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/Ammo-Hit-Recorder/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2483,7 +2483,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Andrix44/GMPCTextureLoader/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2509,7 +2509,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/SovietGuards/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2535,7 +2535,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/QwertyRyo/GHPC_BTR_70_Bocchi_Skin/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2560,7 +2560,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Fulda833/GHPC-PIL-APFSDS-trajectory-rebalance/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2588,7 +2588,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Fulda833/GHPC-Leo2-C-Tech-rebalance/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2616,7 +2616,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/Fulda833/GHPC-M1A1-DU-rebalance/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2675,7 +2675,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/rhino2024/GHPC-CoaxFire/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2701,7 +2701,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/rhino2024/GHPC-WreckCleanup/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2727,7 +2727,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/rhino2024/GHPC-FreeAim/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2753,7 +2753,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/rhino2024/GHPC-LeadIndicator/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2779,7 +2779,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/rhino2024/GHPC-AmmoDisplay/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2808,7 +2808,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/oilpeanut/PreilluminateReticles/releases/latest",
     "TargetFileNameKeyword": ".dll",
@@ -2838,7 +2838,7 @@
     "ConfigSectionName": "M1Trophy",
     "InstallMethod": "DirectRelease",
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "Requirements": [
       "VanillaAssetUtil"
@@ -2896,7 +2896,7 @@
       }
     },
      "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/M1A2C-mod-of-GHPC-/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2925,7 +2925,7 @@
       }
     },
      "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/L2A4M_mod_of_GHPC/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -2980,7 +2980,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/rhino2024/GHPC-XrayInterior/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -3006,7 +3006,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/Puma/releases/latest",
     "TargetFileNameKeyword": "Full.zip",
@@ -3034,7 +3034,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/Leopard2A7HU/releases/latest",
     "TargetFileNameKeyword": "Full.zip",
@@ -3064,7 +3064,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/BMPT-72/releases/latest",
     "TargetFileNameKeyword": "GHPC-BMPT72-",
@@ -3091,7 +3091,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/M8_Thunderbolt_mod_of_-GHPC-/releases/latest",
     "TargetFileNameKeyword": "-official.zip",
@@ -3119,7 +3119,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/Ariete_C1_pso_mod_for_-GHPC-/releases/latest",
     "TargetFileNameKeyword": "ArieteC1-",
@@ -3147,7 +3147,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/AIM928/GHPC-AH-64E/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -3173,7 +3173,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/kare984/GHPC-T72B3A/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -3199,7 +3199,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/Challenger-2-TES-Mods-For-GHPC/releases/latest",
     "TargetFileNameKeyword": "Challenger2TES-",
@@ -3227,7 +3227,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/buaaerxuyang/ghpc_type-59/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -3254,7 +3254,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/buaaerxuyang/ghpc_HJ9/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -3282,7 +3282,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/yuanshan2800/Leopard2A8Trophy/releases/latest",
     "TargetFileNameKeyword": "Leopard2A8Trophy",
@@ -3309,7 +3309,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261130"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/roma19s1/Leopard2A8NO-for-GHPC/releases/latest",
     "TargetFileNameKeyword": ".zip",

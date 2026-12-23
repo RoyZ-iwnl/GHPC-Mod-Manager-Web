@@ -82,6 +82,8 @@ ExampleMod-v1.2.zip
 
 有前置或冲突时，将下面需要的字段合并进同一个对象。数组引用目录里的 `Id`，不是显示名或 DLL 名。未收录的依赖请在 PR 中附链接和安装方式。
 
+> **务必测试：** 冲突指两个 mod 会互相破坏功能或导致游戏崩溃，依赖指 mod 必须依赖另一个 mod 才能正常工作。请实际安装组合并测试，不要仅凭代码推断。如果 mod 是针对某个音效 pack 或其他 mod 制作的，可以在 mod 的 GitHub 仓库中放置 [ghpcmm.json](https://github.com/RoyZ-iwnl/GHPC-Mod-Manager/blob/main/docs/mod-creators.md) 文件，用 `Recommends` 字段声明推荐搭配。这是**建议而非要求**，管理器会忽略格式错误的该文件。
+
 ```json
 {
   "Requirements": [

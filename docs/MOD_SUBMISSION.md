@@ -82,6 +82,8 @@ Add a comma after the last object in [config/modconfig.json](../config/modconfig
 
 Merge applicable fields below into the same object. Reference existing catalog `Id` values, not display names or DLLs. Link any unlisted dependency and explain installation in the PR.
 
+> **Test thoroughly:** Conflicts mean two mods break each other's functionality or crash the game. Dependencies mean a mod requires another mod to function. Please test combinations in-game rather than inferring from code alone. If your mod is designed for a specific sound pack or another mod, place a [ghpcmm.json](https://github.com/RoyZ-iwnl/GHPC-Mod-Manager/blob/main/docs/mod-creators.md) file in your mod's GitHub repository with a `Recommends` field to suggest pairings. This is **optional**, not required—the Mod Manager will ignore malformed files.
+
 ```json
 {
   "Requirements": [
