@@ -3319,9 +3319,7 @@
     "Conflicts": [
       "Leopard2A7HU"
     ]
-  }
-]
-,
+  },
   {
     "Id": "UnlockCustomization",
     "Name": {
@@ -3344,3 +3342,4 @@
     "MainBinaryFileName": "UnlockCustomization.dll",
     "InstallMethod": "DirectRelease"
   }
+]
