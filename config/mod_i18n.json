@@ -9276,6 +9276,27 @@
       "multiplechoice": {},
       "singlechoice": {}
     },
+    "M1A1Olive": {
+      "ModId": "M1A1Olive",
+      "ConfigLabels": {
+        "EnableHA": {
+          "en-US": "Enable M1A1HA armor",
+          "zh-CN": "启用 M1A1HA 装甲包"
+        }
+      },
+      "ConfigComments": {
+        "Enable M1A1HA turret cheek armor. Restart GHPC after changing.": {
+          "en-US": "Enable M1A1HA turret cheek armor. Restart GHPC after changing.",
+          "zh-CN": "启用 M1A1HA 炮塔正面两侧的强化装甲。修改后重启游戏生效。"
+        },
+        "Enable the HA turret armor package. Restart GHPC to apply.": {
+          "en-US": "Enable the HA turret armor package. Restart GHPC to apply.",
+          "zh-CN": "启用 M1A1HA 炮塔正面两侧的强化装甲。修改后重启游戏生效。"
+        }
+      },
+      "multiplechoice": {},
+      "singlechoice": {}
+    },
     "ZTZ99A": {
       "ModId": "ZTZ99A",
       "ConfigLabels": {
