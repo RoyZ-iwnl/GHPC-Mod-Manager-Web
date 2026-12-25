@@ -3341,5 +3341,30 @@
     "TargetFileNameKeyword": "UnlockCustomization.dll",
     "MainBinaryFileName": "UnlockCustomization.dll",
     "InstallMethod": "DirectRelease"
+  },
+  {
+    "Id": "TacticalNuclearStrike",
+    "Name": {
+      "en-US": "Tactical Nuclear Strike",
+      "zh-CN": "战术核打击"
+    },
+    "Author": "RaptotEric",
+    "Description": {
+      "en-US": "Adds a Tactical Nuclear Strike entry to the map fire support panel. Lock one target per mission, 60 s countdown, 1484 m hard-kill radius (fireball halo x1.15), 300 m fireball with volumetric mushroom cloud, ground smoke carpet, sun-bright halo and stacked low-frequency blast audio. Freezes with the game pause; no diagnostic code.",
+      "zh-CN": "在战术地图火力支援栏新增「战术核打击」：每局只能锁定一次目标，倒计时 60 秒起爆；1484 米内所有载具（含自己）一律硬杀，300 米火球配体积蘑菇云、贴地烟毯、太阳级光晕与多层低频爆响，暂停时同步冻结，干净版无诊断代码。"
+    },
+    "Tags": {
+      "enhancement": {
+        "zh-CN": "游戏增强",
+        "en-US": "Game Enhancement"
+      }
+    },
+    "SupportedGameVersions": ["20261222"],
+    "ReleaseUrl": "https://api.github.com/repos/RaptotEric/GHPC-TacticalNuclearStrike/releases/latest",
+    "TargetFileNameKeyword": ".zip",
+    "MainBinaryFileName": "TacticalNuclearStrike.dll",
+    "InstallMethod": "DirectRelease",
+    "Requirements": [],
+    "Conflicts": []
   }
 ]
