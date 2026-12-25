@@ -3426,5 +3426,83 @@
     "MainBinaryFileName": "ZTZ99A.dll",
     "InstallMethod": "DirectRelease",
     "ConfigSectionName": "ZTZ-99A"
+  },
+  {
+    "Id": "T72B1985",
+    "Name": {
+      "en-US": "T-72B 1985 / 1989",
+      "zh-CN": "T-72B 1985 / 1989"
+    },
+    "Author": "KARE",
+    "Description": {
+      "en-US": "Adds the 1985 and 1989 T-72B as separate vehicles with Kontakt-1 or Kontakt-5, seasonal camouflage and X-ray interiors. Both share a configurable loadout of up to 45 rounds. Mission replacement chances are set separately.",
+      "zh-CN": "新增可独立选择的 T-72B 1985 和 1989，分别配备接触一和接触五，支持季节伪装与 X 光内构。两型共用配弹，上限 45 发，任务替换率可分别设置。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/kare984/GHPC-T-72B-1985-1989/releases/latest",
+    "TargetFileNameKeyword": "-full.zip",
+    "MainBinaryFileName": "T72B1985.dll",
+    "ConfigSectionName": "\"T-72B 1985-1989\"",
+    "InstallMethod": "DirectRelease"
+  },
+  {
+    "Id": "TrioPack",
+    "Name": {
+      "en-US": "T-55AM / T-55AMD / T-62M1",
+      "zh-CN": "T-55AM / T-55AMD / T-62M1"
+    },
+    "Author": "KARE",
+    "Description": {
+      "en-US": "Adds the T-55AM, T-55AMD and T-62M1 with individual loadouts, mission replacement settings, night sights and convoy lights. The T-55AMD includes eight countermeasures and configurable active protection.",
+      "zh-CN": "新增 T-55AM、T-55AMD 和 T-62M1，三辆车可单独选择、配弹和设置任务替换率，具备夜间瞄具和车队灯。T-55AMD 配有 8 枚拦截弹，主动防护可单独配置。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/kare984/GHPC-T-55AM_AMD_T-62M1/releases/latest",
+    "TargetFileNameKeyword": "-full.zip",
+    "MainBinaryFileName": "TrioPack.dll",
+    "ConfigSectionName": "T55AM_AMD_T62M1",
+    "InstallMethod": "DirectRelease"
+  },
+  {
+    "Id": "T80BV",
+    "Name": {
+      "en-US": "T-80BV",
+      "zh-CN": "T-80BV"
+    },
+    "Author": "KARE",
+    "Description": {
+      "en-US": "Adds a playable T-80BV with Kontakt-1, variable-zoom day and thermal sights, commander night vision and an NSVT with a K-10T sight. Thermal resolution and the chance of replacing stock T-80Bs are configurable.",
+      "zh-CN": "新增可独立生成的 T-80BV，配备接触一、可变倍炮手日镜和热成像、车长夜视及带 K-10T 瞄具的 NSVT 机枪。可调整热像清晰度和原版 T-80B 的任务替换率。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/kare984/GHPC-T-80BV_BVM/releases/latest",
+    "TargetFileNameKeyword": "-full.zip",
+    "MainBinaryFileName": "T80BV.dll",
+    "ConfigSectionName": "T80BV",
+    "InstallMethod": "DirectRelease"
   }
 ]
