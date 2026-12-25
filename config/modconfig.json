@@ -3319,6 +3319,27 @@
     "Conflicts": [
       "Leopard2A7HU"
     ]
+  },
+  {
+    "Id": "UnlockCustomization",
+    "Name": {
+      "en-US": "UnlockCustomization",
+      "zh-CN": "免首胜任务自定义"
+    },
+    "Description": {
+      "en-US": "Customize supported missions before your first win. Does not grant victories or unlock other missions.",
+      "zh-CN": "支持自定义的任务无需首胜即可调整配置。不会写入胜利记录或解锁其他关卡。"
+    },
+    "Tags": {
+      "enhancement": {
+        "zh-CN": "游戏增强",
+        "en-US": "Game Enhancement"
+      }
+    },
+    "SupportedGameVersions": ["20261222"],
+    "ReleaseUrl": "https://api.github.com/repos/dev31080/GHPC_UnlockCustomization/releases/latest",
+    "TargetFileNameKeyword": "UnlockCustomization.dll",
+    "MainBinaryFileName": "UnlockCustomization.dll",
+    "InstallMethod": "DirectRelease"
   }
 ]
-
