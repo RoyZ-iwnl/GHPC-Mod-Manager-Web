@@ -3322,6 +3322,7 @@
   },
   {
     "Id": "UnlockCustomization",
+    "Author": "響爷Hibiki",
     "Name": {
       "en-US": "UnlockCustomization",
       "zh-CN": "免首胜任务自定义"
