@@ -3366,5 +3366,33 @@
     "InstallMethod": "DirectRelease",
     "Requirements": [],
     "Conflicts": []
+  },
+  {
+    "Id": "M1A1Olive",
+    "Name": {
+      "en-US": "M1A1 Abrams (Standalone)",
+      "zh-CN": "M1A1 艾布拉姆斯（独立载具）"
+    },
+    "Author": "芝士大嘴蛙",
+    "Description": {
+      "en-US": "Adds a selectable M1A1 Abrams with a 120 mm M256, M829E1 and M830 rounds, X-ray interiors and an optional M1A1HA turret armor package. One tank spawns automatically on the shooting range.",
+      "zh-CN": "新增可独立选择的 M1A1 艾布拉姆斯，配备 120 毫米 M256 主炮、M829E1 穿甲弹和 M830 破甲弹。支持 X 光内构，可选装 M1A1HA 炮塔装甲包。靶场自动生成一辆。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/M1A1_Mod_For_GHPC/releases/latest",
+    "TargetFileNameKeyword": "M1A1-",
+    "MainBinaryFileName": "M1A1Olive.dll",
+    "ConfigSectionName": "MA1A",
+    "InstallMethod": "DirectRelease",
+    "Requirements": [],
+    "Conflicts": []
   }
 ]
