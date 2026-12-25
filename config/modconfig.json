@@ -762,7 +762,7 @@
       "zh-CN": "BVVD 载具拓展版"
     },
     "Description": {
-      "en-US": "Adds major upgrades to the T-34 with config\n\nThanks to ATLAS and Ziron for helping me making this bs\n\nSmoothbore Cannon (Firepower upgrade)\n\nReplaces the standard 85mm gun with a fictional smoothbore, replaces the MG with a much more powerful high-penetration gatling cannon to shred light targets\n\n85mm Smoothbore Ammo\n\nBR999PM APHEFSDS-T\n\nPenetrates the target and explodes with nearly 2kg of TNT, intense spalling. Extreme Penetration\nUBP-988M SAPHEAT-FS\n\nExplodes with 4kg of TNT, and generating a HEAT jet capable of penetrating just about anything, including the M1IP turret cheeks.\n3BV85 MicroNuke\n\nits a nuke\n9M94ML Velikan\n\nGun launched direct fire ATGM, high velocity and pen, with 10.5kg TNT\nStalinium Armor\n\nMakes the armor really powerful, be mindful of gap in the mantlet with any APFSDS, and side armor when dealing with very powerful modded ammo.\nDemonstrations Seen Below\nSuper Engine\n\n80kmh forward and reverse speed, boosted horsepower to boot\nStabilizer\n\nStabilizes the gun\n\nSpeeds up turret traverse\n\nFCS Upgrade\n\nLRF\n\nHigh zoom optics\n\nSoviet Crew\n\nits a soviet crew",
+      "en-US": "Adds major upgrades to the T-34 and PT-76 with config\n\nThanks to ATLAS and Ziron for helping me making this bs \n T-34 \n \n\nSmoothbore Cannon (Firepower upgrade)\n\nReplaces the standard 85mm gun with a fictional smoothbore, replaces the MG with a much more powerful high-penetration gatling cannon to shred light targets\n\n85mm Smoothbore Ammo\n\nBR999PM APHEFSDS-T\n\nPenetrates the target and explodes with nearly 2kg of TNT, intense spalling. Extreme Penetration\nUBP-988M SAPHEAT-FS\n\nExplodes with 4kg of TNT, and generating a HEAT jet capable of penetrating just about anything, including the M1IP turret cheeks.\n3BV85 MicroNuke\n\n its a nuke\n9M94ML Velikan\n\nGun launched direct fire ATGM, high velocity and pen, with 10.5kg TNT\nStalinium Armor\n\n Makes the armor really powerful, be mindful of gap in the mantlet with any APFSDS, and side armor when dealing with very powerful modded ammo.\nDemonstrations Seen Below\nSuper Engine\n\n80kmh forward and reverse speed, boosted horsepower to boot\nStabilizer\n\nStabilizes the gun\n\nSpeeds up turret traverse\n\nFCS Upgrade\n\nLRF\n\nHigh zoom optics\n\nSoviet Crew\n\n its a soviet crew \n PT-76B \n Autocannon: \n 76mm Autocannon with Upgraded Ammo \n Super Armor \n Stalinium, except for the PT-76 \n Super Engine \n \n Soviet Crew \n Russian Crew \n FCS \n LRF + Zoom, Replaces Night Lamp with a much more powerful version (See Github for pictures) \n Improved Stabilizer \n Further Improves the Stabilizer of the PT-76",
       "zh-CN": "通过配置对T-34和PT76进行了重大升级\n\n感谢ATLAS和Ziron帮助我制作了这个垃圾\n\n滑膛炮（火力升级）\n\n用虚构的滑膛炮替换了标准的85毫米火炮，并将机枪替换为威力更强、穿透力极高的高穿透加特林机炮，用于撕碎轻型目标\n\n85毫米滑膛炮弹药\n\nBR999PM APHEFSDS-T\n\n穿透目标后引爆，相当于近2公斤TNT的威力，产生剧烈剥片效应。极强穿透力\nUBP-988M SAPHEAT-FS\n\n引爆时相当于4公斤TNT的威力，并产生高爆反坦克热流，几乎能穿透任何物体，包括M1IP炮塔侧板。\n3BV85 微型核弹\n\n这是一款核弹\n9M94ML “维利坎”\n\n火炮发射的直射反坦克导弹，具有高初速和穿透力，装药量为10.5公斤TNT\n斯大林装甲\n\n使装甲极为坚固，使用穿甲弹时需注意炮盾的间隙，面对威力极强的改装弹药时需注意侧面装甲。\n\n超级引擎\n\n前进和倒车速度均为80公里/小时，马力也得到了提升\n稳定器\n\n稳定火炮\n\n加快炮塔转动速度\n\n火控系统升级\n\n激光测距仪\n\n高倍光学瞄准镜\n\n苏联车组\n\n"
     },
     "Tags": {
@@ -779,6 +779,9 @@
     "MainBinaryFileName": "BVVDVehiclePack.dll",
     "ConfigSectionName": "BVVDConfig",
     "InstallMethod": "DirectRelease"
+    "Requirements": [
+      "VanillaAssetUtil"
+    ],
   },
   {
     "Id": "NATOERA",
@@ -1296,8 +1299,8 @@
     },
     "Author": "aeiou",
     "Description": {
-      "en-US": "LEOPARD 2s:DM33, DM53\nM1/M1IP:M900,M60s:M900\nLEOPARD 1:105mm DM33\nT-62:3BM36",
-      "zh-CN": "LEOPARD 2s:DM33, DM53\nM1/M1IP:M900,M60s:M900\nLEOPARD 1:105mm DM33\nT-62:3BM36"
+      "en-US": "LEOPARD 2s:DM33, DM53 (Anti-ERA), DM63 (Insensitive, Anti-ERA)\nM1/M1IP:M900 \n M60s:M900 \n LEOPARD 1:105mm DM33, 105mm DM63 (Composite Optimized)\nT-62:3BM36 \n T-64,T-72,T-80: \n AP: \n 3BM42 (composite optimized), 3BM42M (composite optimized), 3BM46, 3BM59 (composite optimized), 3BM60 \n HEAT: \n 3BK29 (Tandem), 3BK29M (Tandem), 3BK31 (Triple Tandem, Anti-NERA) \n BMP-1: PG-15VNT (Tandem),  \n T-54/T-55: M309 (Composite Optimized), 3BM25, 3BK17M,  \n 9M14P Malyutka-P, 9M14-2 Malyutka-2, 9M14-2M Malyutka-2M (Tandem) \n BMP-1P: PG-15VNT, Konkurs-M  \n BMP-2: 3UBR8, 3UBR11, Konkurs-M, Kornet-M (PIL BMP-2M Compat) \n Marders: Milan 2, Milan 3 (Tandem) , Milan 3ER (Tandem, Extended Range) \n Tow Jeep/Tow Tripod: I-TOW, TOW-2, TOW-2A \n SPG-9: PG-15VNT \n 9K111: 9M111M, 9M113, 9M113M Konkurs-M",
+      "zh-CN": "LEOPARD 2s:DM33, DM53 (Anti-ERA), DM63 (Insensitive, Anti-ERA)\nM1/M1IP:M900 \n M60s:M900 \n LEOPARD 1:105mm DM33, 105mm DM63 (Composite Optimized)\nT-62:3BM36 \n T-64,T-72,T-80: \n AP: \n 3BM42 (composite optimized), 3BM42M (composite optimized), 3BM46, 3BM59 (composite optimized), 3BM60 \n HEAT: \n 3BK29 (Tandem), 3BK29M (Tandem), 3BK31 (Triple Tandem, Anti-NERA) \n BMP-1: PG-15VNT (Tandem),  \n T-54/T-55: M309 (Composite Optimized), 3BM25, 3BK17M,  \n 9M14P Malyutka-P, 9M14-2 Malyutka-2, 9M14-2M Malyutka-2M (Tandem) \n BMP-1P: PG-15VNT, Konkurs-M  \n BMP-2: 3UBR8, 3UBR11, Konkurs-M, Kornet-M (PIL BMP-2M Compat) \n Marders: Milan 2, Milan 3 (Tandem) , Milan 3ER (Tandem, Extended Range) \n Tow Jeep/Tow Tripod: I-TOW, TOW-2, TOW-2A \n SPG-9: PG-15VNT \n 9K111: 9M111M, 9M113, 9M113M Konkurs-M"
     },
     "Tags": {
       "enhancement": {
@@ -1313,6 +1316,9 @@
     "MainBinaryFileName": "AmmoUpgradePack.dll",
     "ConfigSectionName": "AmmoUpgradePack",
     "InstallMethod": "DirectRelease",
+     "Requirements": [
+      "VanillaAssetUtil"
+    ],
     "Conflicts": [
       "underdog"
     ]
@@ -3350,8 +3356,8 @@
     },
     "Author": "RaptotEric",
     "Description": {
-      "en-US": "火力支援栏新增「战术核打击」：关卡限打一发，倒计时 60 秒起爆，2500吨TNT当量，杀伤半径1400米，火球300米",
-      "zh-CN": "火力支援栏新增「战术核打击」：关卡限打一发，倒计时 60 秒起爆，2500吨TNT当量，杀伤半径1400米，火球300米"
+      "en-US": "Adds a Tactical Nuclear Strike entry to the map fire support panel. Lock one target per mission, 60 s countdown, 1484 m hard-kill radius (fireball halo x1.15), 300 m fireball with volumetric mushroom cloud, ground smoke carpet, sun-bright halo and stacked low-frequency blast audio. Freezes with the game pause; no diagnostic code.",
+      "zh-CN": "在战术地图火力支援栏新增「战术核打击」：每局只能锁定一次目标，倒计时 60 秒起爆；1484 米内所有载具（含自己）一律硬杀，300 米火球配体积蘑菇云、贴地烟毯、太阳级光晕与多层低频爆响，暂停时同步冻结，干净版无诊断代码。"
     },
     "Tags": {
       "enhancement": {
