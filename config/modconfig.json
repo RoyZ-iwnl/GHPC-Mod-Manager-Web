@@ -763,7 +763,7 @@
     },
     "Description": {
       "en-US": "Adds major upgrades to the T-34 and PT-76 with config\n\nThanks to ATLAS and Ziron for helping me making this bs \n T-34 \n \n\nSmoothbore Cannon (Firepower upgrade)\n\nReplaces the standard 85mm gun with a fictional smoothbore, replaces the MG with a much more powerful high-penetration gatling cannon to shred light targets\n\n85mm Smoothbore Ammo\n\nBR999PM APHEFSDS-T\n\nPenetrates the target and explodes with nearly 2kg of TNT, intense spalling. Extreme Penetration\nUBP-988M SAPHEAT-FS\n\nExplodes with 4kg of TNT, and generating a HEAT jet capable of penetrating just about anything, including the M1IP turret cheeks.\n3BV85 MicroNuke\n\n its a nuke\n9M94ML Velikan\n\nGun launched direct fire ATGM, high velocity and pen, with 10.5kg TNT\nStalinium Armor\n\n Makes the armor really powerful, be mindful of gap in the mantlet with any APFSDS, and side armor when dealing with very powerful modded ammo.\nDemonstrations Seen Below\nSuper Engine\n\n80kmh forward and reverse speed, boosted horsepower to boot\nStabilizer\n\nStabilizes the gun\n\nSpeeds up turret traverse\n\nFCS Upgrade\n\nLRF\n\nHigh zoom optics\n\nSoviet Crew\n\n its a soviet crew \n PT-76B \n Autocannon: \n 76mm Autocannon with Upgraded Ammo \n Super Armor \n Stalinium, except for the PT-76 \n Super Engine \n \n Soviet Crew \n Russian Crew \n FCS \n LRF + Zoom, Replaces Night Lamp with a much more powerful version (See Github for pictures) \n Improved Stabilizer \n Further Improves the Stabilizer of the PT-76",
-      "zh-CN": "通过配置对T-34和PT76进行了重大升级\n\n感谢ATLAS和Ziron帮助我制作了这个垃圾\n\n滑膛炮（火力升级）\n\n用虚构的滑膛炮替换了标准的85毫米火炮，并将机枪替换为威力更强、穿透力极高的高穿透加特林机炮，用于撕碎轻型目标\n\n85毫米滑膛炮弹药\n\nBR999PM APHEFSDS-T\n\n穿透目标后引爆，相当于近2公斤TNT的威力，产生剧烈剥片效应。极强穿透力\nUBP-988M SAPHEAT-FS\n\n引爆时相当于4公斤TNT的威力，并产生高爆反坦克热流，几乎能穿透任何物体，包括M1IP炮塔侧板。\n3BV85 微型核弹\n\n这是一款核弹\n9M94ML “维利坎”\n\n火炮发射的直射反坦克导弹，具有高初速和穿透力，装药量为10.5公斤TNT\n斯大林装甲\n\n使装甲极为坚固，使用穿甲弹时需注意炮盾的间隙，面对威力极强的改装弹药时需注意侧面装甲。\n\n超级引擎\n\n前进和倒车速度均为80公里/小时，马力也得到了提升\n稳定器\n\n稳定火炮\n\n加快炮塔转动速度\n\n火控系统升级\n\n激光测距仪\n\n高倍光学瞄准镜\n\n苏联车组\n\n"
+      "zh-CN": "为T-34和PT-76添加重大升级，并附带配置\n\n感谢ATLAS和Ziron帮我制作这个玩意儿 \n T-34 \n \n\n滑膛炮（火力升级）\n\n将标准的85毫米炮替换为一门虚构的滑膛炮，将机枪替换为威力大得多的高穿透加特林机炮，用于撕碎轻型目标\n\n85毫米滑膛炮弹药\n\nBR999PM APHEFSDS-T\n\n穿透目标并爆炸，装药近2公斤TNT，产生剧烈破片。极强穿透力\nUBP-988M SAPHEAT-FS\n\n爆炸装药4公斤TNT，并产生能够穿透几乎任何目标的HEAT射流，包括M1IP炮塔颊部。\n3BV85微型核弹\n\n 它就是核弹\n9M94ML Velikan\n\n火炮发射的直瞄反坦克导弹，高初速和高穿透，装药10.5公斤TNT\n斯大林合金装甲\n\n 使装甲非常强大，注意炮盾处的间隙（面对任何APFSDS时），以及面对非常强大的模组弹药时的侧装甲。\n演示见下方\n超级发动机\n\n前进和倒车速度80公里/小时，马力也得到提升\n稳定器\n\n稳定火炮\n\n加快炮塔旋转速度\n\n火控系统升级\n\n激光测距仪\n\n高倍率光学瞄准镜\n\n苏联乘员\n\n 就是苏联乘员 \n PT-76B \n 机炮： \n 76毫米机炮，配备升级弹药 \n 超级装甲 \n 斯大林合金，但PT-76除外 \n 超级发动机 \n \n 苏联乘员 \n 俄罗斯乘员 \n 火控系统 \n 激光测距仪 + 变焦，将夜视灯替换为威力大得多的版本（图片见Github） \n 改进型稳定器 \n 进一步提升PT-76的稳定器性能"
     },
     "Tags": {
       "modify": {
@@ -778,10 +778,10 @@
     "TargetFileNameKeyword": ".dll",
     "MainBinaryFileName": "BVVDVehiclePack.dll",
     "ConfigSectionName": "BVVDConfig",
-    "InstallMethod": "DirectRelease"
+    "InstallMethod": "DirectRelease",
     "Requirements": [
       "VanillaAssetUtil"
-    ],
+    ]
   },
   {
     "Id": "NATOERA",
