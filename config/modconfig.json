@@ -3350,8 +3350,8 @@
     },
     "Author": "RaptotEric",
     "Description": {
-      "en-US": "Adds a Tactical Nuclear Strike entry to the map fire support panel. Lock one target per mission, 60 s countdown, 1484 m hard-kill radius (fireball halo x1.15), 300 m fireball with volumetric mushroom cloud, ground smoke carpet, sun-bright halo and stacked low-frequency blast audio. Freezes with the game pause; no diagnostic code.",
-      "zh-CN": "在战术地图火力支援栏新增「战术核打击」：每局只能锁定一次目标，倒计时 60 秒起爆；1484 米内所有载具（含自己）一律硬杀，300 米火球配体积蘑菇云、贴地烟毯、太阳级光晕与多层低频爆响，暂停时同步冻结，干净版无诊断代码。"
+      "en-US": "火力支援栏新增「战术核打击」：关卡限打一发，倒计时 60 秒起爆，2500吨TNT当量，杀伤半径1400米，火球300米",
+      "zh-CN": "火力支援栏新增「战术核打击」：关卡限打一发，倒计时 60 秒起爆，2500吨TNT当量，杀伤半径1400米，火球300米"
     },
     "Tags": {
       "enhancement": {
