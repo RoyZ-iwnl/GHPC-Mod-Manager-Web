@@ -1,5 +1,7 @@
 ## MOD / Mod
 
+> **面向玩家 / For players:** 名称、简介、更新说明等内容面向 MOD 使用者玩家，而非开发阶段的测试说明，请避免出现让用户疑惑的措辞（如"测试版""仅限开发""待验证"等）。 / Names, descriptions and release notes are shown to mod users and players, not as development-stage test notes. Avoid wording that confuses users (e.g. "test build", "for development only", "unverified").
+
 - 名称、作者和目录 Id / Name, author and catalog Id:
 - 功能或变更 / Purpose or changes:
 - 仓库与具体 Release 链接 / Repository and release links:
@@ -18,6 +20,7 @@
 - [ ] 无需登录即可下载，关键字只匹配一个安装包 / Public download, exactly one matching asset
 - [ ] 已核对安装后的文件路径 / Checked installed paths
 - [ ] 已检查 JSON 和中英文文案 / Checked JSON and both languages
+- [ ] 文案面向玩家，无引起用户疑惑的措辞 / User-facing text is written for players with no confusing wording
 - [ ] 已测试冲突/依赖组合（如有）/ Conflicts/dependencies tested (if applicable)
 - [ ] 已在游戏中测试 / Tested in game
 

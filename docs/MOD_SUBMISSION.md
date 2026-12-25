@@ -10,11 +10,11 @@
 - Download the asset while signed out. GitHub’s automatic `Source code` archives are not uploaded release assets and cannot replace the build.
 - Use a new tag such as `v1.2.0` for each release. Keep the DLL name stable and test the downloaded build, not just your development copy.
 
-### Can users see a pre-release?
+### How are pre-releases handled?
 
-**Yes, potentially.** The `/releases/latest` config URL identifies the repository, not a stable-only channel. The client can read the first `releases.atom` entry. The `/releases/latest` redirect returns a stable release, but the full `/releases` API results are sorted by publication time without excluding public pre-releases. Discovering a version does not guarantee installation: it still needs a matching asset.
+**Users choose; stable only by default.** The client has a setting for whether to include mod pre-releases. By default it accepts stable releases only, so a release marked as Pre-release on GitHub is not offered to users unless they opt in to pre-releases in Settings. The `/releases/latest` config URL merely identifies the repository.
 
-Keep private tests in a draft (not visible anonymously) or a separate unlisted test repository. Do not rely on the Pre-release checkbox for isolation.
+Mark test builds as Pre-release if you do not want regular users to receive them. Users who have opted in will still see and may install those builds, so never ship a broken asset under a pre-release either. Discovering a version does not guarantee installation: it still needs a matching asset. Keep truly private tests in a draft (not visible anonymously) or a separate unlisted test repository.
 
 ## 2. Choose an asset and layout
 
@@ -47,6 +47,7 @@ Add a comma after the last object in [config/modconfig.json](../config/modconfig
 - Replace `OWNER/REPO`, both names and descriptions, and the unique `Id`. Copy a relevant tag from the catalog, preserving case and both translations. Add a new tag only if necessary.
 - Replace `YYYYMMDD` with the current game build used by recent entries, not the mod release date. Report the build actually tested separately in the PR.
 - Use the main DLL filename only for `MainBinaryFileName`, never its path or the ZIP filename.
+- **Write for players, not testers:** the name, description and release notes are shown to mod users and players, not as development-stage test notes. Avoid wording that makes users doubt whether the mod is finished or usable (for example "test build", "for development only", "unverified", or placeholders). Keep the text clear and directly describe what the mod does.
 
 ### Single DLL: ExampleMod.dll
 

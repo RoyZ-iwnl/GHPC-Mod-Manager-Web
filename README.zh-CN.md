@@ -24,7 +24,7 @@
 
 - `modconfig.json` 各字段填写方法
 - Release 附件（ZIP/DLL）的有效结构
-- GitHub pre-release（预发布版）是否会被管理器读取
+- GitHub pre-release（预发布版）的处理方式（默认不接收，可在设置中开启）
 - 配置项翻译文件的写法
 
 ## 制作人员

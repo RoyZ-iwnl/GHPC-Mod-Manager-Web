@@ -24,7 +24,7 @@ Want to add a mod to the catalog? See **[mod submission guide](docs/MOD_SUBMISSI
 
 - How to fill out `modconfig.json`
 - Valid ZIP archive structures for release assets
-- Whether GitHub pre-releases get picked up by the manager
+- How the manager handles GitHub pre-releases (stable only by default, opt-in in Settings)
 - How to add config option translations
 
 ## Credits
