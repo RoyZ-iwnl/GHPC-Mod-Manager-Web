@@ -9296,6 +9296,111 @@
       },
       "multiplechoice": {},
       "singlechoice": {}
+    },
+    "ZTZ99A": {
+      "ModId": "ZTZ99A",
+      "ConfigLabels": {
+        "Enabled": {
+          "zh-CN": "启用 ZTZ-99A",
+          "en-US": "Enable ZTZ-99A"
+        },
+        "Add to campaign roster": {
+          "zh-CN": "加入战役编队",
+          "en-US": "Add to campaign roster"
+        },
+        "Campaign prevalence": {
+          "zh-CN": "战役出现频率",
+          "en-US": "Campaign prevalence"
+        },
+        "Campaign unlock after missions": {
+          "zh-CN": "战役解锁所需任务数",
+          "en-US": "Campaign unlock after missions"
+        },
+        "Autoloader reload seconds": {
+          "zh-CN": "自动装弹机装填时间（秒）",
+          "en-US": "Autoloader reload seconds"
+        },
+        "Road wheel drop (m)": {
+          "zh-CN": "负重轮下沉量（米）",
+          "en-US": "Road wheel drop (m)"
+        },
+        "Gun-launched missile rounds": {
+          "zh-CN": "炮射导弹携带数量",
+          "en-US": "Gun-launched missile rounds"
+        },
+        "Standalone D-tech armour": {
+          "zh-CN": "独立模式装甲板",
+          "en-US": "Standalone armour plates"
+        },
+        "Standalone CITV thermal": {
+          "zh-CN": "独立模式车长 CITV 热像",
+          "en-US": "Standalone CITV thermal"
+        },
+        "Target tracker": {
+          "zh-CN": "自动目标跟踪",
+          "en-US": "Target tracker"
+        },
+        "Target tracker key": {
+          "zh-CN": "目标跟踪按键",
+          "en-US": "Target tracker key"
+        },
+        "Laser warning": {
+          "zh-CN": "激光告警",
+          "en-US": "Laser warning"
+        }
+      },
+      "ConfigComments": {
+        "Enable the ZTZ-99A unit.": {
+          "zh-CN": "启用 ZTZ-99A 载具。",
+          "en-US": "Enable the ZTZ-99A unit."
+        },
+        "Adds the ZTZ-99A to the FRG (LEO2A2) campaign roster.": {
+          "zh-CN": "将 ZTZ-99A 加入 FRG（LEO2A2）战役编队。",
+          "en-US": "Adds the ZTZ-99A to the FRG (LEO2A2) campaign roster."
+        },
+        "How common it is compared to other tanks (1 = as common as a typical tank).": {
+          "zh-CN": "相对其他坦克的出现频率（1 = 与普通坦克相同）。",
+          "en-US": "How common it is compared to other tanks (1 = as common as a typical tank)."
+        },
+        "How many campaign missions you have to finish before it can turn up.": {
+          "zh-CN": "需要完成多少场战役任务后才会出现。",
+          "en-US": "How many campaign missions you have to finish before it can turn up."
+        },
+        "ZTZ-99A carousel autoloader: seconds to load one round (6-stage cycle, 0.5 s bolt cycle on top). Default 6.1 s (MZ stage proportions, same as T-80B); GHPC's stock T-80B MZ autoloader timing is 7.2 s. Takes effect on the next spawned mission.": {
+          "zh-CN": "ZTZ-99A 转盘自动装弹机装填一发所需秒数（6 阶段循环，另加 0.5 秒闭锁）。默认 6.1 秒（MZ 各阶段比例同 T-80B）；原版 T-80B 的 MZ 为 7.2 秒。下次生成任务时生效。",
+          "en-US": "ZTZ-99A carousel autoloader: seconds to load one round (6-stage cycle, 0.5 s bolt cycle on top). Default 6.1 s (MZ stage proportions, same as T-80B); GHPC's stock T-80B MZ autoloader timing is 7.2 s. Takes effect on the next spawned mission."
+        },
+        "Static downward offset of the main road wheels so they sit on the track belt; 0 restores the model's original pivots.": {
+          "zh-CN": "主负重轮的静态下沉量，使其贴合履带；设为 0 恢复模型原始轴心。",
+          "en-US": "Static downward offset of the main road wheels so they sit on the track belt; 0 restores the model's original pivots."
+        },
+        "ZTZ-99A 125 mm gun-launched ATGM rounds (9M119M1 flight model reskinned as GP-125, tandem HEAT 850 mm RHA, 470 m/s SACLOS 5 km) added to the 99A loadout, 0-6; taken from the APFSDS count and placed in the ready rack. 0 disables. Takes effect on the next spawned mission.": {
+          "zh-CN": "为 99A 装填的 125mm GP-125 炮射导弹数量（串联破甲 850mm RHA、470m/s、SACLOS、5km），0～6 发；从穿甲弹基数中扣除并放入待发弹架，0 为禁用。下次生成任务时生效。",
+          "en-US": "ZTZ-99A 125 mm gun-launched ATGM rounds (tandem HEAT 850 mm RHA, 470 m/s SACLOS 5 km) added to the 99A loadout, 0-6; taken from the APFSDS count and placed in the ready rack. 0 disables. Takes effect on the next spawned mission."
+        },
+        "Standalone mode only (Leopard2A8NO not loaded): fit the 99A D-tech armour plates (hull front, turret sides, gun shield, side skirts).": {
+          "zh-CN": "仅独立模式生效：安装 99A 装甲板（车首、炮塔侧面、炮盾、侧裙）。",
+          "en-US": "Standalone mode only: fit the 99A armour plates (hull front, turret sides, gun shield, side skirts)."
+        },
+        "Standalone mode only: add the commander CITV thermal camera slot (free-look thermal view at the commander position).": {
+          "zh-CN": "仅独立模式生效：添加车长 CITV 热像仪（车长位置独立热像视角）。",
+          "en-US": "Standalone mode only: add the commander CITV thermal camera slot (free-look thermal view at the commander position)."
+        },
+        "Standalone mode only: automatic gunner target tracking. Press the key to lock the enemy nearest the reticle; press again (or fire) to release.": {
+          "zh-CN": "仅独立模式生效：炮手自动目标跟踪。按按键锁定准星附近最近的敌军目标，再按一次（或开火）解除。",
+          "en-US": "Standalone mode only: automatic gunner target tracking. Press the key to lock the enemy nearest the reticle; press again (or fire) to release."
+        },
+        "Unity key name for the target tracker toggle. Mouse2 is the middle mouse button.": {
+          "zh-CN": "目标跟踪切换键的 Unity 键名；Mouse2 为鼠标中键。",
+          "en-US": "Unity key name for the target tracker toggle. Mouse2 is the middle mouse button."
+        },
+        "Standalone mode only: laser warning receiver (visual + audible alert when an enemy laser rangefinder lases / tracks this tank).": {
+          "zh-CN": "仅独立模式生效：激光告警接收机（被敌军激光测距仪照射/跟踪时给出视觉与声音告警）。",
+          "en-US": "Standalone mode only: laser warning receiver (visual + audible alert when an enemy laser rangefinder lases / tracks this tank)."
+        }
+      },
+      "singlechoice": {},
+      "multiplechoice": {}
     }
 
   }

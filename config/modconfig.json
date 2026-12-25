@@ -3401,5 +3401,30 @@
     "InstallMethod": "DirectRelease",
     "Requirements": [],
     "Conflicts": []
+  },
+  {
+    "Id": "ZTZ99A",
+    "Name": {
+      "en-US": "ZTZ-99A Main Battle Tank",
+      "zh-CN": "ZTZ-99A 主战坦克"
+    },
+    "Description": {
+      "en-US": "Adds the Chinese ZTZ-99A MBT (Shanghai camo) with 125 mm DTC-10 APFSDS, GP-125 gun-launched missile, MZ autoloader, roof QJC-88 MG station and a standalone data layer.",
+      "zh-CN": "添加中国 ZTZ-99A 主战坦克（上海涂装）：125mm DTC-10 穿甲弹、GP-125 炮射导弹、MZ 自动装弹机、车顶 QJC-88 机枪站与独立数据层。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "en-US": "New Vehicle",
+        "zh-CN": "载具添加"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/MBForce-Max/ZTZ99A/releases/latest",
+    "TargetFileNameKeyword": "-mm.zip",
+    "MainBinaryFileName": "ZTZ99A.dll",
+    "InstallMethod": "DirectRelease",
+    "ConfigSectionName": "ZTZ-99A"
   }
 ]
