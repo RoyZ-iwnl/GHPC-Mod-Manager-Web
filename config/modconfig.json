@@ -3514,7 +3514,7 @@
     },
     "Author": "RaptotEric",
     "Description": {
-      "en-US": "Fills every IFV and armored personnel carrier with a full squad of its own faction's vanilla infantry, and adds a switchable Mounted Fire option so the squad shoots from the vehicle's own firing ports with vanilla 7.62 mm tracer rounds, ballistics and machine-gun sound. Player faction only, 400 m range, irregular 3-5 round bursts; squads already present in a mission are left untouched.",
+      "en-US": "Fills every IFV and APC with a full squad of its own faction's vanilla infantry, and adds a switchable Mounted Fire option so the squad shoots from the vehicle's own firing ports.",
       "zh-CN": "为每一台步战车和装输添加步兵班，并增设可开关的乘车射击功能。"
     },
     "Tags": {
