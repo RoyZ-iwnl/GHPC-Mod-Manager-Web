@@ -772,7 +772,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/aeiou6-db/BVVDVehiclePack/releases/latest",
     "TargetFileNameKeyword": ".dll",
