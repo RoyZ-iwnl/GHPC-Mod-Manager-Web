@@ -9448,6 +9448,7 @@
         "T72UV1 to 1989": {"zh-CN": "KPz T-72 ÜV1 → T-72B 1989（%）", "en-US": "KPz T-72 ÜV1 → T-72B 1989 (%)"},
         "T72UV2 to 1985": {"zh-CN": "KPz T-72 ÜV2 → T-72B 1985（%）", "en-US": "KPz T-72 ÜV2 → T-72B 1985 (%)"},
         "T72UV2 to 1989": {"zh-CN": "KPz T-72 ÜV2 → T-72B 1989（%）", "en-US": "KPz T-72 ÜV2 → T-72B 1989 (%)"},
+        "Use Stock T72 Fire Control": {"zh-CN": "使用扰动式火控", "en-US": "Use displaced-reticle fire control"},
         "Summer Camouflage Net": {"zh-CN": "春夏伪装网", "en-US": "Summer camouflage net"},
         "Winter Camouflage Net": {"zh-CN": "雪地伪装网", "en-US": "Winter camouflage net"},
         "Winter Paint": {"zh-CN": "冬季涂装", "en-US": "Winter paint"}
@@ -9480,6 +9481,7 @@
         "KPz T-72 ÜV1 替换为 T-72B 1989 的任务概率（0 到 100%，0 关闭）。": {"zh-CN": "KPz T-72 ÜV1 替换为 T-72B 1989 的任务概率（0 到 100%，0 关闭）。", "en-US": "Chance to replace KPz T-72 ÜV1 with T-72B 1989 in missions, from 0 to 100%. Set to 0 to disable."},
         "KPz T-72 ÜV2 替换为 T-72B 1985 的任务概率（0 到 100%，0 关闭）。": {"zh-CN": "KPz T-72 ÜV2 替换为 T-72B 1985 的任务概率（0 到 100%，0 关闭）。", "en-US": "Chance to replace KPz T-72 ÜV2 with T-72B 1985 in missions, from 0 to 100%. Set to 0 to disable."},
         "KPz T-72 ÜV2 替换为 T-72B 1989 的任务概率（0 到 100%，0 关闭）。": {"zh-CN": "KPz T-72 ÜV2 替换为 T-72B 1989 的任务概率（0 到 100%，0 关闭）。", "en-US": "Chance to replace KPz T-72 ÜV2 with T-72B 1989 in missions, from 0 to 100%. Set to 0 to disable."},
+        "两款 T-72B 共用。true 使用扰动式火控，false 保留稳相式。两种模式均用 1A40 炮镜。重启游戏生效。": {"zh-CN": "两款 T-72B 共用。true 使用扰动式火控，false 保留稳相式。两种模式均用 1A40 炮镜。重启游戏生效。", "en-US": "Both T-72Bs use the 1A40 sight. Enable for the stock T-72’s displaced reticle or leave off for stabilized fire control. Restart the game to apply."},
         "1985 和 1989 春夏伪装网。": {"zh-CN": "1985 和 1989 春夏伪装网。", "en-US": "Show spring and summer camouflage nets on both T-72Bs."},
         "雪地自动改用灰白伪装网。关闭后雪地不挂网。": {"zh-CN": "雪地自动改用灰白伪装网。关闭后雪地不挂网。", "en-US": "Use grey and white netting in snow. Disable to leave the net off in snow."},
         "雪地使用斑驳灰白冬季涂装。关闭后保留原车绿漆。": {"zh-CN": "雪地使用斑驳灰白冬季涂装。关闭后保留原车绿漆。", "en-US": "Apply patchy whitewash in snow. Disable to retain the green base paint."}
