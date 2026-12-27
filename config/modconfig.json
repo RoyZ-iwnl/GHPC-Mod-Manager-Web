@@ -3482,13 +3482,13 @@
   {
     "Id": "T80BV",
     "Name": {
-      "en-US": "T-80BV / T-80BVM",
-      "zh-CN": "T-80BV / T-80BVM"
+      "en-US": "T-80BV / T-80BVM / T-80BVRM",
+      "zh-CN": "T-80BV / T-80BVM / T-80BVRM"
     },
     "Author": "KARE",
     "Description": {
-      "en-US": "Spawn and equip each vehicle independently. The BV has adjustable thermal resolution. The BVM adds Sosna-U, two Relikt layouts and a commander’s day and night sight with gun control. Mission replacements keep stock T-80B platoons together. The BVM starts at 0%.",
-      "zh-CN": "两辆车可独立生成和配弹。T-80BV 配可调清晰度的炮手热像，T-80BVM 配松树-U、两套化石爆反和可操炮的车长日光及夜视观察窗。任务按小队统一替换原版 T-80B。BVM 默认替换率为 0%。"
+      "en-US": "Spawn and equip each tank independently. The BV has adjustable thermal resolution. The BVM adds Sosna-U and two Relikt layouts. The BVRM has 1G46 reticles, gunner and commander thermal views, a remote NSVT and Arena-M. Each stock T-80B platoon draws one variant. BVM and BVRM replacement rates default to 0%.",
+      "zh-CN": "三辆车可独立生成和配弹。BV 可调热像清晰度，BVM 配松树-U 和两套化石爆反，BVRM 配 1G46 分划、双热像、遥控机枪和竞技场 M。每支原版 T-80B 小队只抽取一种车型。BVM 和 BVRM 初次安装时替换率均为 0%。"
     },
     "Tags": {
       "NewVehicle": {
@@ -3502,7 +3502,7 @@
     "ReleaseUrl": "https://api.github.com/repos/kare984/GHPC-T-80BV_BVM/releases/latest",
     "TargetFileNameKeyword": "-full.zip",
     "MainBinaryFileName": "T80BV.dll",
-    "ConfigSectionName": ["T80BV", "T80BVM"],
+    "ConfigSectionName": ["T80BV", "T80BVM", "T80BVRM"],
     "InstallMethod": "DirectRelease"
   }
 ,
