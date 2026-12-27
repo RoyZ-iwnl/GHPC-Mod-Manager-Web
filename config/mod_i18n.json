@@ -8949,7 +8949,10 @@
         "Summer Camouflage Net": {"zh-CN": "春夏伪装网", "en-US": "Summer camouflage net"},
         "Net Style": {"zh-CN": "伪装网样式", "en-US": "Net style"},
         "Net Coverage": {"zh-CN": "伪装网覆盖范围", "en-US": "Net coverage"},
-        "Net Inertia": {"zh-CN": "伪装网惯性摆动", "en-US": "Net inertia"}
+        "Net Inertia": {"zh-CN": "伪装网惯性摆动", "en-US": "Net inertia"},
+        "Commander Sight Language": {"zh-CN": "车长镜内语言", "en-US": "Commander sight language"},
+        "Commander Sight Key": {"zh-CN": "车长观察窗按键", "en-US": "Commander sight key"},
+        "Commander Takeover Key": {"zh-CN": "车长接管按键", "en-US": "Commander takeover key"}
       },
       "ConfigComments": {
         "preset 或 custom。仅影响新生成载具；总上限45发，首次轮盘22发多样化分配，之后补弹由玩家选择。": {
@@ -9110,7 +9113,10 @@
         "春夏伪装网，仅作外观装饰。更改后对新生成的载具生效。": {"zh-CN": "春夏伪装网，仅作外观装饰。更改后对新生成的载具生效。", "en-US": "Show decorative netting in spring and summer. Changes apply to newly spawned vehicles."},
         "Leaf 镂空网，Cloak 披风。更改后对新生成的载具生效。": {"zh-CN": "Leaf 镂空网，Cloak 披风。更改后对新生成的载具生效。", "en-US": "Leaf uses an open weave. Cloak uses a solid cover. Changes apply to newly spawned vehicles."},
         "伪装网覆盖范围：Light 轻度，Standard 标准，High 高覆盖。更改后对新生成的载具生效。": {"zh-CN": "伪装网覆盖范围：Light 轻度，Standard 标准，High 高覆盖。更改后对新生成的载具生效。", "en-US": "Choose Light, Standard or High coverage. Changes apply to newly spawned vehicles."},
-        "车辆起步、制动和转向时网边的惯性摆动。关闭后仍保留开火及附近冲击特效。": {"zh-CN": "车辆起步、制动和转向时网边的惯性摆动。关闭后仍保留开火及附近冲击特效。", "en-US": "Let the net edges move during acceleration, braking and turns. Disabling this keeps movement from firing and nearby impacts."}
+        "车辆起步、制动和转向时网边的惯性摆动。关闭后仍保留开火及附近冲击特效。": {"zh-CN": "车辆起步、制动和转向时网边的惯性摆动。关闭后仍保留开火及附近冲击特效。", "en-US": "Let the net edges move during acceleration, braking and turns. Disabling this keeps movement from firing and nearby impacts."},
+        "车长镜内语言 / Commander / Командир. FCS 跟随火控面板，ZH 中文，EN English，RU Русский。": {"zh-CN": "车长镜内语言 / Commander / Командир. FCS 跟随火控面板，ZH 中文，EN English，RU Русский。", "en-US": "FCS follows the fire control panel. Choose ZH, EN or RU for Chinese, English or Russian."},
+        "主键盘逗号进出车长观察窗。T 切换日光与热像。填写单个 Unity KeyCode，避开 T 和接管键。": {"zh-CN": "主键盘逗号进出车长观察窗。T 切换日光与热像。填写单个 Unity KeyCode，避开 T 和接管键。", "en-US": "Press comma to enter or leave the window. T switches between day and thermal imaging. Use a single Unity KeyCode distinct from T and the takeover key."},
+        "主键盘句号接管或交还主炮，仅在车长窗内生效。填写单个 Unity KeyCode，避开 T 和观察键。": {"zh-CN": "主键盘句号接管或交还主炮，仅在车长窗内生效。填写单个 Unity KeyCode，避开 T 和观察键。", "en-US": "Press period inside the commander’s window to take or release control of the main gun. Use a single Unity KeyCode distinct from T and the window key."}
       },
       "multiplechoice": {},
       "singlechoice": {
@@ -9129,7 +9135,8 @@
         "FCS Panel Language": ["ZH", "EN", "RU"],
         "Turret Azimuth Language": ["ZH", "EN", "RU"],
         "Net Style": ["Leaf", "Cloak"],
-        "Net Coverage": ["Light", "Standard", "High"]
+        "Net Coverage": ["Light", "Standard", "High"],
+        "Commander Sight Language": ["FCS", "ZH", "EN", "RU"]
       }
     },
     "Challenger2TES": {
@@ -9613,7 +9620,32 @@
         "Custom 3BK29": {"zh-CN": "自定义 3BK29 发数", "en-US": "3BK29 rounds (custom)"},
         "Custom 3OF26": {"zh-CN": "自定义 3OF26 发数", "en-US": "3OF26 rounds (custom)"},
         "Custom 9M112M": {"zh-CN": "自定义 9M112M 发数", "en-US": "9M112M rounds (custom)"},
-        "Custom 9M112": {"zh-CN": "自定义 9M112 发数", "en-US": "9M112 rounds (custom)"}
+        "Custom 9M112": {"zh-CN": "自定义 9M112 发数", "en-US": "9M112 rounds (custom)"},
+        "T80B to T80BVM": {"zh-CN": "T-80B 小队替换为 T-80BVM 的概率（%）", "en-US": "T-80B platoon to T-80BVM chance (%)"},
+        "Upgraded Relikt": {"zh-CN": "BVM 升级型化石爆反", "en-US": "BVM upgraded Relikt"},
+        "Commander Sight Key": {"zh-CN": "车长观察窗按键", "en-US": "Commander sight key"},
+        "Commander Takeover Key": {"zh-CN": "车长接管按键", "en-US": "Commander takeover key"},
+        "FCS Panel Language": {"zh-CN": "BVM 火控面板语言", "en-US": "BVM fire control panel language"},
+        "Commander Sight Language": {"zh-CN": "车长镜内语言", "en-US": "Commander sight language"},
+        "FCS Panel Enabled": {"zh-CN": "BVM 火控面板和车长状态窗", "en-US": "BVM fire control and commander status panels"},
+        "Turret Azimuth Enabled": {"zh-CN": "BVM 炮塔方位表", "en-US": "BVM turret azimuth indicator"},
+        "BVM Ammo Mode": {"zh-CN": "BVM 配弹模式", "en-US": "BVM loadout mode"},
+        "BVM Preset APFSDS": {"zh-CN": "BVM 预设穿甲弹", "en-US": "BVM APFSDS preset"},
+        "BVM Preset HEAT": {"zh-CN": "BVM 预设破甲弹", "en-US": "BVM HEAT preset"},
+        "BVM Preset HE": {"zh-CN": "BVM 预设高爆弹", "en-US": "BVM HE preset"},
+        "BVM Preset ATGM": {"zh-CN": "BVM 预设炮射导弹", "en-US": "BVM ATGM preset"},
+        "BVM Custom 3BM60": {"zh-CN": "BVM 自定义 3BM60 发数", "en-US": "BVM 3BM60 rounds (custom)"},
+        "BVM Custom 3BM59": {"zh-CN": "BVM 自定义 3BM59 发数", "en-US": "BVM 3BM59 rounds (custom)"},
+        "BVM Custom 3BM46": {"zh-CN": "BVM 自定义 3BM46 发数", "en-US": "BVM 3BM46 rounds (custom)"},
+        "BVM Custom 3BM42-2": {"zh-CN": "BVM 自定义 3BM42-2 发数", "en-US": "BVM 3BM42-2 rounds (custom)"},
+        "BVM Custom 3BM42": {"zh-CN": "BVM 自定义 3BM42 发数", "en-US": "BVM 3BM42 rounds (custom)"},
+        "BVM Custom 3BK29M": {"zh-CN": "BVM 自定义 3BK29M 发数", "en-US": "BVM 3BK29M rounds (custom)"},
+        "BVM Custom 3BK18M": {"zh-CN": "BVM 自定义 3BK18M 发数", "en-US": "BVM 3BK18M rounds (custom)"},
+        "BVM Custom 3OF26": {"zh-CN": "BVM 自定义 3OF26 发数", "en-US": "BVM 3OF26 rounds (custom)"},
+        "BVM Custom 3OF26EDKV": {"zh-CN": "BVM 自定义 3OF26EDKV 发数", "en-US": "BVM 3OF26EDKV rounds (custom)"},
+        "BVM Custom 3OF82": {"zh-CN": "BVM 自定义 3OF82 发数", "en-US": "BVM 3OF82 rounds (custom)"},
+        "BVM Custom 9M119M1": {"zh-CN": "BVM 自定义 9M119M1 发数", "en-US": "BVM 9M119M1 rounds (custom)"},
+        "BVM Custom 9M119M": {"zh-CN": "BVM 自定义 9M119M 发数", "en-US": "BVM 9M119M rounds (custom)"}
       },
       "ConfigComments": {
         "原版 T-80B 任务替换百分比 0 至 100。设为 0 仍可独立生成，靶场保留原车。": {"zh-CN": "原版 T-80B 任务替换百分比 0 至 100。设为 0 仍可独立生成，靶场保留原车。", "en-US": "Chance to replace a stock T-80B in missions, from 0 to 100%. At 0 you can still spawn the T-80BV separately. The showcase keeps the stock vehicle."},
@@ -9633,14 +9665,43 @@
         "custom 模式下的 3BK29 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 3BK29 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 3BK29 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
         "custom 模式下的 3OF26 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 3OF26 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 3OF26 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
         "custom 模式下的 9M112M 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 9M112M 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 9M112M rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
-        "custom 模式下的 9M112 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 9M112 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 9M112 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."}
+        "custom 模式下的 9M112 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 9M112 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 9M112 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
+        "以小队为单位替换原版 T-80B，0 至 100。两车合计超过 100 时按比例分配，均为 100 时整队等概率选其一。设为 0 仍可单独生成。": {"zh-CN": "以小队为单位替换原版 T-80B，0 至 100。两车合计超过 100 时按比例分配，均为 100 时整队等概率选其一。设为 0 仍可单独生成。", "en-US": "Chance per T-80B platoon. At a combined value above 100 the two chances become weights. At 100 each, the entire platoon receives either variant with equal probability. Set to 0 to disable mission replacement only."},
+        "默认使用化石原件，true 使用升级件，外观、爆反和格栅随新车同步切换。": {"zh-CN": "默认使用化石原件，true 使用升级件，外观、爆反和格栅随新车同步切换。", "en-US": "Off selects the original kit. On equips the upgraded exterior, reactive armor and slat armor on newly spawned vehicles."},
+        "主键盘逗号进出车长观察窗。T 切换日光与夜视，车长没有热像。填写单个 Unity KeyCode，避开 T 和接管键。": {"zh-CN": "主键盘逗号进出车长观察窗。T 切换日光与夜视，车长没有热像。填写单个 Unity KeyCode，避开 T 和接管键。", "en-US": "Press comma to enter or leave the window. T switches between day and night vision. The commander has no thermal channel. Use a single Unity KeyCode distinct from T and the takeover key."},
+        "主键盘句号接管或交还主炮，仅在车长窗内生效。填写单个 Unity KeyCode，避开 T 和观察键。": {"zh-CN": "主键盘句号接管或交还主炮，仅在车长窗内生效。填写单个 Unity KeyCode，避开 T 和观察键。", "en-US": "Press period inside the commander’s window to take or release control of the main gun. Use a single Unity KeyCode distinct from T and the window key."},
+        "火控面板语言。ZH 中文，EN English，RU Русский。": {"zh-CN": "火控面板语言。ZH 中文，EN English，RU Русский。", "en-US": "Choose Chinese (ZH), English (EN) or Russian (RU) for the fire control panel."},
+        "车长观察镜。FCS 跟随火控面板，ZH 中文，EN English，RU Русский。": {"zh-CN": "车长观察镜。FCS 跟随火控面板，ZH 中文，EN English，RU Русский。", "en-US": "FCS follows the fire control panel. Choose ZH, EN or RU for Chinese, English or Russian."},
+        "炮手火控面板与车长观察镜状态窗。": {"zh-CN": "炮手火控面板与车长观察镜状态窗。", "en-US": "Show the gunner’s fire control panel and the status displays in the commander’s sight."},
+        "显示炮塔方向指示器。": {"zh-CN": "显示炮塔方向指示器。", "en-US": "Show the turret azimuth indicator."},
+        "T-80BVM 配弹。preset 使用预设，custom 自由配弹。最多 38 发，含膛内 1 发。新生成载具生效。": {"zh-CN": "T-80BVM 配弹。preset 使用预设，custom 自由配弹。最多 38 发，含膛内 1 发。新生成载具生效。", "en-US": "Choose preset for one type per family or custom for individual counts. The BVM holds 38 rounds including the chamber. Changes apply to new vehicles."},
+        "预设穿甲弹 18 发。可选 3BM60、3BM59、3BM46、3BM42-2、3BM42。": {"zh-CN": "预设穿甲弹 18 发。可选 3BM60、3BM59、3BM46、3BM42-2、3BM42。", "en-US": "The preset includes 18 APFSDS rounds. Choose from 3BM60, 3BM59, 3BM46, 3BM42-2, 3BM42."},
+        "预设破甲弹 8 发。可选 3BK29M、3BK18M。": {"zh-CN": "预设破甲弹 8 发。可选 3BK29M、3BK18M。", "en-US": "The preset includes 8 HEAT rounds. Choose from 3BK29M, 3BK18M."},
+        "预设高爆弹 8 发。可选 3OF26、3OF26EDKV、3OF82。": {"zh-CN": "预设高爆弹 8 发。可选 3OF26、3OF26EDKV、3OF82。", "en-US": "The preset includes 8 HE rounds. Choose from 3OF26, 3OF26EDKV, 3OF82."},
+        "预设炮射导弹 4 发。可选 9M119M1、9M119M。": {"zh-CN": "预设炮射导弹 4 发。可选 9M119M1、9M119M。", "en-US": "The preset includes 4 ATGM rounds. Choose from 9M119M1, 9M119M."},
+        "custom 模式下的 3BM60 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 3BM60 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 3BM60 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
+        "custom 模式下的 3BM59 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 3BM59 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 3BM59 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
+        "custom 模式下的 3BM46 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 3BM46 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 3BM46 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
+        "custom 模式下的 3BM42-2 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 3BM42-2 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 3BM42-2 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
+        "custom 模式下的 3BK29M 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 3BK29M 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 3BK29M rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
+        "custom 模式下的 3OF26EDKV 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 3OF26EDKV 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 3OF26EDKV rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
+        "custom 模式下的 3OF82 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 3OF82 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 3OF82 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
+        "custom 模式下的 9M119M1 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 9M119M1 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 9M119M1 rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."},
+        "custom 模式下的 9M119M 发数。填非负整数，全部弹种合计 1 到 38 发。": {"zh-CN": "custom 模式下的 9M119M 发数。填非负整数，全部弹种合计 1 到 38 发。", "en-US": "Number of 9M119M rounds in custom mode. Enter a nonnegative integer. The total for all ammunition must be 1 to 38."}
       },
       "multiplechoice": {},
       "singlechoice": {
         "Ammo Mode": ["preset", "custom"],
         "Preset APFSDS": ["3BM42", "3BM32", "3BM26", "3BM22"],
         "Preset HEAT": ["3BK18M", "3BK21B", "3BK25", "3BK29"],
-        "Preset ATGM": ["9M112M", "9M112"]
+        "Preset ATGM": ["9M112M", "9M112"],
+        "FCS Panel Language": ["ZH", "EN", "RU"],
+        "Commander Sight Language": ["FCS", "ZH", "EN", "RU"],
+        "BVM Ammo Mode": ["preset", "custom"],
+        "BVM Preset APFSDS": ["3BM60", "3BM59", "3BM46", "3BM42-2", "3BM42"],
+        "BVM Preset HEAT": ["3BK29M", "3BK18M"],
+        "BVM Preset HE": ["3OF26", "3OF26EDKV", "3OF82"],
+        "BVM Preset ATGM": ["9M119M1", "9M119M"]
       }
     }
 

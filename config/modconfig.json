@@ -3482,13 +3482,13 @@
   {
     "Id": "T80BV",
     "Name": {
-      "en-US": "T-80BV",
-      "zh-CN": "T-80BV"
+      "en-US": "T-80BV / T-80BVM",
+      "zh-CN": "T-80BV / T-80BVM"
     },
     "Author": "KARE",
     "Description": {
-      "en-US": "Adds a playable T-80BV with Kontakt-1, variable-zoom day and thermal sights, commander night vision and an NSVT with a K-10T sight. Thermal resolution and the chance of replacing stock T-80Bs are configurable.",
-      "zh-CN": "新增可独立生成的 T-80BV，配备接触一、可变倍炮手日镜和热成像、车长夜视及带 K-10T 瞄具的 NSVT 机枪。可调整热像清晰度和原版 T-80B 的任务替换率。"
+      "en-US": "Spawn and equip each vehicle independently. The BV has adjustable thermal resolution. The BVM adds Sosna-U, two Relikt layouts and a commander’s day and night sight with gun control. Mission replacements keep stock T-80B platoons together. The BVM starts at 0%.",
+      "zh-CN": "两辆车可独立生成和配弹。T-80BV 配可调清晰度的炮手热像，T-80BVM 配松树-U、两套化石爆反和可操炮的车长日光及夜视观察窗。任务按小队统一替换原版 T-80B。BVM 默认替换率为 0%。"
     },
     "Tags": {
       "NewVehicle": {
@@ -3502,7 +3502,7 @@
     "ReleaseUrl": "https://api.github.com/repos/kare984/GHPC-T-80BV_BVM/releases/latest",
     "TargetFileNameKeyword": "-full.zip",
     "MainBinaryFileName": "T80BV.dll",
-    "ConfigSectionName": "T80BV",
+    "ConfigSectionName": ["T80BV", "T80BVM"],
     "InstallMethod": "DirectRelease"
   }
 ,
