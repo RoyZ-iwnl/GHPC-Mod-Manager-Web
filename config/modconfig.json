@@ -3556,5 +3556,33 @@
     "InstallMethod": "DirectRelease",
     "Requirements": [],
     "Conflicts": []
+  },
+  {
+    "Id": "Leopard2A6",
+    "Name": {
+      "en-US": "Leopard 2A6",
+      "zh-CN": "豹 2A6"
+    },
+    "Author": "芝士大嘴蛙",
+    "Description": {
+      "en-US": "Adds the Leopard 2A6 with a 120 mm L/55 gun, DM53 and DM12A1 rounds, a PERI R17A2 commander sight and two paint schemes. Press B to open the sight and N to switch to thermal imaging.",
+      "zh-CN": "新增豹 2A6 主战坦克，配备 120 毫米 L/55 滑膛炮、DM53 和 DM12A1 弹药、PERI R17A2 车长周视仪及两套涂装。按 B 开启周视仪，按 N 切换热成像。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "en-US": "New Vehicle",
+        "zh-CN": "载具添加"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/Leo2A6_Mod_For_GHPC/releases/latest",
+    "TargetFileNameKeyword": "-official.zip",
+    "MainBinaryFileName": "ModmakerLeopard2A6.dll",
+    "InstallMethod": "DirectRelease",
+    "ConfigSectionName": "ModmakerLeopard2A6",
+    "Requirements": [],
+    "Conflicts": []
   }
 ]
