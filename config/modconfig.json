@@ -3540,7 +3540,7 @@
     },
     "Author": "RaptotEric",
     "Description": {
-      "en-US": "Fills every IFV and APC with a full squad of its own faction's vanilla infantry, and adds a switchable Mounted Fire option so the squad shoots from the vehicle's own firing ports.",
+      "en-US": "Adds an infantry squad to every IFV and APC, and adds a switchable mounted-fire feature.",
       "zh-CN": "为每一台步战车和装输添加步兵班，并增设可开关的乘车射击功能。"
     },
     "Tags": {
