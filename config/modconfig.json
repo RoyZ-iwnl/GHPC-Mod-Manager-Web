@@ -2167,6 +2167,32 @@
     "InstallMethod": "DirectRelease"
   },
   {
+    "Id": "Defroster",
+    "Name": {
+      "en-US": "Gunfire-Defroster",
+      "zh-CN": "炮火除霜"
+    },
+    "Author": "Bluehawk",
+    "Description": {
+      "en-US": "A GHPC mod that modifies snow and frost on vehicles dynamically. Firing the main gun or launching an ATGM will melt or shake off large quantities of the frost, while 20-30mm auto-cannons remove less so, and machine-guns (14.5mm, 12.7mm, 7.62mm) the least. When a vehicle ceases fire, the snow and frost will slowly reform (500 seconds at the most), faster if it's actively snowing. In the MelonLoader's configuration file, the player can set the minimum and maximum values for how much snow should be on the vehicles, clamped at 0 and 1. If a tank catches fire, it will quickly lose all its frost and snow, regardless of whatever minimum value the player selected.",
+      "zh-CN": "能够动态修改车辆上的冰雪。开动主炮或发射反坦克导弹会融化或震落大量冰雪，而 20–30 毫米自动炮则清除较少的冰雪，机枪（14.5 毫米、12.7 毫米、7.62 毫米）清除最少。当车辆停止射击时，冰雪会慢慢重新形成（最长为 500 秒），如果正在下雪则速度更快。在 MelonLoader 的配置文件中，玩家可以设定车辆上应有冰雪的最小和最大值，这两个值被限制在 0 和 1 之间。如果坦克起火，无论玩家选择了什么最小值，它都会迅速失去所有的冰雪，这一点不受任何影响。"
+    },
+    "Tags": {
+      "enhancement": {
+        "zh-CN": "游戏增强",
+        "en-US": "Game Enhancement"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/Bluehawk8908/Gunfire-Defroster/releases/latest",
+    "TargetFileNameKeyword": ".dll",
+    "MainBinaryFileName": "GunfireDefrost.dll",
+    "ConfigSectionName": "Defroster",
+    "InstallMethod": "DirectRelease"
+  },
+  {
     "Id": "RandomNB",
     "Name": {
       "en-US": "Random Night Battles",
