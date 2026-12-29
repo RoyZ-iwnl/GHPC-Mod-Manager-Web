@@ -3610,5 +3610,32 @@
     "MainBinaryFileName": "Object-195.dll",
     "ConfigSectionName": "Object-195",
     "InstallMethod": "DirectRelease"
+  },
+  {
+    "Id": "GIPC",
+    "Name": {
+      "en-US": "GIPC - GHPC Infantry Player Controller",
+      "zh-CN": "GIPC 步兵玩家控制器"
+    },
+    "Author": "芝士大嘴蛙",
+    "Description": {
+      "en-US": "Take first-person control of GHPC's existing infantry as a squad leader. Issue orders to your squad and friendly vehicles, switch between squad members and friendly vehicles, and fight with rifles and individual anti-tank weapons. Resupply ammunition beside friendly IFVs and use the mod on the range and in official missions that include infantry combat. Includes tutorial missions.",
+      "zh-CN": "以第一人称步兵班长的身份直接控制 GHPC 原版步兵。可向班组和友方载具下达命令，在班组成员与友方载具之间切换，使用步枪和单兵反坦克武器作战，并可在友方步战车旁补给弹药。内含教学任务，适用于靶场及含步兵内容的官方任务。"
+    },
+    "Tags": {
+      "enhancement": {
+        "zh-CN": "游戏增强",
+        "en-US": "Game Enhancement"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/GIPC_GHPCInfantryPlayerController/releases/latest",
+    "TargetFileNameKeyword": ".dll",
+    "MainBinaryFileName": "GIC.dll",
+    "InstallMethod": "DirectRelease",
+    "Requirements": [],
+    "Conflicts": []
   }
 ]
