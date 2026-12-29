@@ -3584,5 +3584,31 @@
     "ConfigSectionName": "ModmakerLeopard2A6",
     "Requirements": [],
     "Conflicts": []
+  },
+  {
+    "Id": "Object-195",
+    "Name": {
+      "en-US": "Object-195",
+      "zh-CN": "195 工程（Object-195）"
+    },
+    "Author": "KARE",
+    "Description": {
+      "en-US": "Drive Object-195 on the proving ground with a 152 mm 2A83, a dual-feed 30 mm 2A42, thermal sights and Drozd-2. Choose 9M-195 TV for a thermal missile view with manual steering and target lock. Mission vehicles stay unchanged.",
+      "zh-CN": "靶场独立生成 195 工程，配备 152 毫米 2A83 主炮、30 毫米双路供弹机炮、车长与炮手热像和鸫-2 主动防御。可选 9M-195 TV，发射后进入热像视角，支持手动引导和锁定。保留任务原车。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/kare984/GHPC-Object_195/releases/latest",
+    "TargetFileNameKeyword": "-full.zip",
+    "MainBinaryFileName": "Object-195.dll",
+    "ConfigSectionName": "Object-195",
+    "InstallMethod": "DirectRelease"
   }
 ]

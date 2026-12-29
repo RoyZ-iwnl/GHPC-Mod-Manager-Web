@@ -9842,6 +9842,225 @@
           "nato"
         ]
       }
+    },
+    "Object-195": {
+      "ModId": "Object-195",
+      "ConfigLabels": {
+        "2A42 Belt 1": {
+          "zh-CN": "2A42 第一弹链",
+          "en-US": "2A42 belt 1"
+        },
+        "2A42 Belt 2": {
+          "zh-CN": "2A42 第二弹链",
+          "en-US": "2A42 belt 2"
+        },
+        "2A42 Rate Key": {
+          "zh-CN": "机炮射速切换键",
+          "en-US": "Autocannon rate key"
+        },
+        "2A83 Loadout": {
+          "zh-CN": "主炮配弹数量",
+          "en-US": "Main gun loadout"
+        },
+        "2A83 Missile": {
+          "zh-CN": "第四弹位导弹型号",
+          "en-US": "Slot 4 missile"
+        },
+        "Commander Sight Key": {
+          "zh-CN": "车长周视镜按键",
+          "en-US": "Commander sight key"
+        },
+        "Commander Takeover Key": {
+          "zh-CN": "车长接管按键",
+          "en-US": "Commander takeover key"
+        },
+        "Showcase": {
+          "zh-CN": "靶场展示车",
+          "en-US": "Proving ground display"
+        },
+        "Drozd-2": {
+          "zh-CN": "鸫-2 主动防御",
+          "en-US": "Drozd-2 active protection"
+        },
+        "Drozd Minimum Speed": {
+          "zh-CN": "鸫-2 最低速度",
+          "en-US": "Drozd-2 minimum speed"
+        },
+        "Drozd Maximum Speed": {
+          "zh-CN": "鸫-2 最高速度",
+          "en-US": "Drozd-2 maximum speed"
+        },
+        "Drozd Azimuth Half Angle": {
+          "zh-CN": "鸫-2 水平半角",
+          "en-US": "Drozd-2 azimuth half-angle"
+        },
+        "Drozd Elevation Half Angle": {
+          "zh-CN": "鸫-2 俯仰半角",
+          "en-US": "Drozd-2 elevation half-angle"
+        },
+        "Drozd Minimum Caliber": {
+          "zh-CN": "鸫-2 最小口径",
+          "en-US": "Drozd-2 minimum caliber"
+        },
+        "Drozd Radius": {
+          "zh-CN": "鸫-2 拦截半径",
+          "en-US": "Drozd-2 intercept radius"
+        },
+        "Drozd Threat Radius": {
+          "zh-CN": "鸫-2 威胁半径",
+          "en-US": "Drozd-2 threat radius"
+        },
+        "Drozd Effects": {
+          "zh-CN": "鸫-2 拦截特效",
+          "en-US": "Drozd-2 effects"
+        },
+        "Laser Warning": {
+          "zh-CN": "激光告警",
+          "en-US": "Laser warning"
+        },
+        "FCS Panel Enabled": {
+          "zh-CN": "观瞄仪表",
+          "en-US": "Sight instruments"
+        },
+        "Turret Azimuth Enabled": {
+          "zh-CN": "炮塔方向表",
+          "en-US": "Turret azimuth dial"
+        },
+        "Panel Language": {
+          "zh-CN": "仪表语言",
+          "en-US": "Instrument language"
+        },
+        "2A83 Sound": {
+          "zh-CN": "2A83 独立炮声",
+          "en-US": "Custom 2A83 sound"
+        },
+        "2A83 Sound Level": {
+          "zh-CN": "2A83 炮声音量",
+          "en-US": "2A83 sound level"
+        }
+      },
+      "ConfigComments": {
+        "F 切到机炮后按 1，第一路 250 发。可选 3UBR11 / 3UBR10 / 3UBR8 / 3UBR6 / 3UOR6 / 3UOF8": {
+          "zh-CN": "切换到机炮后按 1 选择第一路，共 250 发。",
+          "en-US": "Switch to the autocannon and press 1 for the first 250-round belt."
+        },
+        "F 切到机炮后按 2，第二路 250 发。可选 3UBR11 / 3UBR10 / 3UBR8 / 3UBR6 / 3UOR6 / 3UOF8": {
+          "zh-CN": "切换到机炮后按 2 选择第二路，共 250 发。",
+          "en-US": "Switch to the autocannon and press 2 for the second 250-round belt."
+        },
+        "选中 2A42 时在 300 和 550 发/分之间切换。避开车长按键、F、T、1 和 2。": {
+          "zh-CN": "切换 300 和 550 发/分。避开车长按键、F、T、1 和 2。",
+          "en-US": "Toggle 300 or 550 rpm. Avoid the commander keys, F, T, 1 and 2."
+        },
+        "3BM-195,3BK195,3OF-195,9M-195。四类合计 38 发，第一类至少 1 发。": {
+          "zh-CN": "按穿甲、破甲、高爆、导弹顺序填四个数量，以英文逗号分隔。合计 38，第一项至少 1，默认 20,6,8,4。",
+          "en-US": "Enter APFSDS, HEAT, HE and missile counts separated by commas. Use 38 rounds in total with at least one APFSDS. Default 20,6,8,4."
+        },
+        "第四弹位可选 9M-195 或 9M-195 TV。TV 默认热成像，鼠标控制，X 锁定与解锁，退格键返回。": {
+          "zh-CN": "默认 9M-195。选用 9M-195 TV 后发射自动进入热像，鼠标引导，X 锁定或解锁，退格键返回。",
+          "en-US": "Defaults to 9M-195. With 9M-195 TV, firing opens a thermal view. Steer with the mouse, use X to toggle lock and Backspace to return."
+        },
+        "主键盘逗号进出车长观察窗。T 切换日光与热成像。填写单个 Unity KeyCode，避开 T 和接管键。": {
+          "zh-CN": "默认主键盘逗号。填一个 Unity KeyCode，避开 T 和接管键。",
+          "en-US": "Defaults to Comma. Enter one Unity KeyCode other than T or the takeover key."
+        },
+        "主键盘句号接管或交还主炮，仅在车长窗内生效。填写单个 Unity KeyCode，避开 T 和观察键。": {
+          "zh-CN": "默认主键盘句号，在车长镜内接管或交还主炮。填一个 Unity KeyCode，避开 T 和观察键。",
+          "en-US": "Use Period to take or release gun control in the commander’s sight. Enter one Unity KeyCode other than T or the sight key."
+        },
+        "在靶场展示区单独生成一辆 Object-195。不会替换任务单位。": {
+          "zh-CN": "在靶场展示区单独生成一辆 195 工程，保留任务原车。",
+          "en-US": "Spawn Object-195 beside the display line on the range. Mission vehicles stay unchanged."
+        },
+        "鸫-2 主动防御。十个发射筒独立消耗。": {
+          "zh-CN": "启用十个独立消耗的主动防御发射筒。",
+          "en-US": "Enable the ten individually expended active protection tubes."
+        },
+        "游戏内拦截速度下限，m/s。": {
+          "zh-CN": "游戏内可拦截的最低速度，单位为米/秒。",
+          "en-US": "Minimum in-game intercept speed in m/s."
+        },
+        "游戏内拦截速度上限，m/s。": {
+          "zh-CN": "游戏内可拦截的最高速度，单位为米/秒。",
+          "en-US": "Maximum in-game intercept speed in m/s."
+        },
+        "以每根筒口实际朝向为中心，左右各覆盖的度数。": {
+          "zh-CN": "各筒口朝向左右两侧分别覆盖的角度，单位为度。",
+          "en-US": "Coverage to each side of a tube’s centerline in degrees."
+        },
+        "以各筒口的仰角为中心，上下各覆盖的度数。": {
+          "zh-CN": "各筒口朝向上下两侧分别覆盖的角度，单位为度。",
+          "en-US": "Coverage above and below a tube’s centerline in degrees."
+        },
+        "游戏内触发拦截的最低口径，毫米。": {
+          "zh-CN": "触发拦截所需的最低游戏口径，单位为毫米。",
+          "en-US": "Minimum in-game projectile caliber in millimeters."
+        },
+        "游戏内拦截判定半径，米。": {
+          "zh-CN": "游戏内拦截判定半径，单位为米。",
+          "en-US": "In-game intercept radius in meters."
+        },
+        "游戏内威胁判定半径，米。": {
+          "zh-CN": "游戏内威胁判定半径，单位为米。",
+          "en-US": "In-game threat radius in meters."
+        },
+        "显示发射及拦截特效。": {
+          "zh-CN": "显示主动防御发射与拦截特效。",
+          "en-US": "Show launch and interception effects."
+        },
+        "激光照射提示。": {
+          "zh-CN": "受到激光照射时显示提示。",
+          "en-US": "Show a warning when the vehicle is illuminated by a laser."
+        },
+        "车长与炮手的观瞄仪表。": {
+          "zh-CN": "在车长镜和炮手镜中显示仪表。",
+          "en-US": "Show instruments in the commander’s and gunner’s sights."
+        },
+        "炮塔方向表。": {
+          "zh-CN": "显示炮塔相对车体的方向。",
+          "en-US": "Show turret direction relative to the hull."
+        },
+        "仪表文字 ZH 中文，RU Русский，EN English。": {
+          "zh-CN": "ZH 中文，EN 英文，RU 俄文。",
+          "en-US": "ZH for Chinese, EN for English or RU for Russian."
+        },
+        "近距离使用本车独立的 2A83 开火声。关闭后使用原版声音。": {
+          "zh-CN": "近距离使用 2A83 独立开火声。关闭后恢复游戏原声。",
+          "en-US": "Use the custom 2A83 sound at close range. Turn off to use the stock sound."
+        },
+        "主炮声效相对音量，0 到 1。": {
+          "zh-CN": "独立炮声的相对音量，取值 0 到 1。",
+          "en-US": "Relative volume of the custom gun sound from 0 to 1."
+        }
+      },
+      "multiplechoice": {},
+      "singlechoice": {
+        "2A42 Belt 1": [
+          "3UBR11",
+          "3UBR10",
+          "3UBR8",
+          "3UBR6",
+          "3UOR6",
+          "3UOF8"
+        ],
+        "2A42 Belt 2": [
+          "3UBR11",
+          "3UBR10",
+          "3UBR8",
+          "3UBR6",
+          "3UOR6",
+          "3UOF8"
+        ],
+        "2A83 Missile": [
+          "9M-195",
+          "9M-195 TV"
+        ],
+        "Panel Language": [
+          "ZH",
+          "EN",
+          "RU"
+        ]
+      }
     }
 
   }
