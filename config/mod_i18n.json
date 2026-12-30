@@ -9504,6 +9504,24 @@
     "TrioPack": {
       "ModId": "TrioPack",
       "ConfigLabels": {
+        "T55AM Appearance Season": {"zh-CN": "T-55AM 外观季节", "en-US": "T-55AM Season"},
+        "T55AM Summer Camouflage Net": {"zh-CN": "T-55AM 春夏伪装网", "en-US": "T-55AM Spring and summer net"},
+        "T55AM Autumn Camouflage Net": {"zh-CN": "T-55AM 秋季伪装网", "en-US": "T-55AM Autumn net"},
+        "T55AM Winter Camouflage Net": {"zh-CN": "T-55AM 冬季伪装网", "en-US": "T-55AM Winter net"},
+        "T55AM Winter Paint": {"zh-CN": "T-55AM 冬季涂装", "en-US": "T-55AM Winter paint"},
+        "T55AM Barrel Net": {"zh-CN": "T-55AM 主炮炮管网套", "en-US": "T-55AM Barrel wrap"},
+        "T55AMD Appearance Season": {"zh-CN": "T-55AMD 外观季节", "en-US": "T-55AMD Season"},
+        "T55AMD Summer Camouflage Net": {"zh-CN": "T-55AMD 春夏伪装网", "en-US": "T-55AMD Spring and summer net"},
+        "T55AMD Autumn Camouflage Net": {"zh-CN": "T-55AMD 秋季伪装网", "en-US": "T-55AMD Autumn net"},
+        "T55AMD Winter Camouflage Net": {"zh-CN": "T-55AMD 冬季伪装网", "en-US": "T-55AMD Winter net"},
+        "T55AMD Winter Paint": {"zh-CN": "T-55AMD 冬季涂装", "en-US": "T-55AMD Winter paint"},
+        "T55AMD Barrel Net": {"zh-CN": "T-55AMD 主炮炮管网套", "en-US": "T-55AMD Barrel wrap"},
+        "T62M1 Appearance Season": {"zh-CN": "T-62M1 外观季节", "en-US": "T-62M1 Season"},
+        "T62M1 Summer Camouflage Net": {"zh-CN": "T-62M1 春夏伪装网", "en-US": "T-62M1 Spring and summer net"},
+        "T62M1 Autumn Camouflage Net": {"zh-CN": "T-62M1 秋季伪装网", "en-US": "T-62M1 Autumn net"},
+        "T62M1 Winter Camouflage Net": {"zh-CN": "T-62M1 冬季伪装网", "en-US": "T-62M1 Winter net"},
+        "T62M1 Winter Paint": {"zh-CN": "T-62M1 冬季涂装", "en-US": "T-62M1 Winter paint"},
+        "T62M1 Barrel Net": {"zh-CN": "T-62M1 主炮炮管网套", "en-US": "T-62M1 Barrel wrap"},
         "T55A to T55AM": {"zh-CN": "T-55A → T-55AM（%）", "en-US": "T-55A → T-55AM (%)"},
         "T55AM Ammo Mode": {"zh-CN": "T-55AM 配弹模式", "en-US": "T-55AM loadout mode"},
         "T55AM Preset AP": {"zh-CN": "T-55AM 预设穿甲弹", "en-US": "T-55AM AP preset"},
@@ -9554,6 +9572,12 @@
         "AMD APS Band3 Chance": {"zh-CN": "T-55AMD 主动防护 · 第 3 档拦截概率（%）", "en-US": "T-55AMD APS · Band 3 chance (%)"}
       },
       "ConfigComments": {
+        "外观季节。Auto 跟随场景，Summer 春夏，Autumn 深秋，Winter 雪地。": {"zh-CN": "Auto 跟随场景。Summer 为春夏，Autumn 为秋季，Winter 为雪地。", "en-US": "Auto follows the map. Summer suits spring and summer, Autumn uses dry foliage, and Winter uses snow colours."},
+        "春夏季绿色伪装网。": {"zh-CN": "在春夏季使用绿色伪装网。", "en-US": "Fit the green net in spring and summer."},
+        "秋季枯叶伪装网。": {"zh-CN": "在秋季使用枯叶色伪装网。", "en-US": "Fit the dry foliage net in autumn."},
+        "冬季雪地伪装网。": {"zh-CN": "在雪地使用冬季伪装网。", "en-US": "Fit the winter net in snow."},
+        "雪地使用磨损白色涂装。关闭后雪地仍可单独挂网。": {"zh-CN": "在雪地使用有磨损的白色涂装。关闭后仍可单独挂网。", "en-US": "Apply worn winter whitewash in snow. The winter net can be used independently."},
+        "挂网时同时安装主炮炮管网套。": {"zh-CN": "启用伪装网时一并包覆主炮炮管。", "en-US": "Wrap the main gun barrel when the camouflage net is fitted."},
         "T-55AM 任务替换百分比 0-100。0 仍允许独立生成。两型 T-55 均为 100 时同排尽量各留一辆。": {"zh-CN": "T-55AM 任务替换百分比 0-100。0 仍允许独立生成。两型 T-55 均为 100 时同排尽量各留一辆。", "en-US": "Chance to replace T-55A with T-55AM in missions, from 0 to 100%. At 0 it can still spawn independently. When both T-55 variants are set to 100%, the mod tries to include one of each in the platoon."},
         "T-55AM 选 preset 使用四种预设，选 custom 按下方各弹种发数装车。仅影响新车。": {"zh-CN": "T-55AM 选 preset 使用四种预设，选 custom 按下方各弹种发数装车。仅影响新车。", "en-US": "Select preset for four ammunition types or custom for individual quantities on the T-55AM. Changes apply to new vehicles."},
         "预设穿甲 22 发、3BK17M 12 发、3D3 4 发、9M117 4 发。穿甲可选 3BM25、3BM8、BR-412D。": {"zh-CN": "预设穿甲 22 发、3BK17M 12 发、3D3 4 发、9M117 4 发。穿甲可选 3BM25、3BM8、BR-412D。", "en-US": "The preset includes 22 AP rounds, 12 3BK17M, 4 3D3 and 4 9M117. Choose 3BM25, 3BM8 or BR-412D for AP."},
@@ -9591,6 +9615,9 @@
       },
       "multiplechoice": {},
       "singlechoice": {
+        "T55AM Appearance Season": ["Auto", "Summer", "Autumn", "Winter"],
+        "T55AMD Appearance Season": ["Auto", "Summer", "Autumn", "Winter"],
+        "T62M1 Appearance Season": ["Auto", "Summer", "Autumn", "Winter"],
         "T55AM Ammo Mode": ["preset", "custom"],
         "T55AM Preset AP": ["3BM25", "3BM8", "BR-412D"],
         "T55AMD Ammo Mode": ["preset", "custom"],
@@ -9603,6 +9630,12 @@
     "T80BV": {
       "ModId": "T80BV",
       "ConfigLabels": {
+        "Appearance Season": {"zh-CN": "外观季节", "en-US": "Season"},
+        "Summer Camouflage Net": {"zh-CN": "春夏伪装网", "en-US": "Spring and summer net"},
+        "Autumn Camouflage Net": {"zh-CN": "秋季伪装网", "en-US": "Autumn net"},
+        "Winter Camouflage Net": {"zh-CN": "冬季伪装网", "en-US": "Winter net"},
+        "Winter Paint": {"zh-CN": "冬季涂装", "en-US": "Winter paint"},
+        "Barrel Net": {"zh-CN": "主炮炮管网套", "en-US": "Barrel wrap"},
         "T80B to T80BV": {"zh-CN": "T-80B 替换为 T-80BV 的概率（%）", "en-US": "T-80B to T-80BV chance (%)"},
         "ThermalHeight": {"zh-CN": "炮手热像垂直分辨率", "en-US": "Gunner thermal image height"},
         "Ammo Mode": {"zh-CN": "配弹模式", "en-US": "Loadout mode"},
@@ -9694,6 +9727,12 @@
         "Laser Warning Language": {"zh-CN": "激光告警面板语言", "en-US": "Laser Warning Language"}
       },
       "ConfigComments": {
+        "外观季节。Auto 跟随场景，Summer 春夏，Autumn 深秋，Winter 雪地。": {"zh-CN": "Auto 跟随场景。Summer 为春夏，Autumn 为秋季，Winter 为雪地。", "en-US": "Auto follows the map. Summer suits spring and summer, Autumn uses dry foliage, and Winter uses snow colours."},
+        "春夏季绿色伪装网。": {"zh-CN": "在春夏季使用绿色伪装网。", "en-US": "Fit the green net in spring and summer."},
+        "秋季枯叶伪装网。": {"zh-CN": "在秋季使用枯叶色伪装网。", "en-US": "Fit the dry foliage net in autumn."},
+        "冬季雪地伪装网。": {"zh-CN": "在雪地使用冬季伪装网。", "en-US": "Fit the winter net in snow."},
+        "雪地使用磨损白色涂装。关闭后雪地仍可单独挂网。": {"zh-CN": "在雪地使用有磨损的白色涂装。关闭后仍可单独挂网。", "en-US": "Apply worn winter whitewash in snow. The winter net can be used independently."},
+        "挂网时同时安装主炮炮管网套。": {"zh-CN": "启用伪装网时一并包覆主炮炮管。", "en-US": "Wrap the main gun barrel when the camouflage net is fitted."},
         "原版 T-80B 任务替换百分比 0 至 100。设为 0 仍可独立生成，靶场保留原车。": {"zh-CN": "原版 T-80B 任务替换百分比 0 至 100。设为 0 仍可独立生成，靶场保留原车。", "en-US": "Chance to replace a stock T-80B in missions, from 0 to 100%. At 0 you can still spawn the T-80BV separately. The showcase keeps the stock vehicle."},
         "炮手热成像垂直分辨率，宽度随屏幕比例调整。180 早期偏糊，360 较清楚，720 高清，0 使用屏幕原分辨率。可填 90 至 4320，超出范围回退 180。仅影响本车热像画面。": {"zh-CN": "炮手热成像垂直分辨率，宽度随屏幕比例调整。180 早期偏糊，360 较清楚，720 高清，0 使用屏幕原分辨率。可填 90 至 4320，超出范围回退 180。仅影响本车热像画面。", "en-US": "Vertical resolution in pixels. Width follows the screen aspect ratio. Use 180 for early thermal imaging, 360 for a clearer view, 720 for HD or 0 for native resolution. Values outside 90–4320, except 0, revert to 180. Only affects the gunner’s thermal view on this vehicle."},
         "T-80BV 配弹。preset 使用预设，custom 自由配弹。最多 38 发，含膛内 1 发。新生成载具生效。": {"zh-CN": "T-80BV 配弹。preset 使用预设，custom 自由配弹。最多 38 发，含膛内 1 发。新生成载具生效。", "en-US": "Use preset or custom for up to 38 rounds on the T-80BV, including the chambered round. Applies to newly spawned vehicles."},
@@ -9765,6 +9804,7 @@
       },
       "multiplechoice": {},
       "singlechoice": {
+        "Appearance Season": ["Auto", "Summer", "Autumn", "Winter"],
         "Ammo Mode": ["preset", "custom"],
         "Preset APFSDS": ["3BM42", "3BM32", "3BM26", "3BM22"],
         "Preset HEAT": ["3BK18M", "3BK21B", "3BK25", "3BK29"],
@@ -9846,6 +9886,78 @@
     "Object-195": {
       "ModId": "Object-195",
       "ConfigLabels": {
+        "Appearance Season": {
+          "zh-CN": "外观季节",
+          "en-US": "Season"
+        },
+        "Summer Camouflage Net": {
+          "zh-CN": "春夏伪装网",
+          "en-US": "Spring and summer net"
+        },
+        "Autumn Camouflage Net": {
+          "zh-CN": "秋季伪装网",
+          "en-US": "Autumn net"
+        },
+        "Winter Camouflage Net": {
+          "zh-CN": "冬季伪装网",
+          "en-US": "Winter net"
+        },
+        "Winter Paint": {
+          "zh-CN": "冬季涂装",
+          "en-US": "Winter paint"
+        },
+        "Barrel Net": {
+          "zh-CN": "主炮炮管网套",
+          "en-US": "Barrel wrap"
+        },
+        "Paint Scheme": {
+          "zh-CN": "车体涂装",
+          "en-US": "Paint scheme"
+        },
+        "Parade Camouflage Net": {
+          "zh-CN": "阅兵版挂网",
+          "en-US": "Net on parade paint"
+        },
+        "Penetration 3BM-195": {
+          "zh-CN": "3BM-195 游戏穿深（毫米）",
+          "en-US": "3BM-195 penetration (mm RHA)"
+        },
+        "Penetration 3BK195": {
+          "zh-CN": "3BK195 游戏穿深（毫米）",
+          "en-US": "3BK195 penetration (mm RHA)"
+        },
+        "Penetration 9M-195": {
+          "zh-CN": "9M-195 游戏穿深（毫米）",
+          "en-US": "9M-195 penetration (mm RHA)"
+        },
+        "Penetration 9M-195 TV": {
+          "zh-CN": "9M-195 TV 游戏穿深（毫米）",
+          "en-US": "9M-195 TV penetration (mm RHA)"
+        },
+        "Penetration 3UBR11": {
+          "zh-CN": "3UBR11 游戏穿深（毫米）",
+          "en-US": "3UBR11 penetration (mm RHA)"
+        },
+        "Penetration 3UBR10": {
+          "zh-CN": "3UBR10 游戏穿深（毫米）",
+          "en-US": "3UBR10 penetration (mm RHA)"
+        },
+        "Penetration 3UBR8": {
+          "zh-CN": "3UBR8 游戏穿深（毫米）",
+          "en-US": "3UBR8 penetration (mm RHA)"
+        },
+        "Penetration 3UBR6": {
+          "zh-CN": "3UBR6 游戏穿深（毫米）",
+          "en-US": "3UBR6 penetration (mm RHA)"
+        },
+        "Range Language": {
+          "zh-CN": "训练靶场语言",
+          "en-US": "Training range language"
+        },
+        "Panel Layout": {
+          "zh-CN": "镜框布局",
+          "en-US": "Sight housing"
+        },
         "2A42 Belt 1": {
           "zh-CN": "2A42 第一弹链",
           "en-US": "2A42 belt 1"
@@ -9940,6 +10052,78 @@
         }
       },
       "ConfigComments": {
+        "外观季节。Auto 跟随场景，Summer 春夏，Autumn 深秋，Winter 雪地。": {
+          "zh-CN": "Auto 跟随场景。Summer 为春夏，Autumn 为秋季，Winter 为雪地。",
+          "en-US": "Auto follows the map. Summer suits spring and summer, Autumn uses dry foliage, and Winter uses snow colours."
+        },
+        "春夏季绿色伪装网。": {
+          "zh-CN": "在春夏季使用绿色伪装网。",
+          "en-US": "Fit the green net in spring and summer."
+        },
+        "秋季枯叶伪装网。": {
+          "zh-CN": "在秋季使用枯叶色伪装网。",
+          "en-US": "Fit the dry foliage net in autumn."
+        },
+        "冬季雪地伪装网。": {
+          "zh-CN": "在雪地使用冬季伪装网。",
+          "en-US": "Fit the winter net in snow."
+        },
+        "雪地使用磨损白色涂装。关闭后雪地仍可单独挂网。": {
+          "zh-CN": "在雪地使用有磨损的白色涂装。关闭后仍可单独挂网。",
+          "en-US": "Apply worn winter whitewash in snow. The winter net can be used independently."
+        },
+        "挂网时同时安装主炮炮管网套。": {
+          "zh-CN": "启用伪装网时一并包覆主炮炮管。",
+          "en-US": "Wrap the main gun barrel when the camouflage net is fitted."
+        },
+        "车体涂装。Armata 阿玛塔色调，Parade 阅兵版，Original 原色。阅兵版全年保留星徽和饰带。": {
+          "zh-CN": "Armata 为阿玛塔绿，Parade 为阅兵版，Original 为原漆。阅兵版全年保留星徽和饰带。",
+          "en-US": "Choose Armata green, Parade with year-round stars and ribbons, or Original for the base paint."
+        },
+        "阅兵版默认不挂网。启用后按当前季节的伪装网开关显示。": {
+          "zh-CN": "默认关闭。启用后，阅兵版按各季节的设置挂网。",
+          "en-US": "Off by default. Enable to use the seasonal net settings with the parade finish."
+        },
+        "3BM-195 APFSDS 游戏穿深（mm RHA）。大于 0，不超过 10000，保存后重启生效。": {
+          "zh-CN": "3BM-195 游戏穿深大于 0，最大 10000 毫米 RHA。保存后重启游戏生效。",
+          "en-US": "3BM-195 in-game penetration in mm RHA. Enter a value above 0 and up to 10000. Restart the game to apply."
+        },
+        "3BK195 HEAT 游戏穿深（mm RHA）。大于 0，不超过 10000，保存后重启生效。": {
+          "zh-CN": "3BK195 游戏穿深大于 0，最大 10000 毫米 RHA。保存后重启游戏生效。",
+          "en-US": "3BK195 in-game penetration in mm RHA. Enter a value above 0 and up to 10000. Restart the game to apply."
+        },
+        "9M-195 ATGM 游戏穿深（mm RHA）。大于 0，不超过 10000，保存后重启生效。": {
+          "zh-CN": "9M-195 游戏穿深大于 0，最大 10000 毫米 RHA。保存后重启游戏生效。",
+          "en-US": "9M-195 in-game penetration in mm RHA. Enter a value above 0 and up to 10000. Restart the game to apply."
+        },
+        "9M-195 TV ATGM 游戏穿深（mm RHA）。大于 0，不超过 10000，保存后重启生效。": {
+          "zh-CN": "9M-195 TV 游戏穿深大于 0，最大 10000 毫米 RHA。保存后重启游戏生效。",
+          "en-US": "9M-195 TV in-game penetration in mm RHA. Enter a value above 0 and up to 10000. Restart the game to apply."
+        },
+        "3UBR11 APFSDS-T 游戏穿深（mm RHA）。大于 0，不超过 10000，保存后重启生效。": {
+          "zh-CN": "3UBR11 游戏穿深大于 0，最大 10000 毫米 RHA。保存后重启游戏生效。",
+          "en-US": "3UBR11 in-game penetration in mm RHA. Enter a value above 0 and up to 10000. Restart the game to apply."
+        },
+        "3UBR10 APFSDS-T 游戏穿深（mm RHA）。大于 0，不超过 10000，保存后重启生效。": {
+          "zh-CN": "3UBR10 游戏穿深大于 0，最大 10000 毫米 RHA。保存后重启游戏生效。",
+          "en-US": "3UBR10 in-game penetration in mm RHA. Enter a value above 0 and up to 10000. Restart the game to apply."
+        },
+        "3UBR8 APDS-T 游戏穿深（mm RHA）。大于 0，不超过 10000，保存后重启生效。": {
+          "zh-CN": "3UBR8 游戏穿深大于 0，最大 10000 毫米 RHA。保存后重启游戏生效。",
+          "en-US": "3UBR8 in-game penetration in mm RHA. Enter a value above 0 and up to 10000. Restart the game to apply."
+        },
+        "3UBR6 APBC-T 游戏穿深（mm RHA）。大于 0，不超过 10000，保存后重启生效。": {
+          "zh-CN": "3UBR6 游戏穿深大于 0，最大 10000 毫米 RHA。保存后重启游戏生效。",
+          "en-US": "3UBR6 in-game penetration in mm RHA. Enter a value above 0 and up to 10000. Restart the game to apply."
+        },
+        "195 自由射击靶场的名称与简报。ZH 简体中文（默认），EN English，RU Русский。": {
+          "zh-CN": "选择 195 工程自由射击靶场的名称和简报语言。ZH 为简体中文（默认），EN 为英语，RU 为俄语。仪表语言单独设置。",
+          "en-US": "Choose the language of the Object 195 range title and briefing. ZH is Simplified Chinese (default), EN is English and RU is Russian. Instrument language is set separately."
+        },
+        "镜框布局。C 窄下沿（默认），B 下沿显示炮口方位，A 下沿显示距离且镜内距离短显 3 秒。": {
+          "zh-CN": "C 使用窄下沿，镜内持续显示距离（默认）。B 在下方显示炮口地图方位。A 在下方显示距离，镜内测距值短显 3 秒。",
+          "en-US": "C keeps the range on the glass with a slim lower bezel (default). B adds a gun compass heading below. A puts the range below and repeats it on the glass for three seconds."
+        },
         "F 切到机炮后按 1，第一路 250 发。可选 3UBR11 / 3UBR10 / 3UBR8 / 3UBR6 / 3UOR6 / 3UOF8": {
           "zh-CN": "切换到机炮后按 1 选择第一路，共 250 发。",
           "en-US": "Switch to the autocannon and press 1 for the first 250-round belt."
@@ -10035,6 +10219,27 @@
       },
       "multiplechoice": {},
       "singlechoice": {
+        "Appearance Season": [
+          "Auto",
+          "Summer",
+          "Autumn",
+          "Winter"
+        ],
+        "Paint Scheme": [
+          "Armata",
+          "Parade",
+          "Original"
+        ],
+        "Range Language": [
+          "ZH",
+          "EN",
+          "RU"
+        ],
+        "Panel Layout": [
+          "C",
+          "B",
+          "A"
+        ],
         "2A42 Belt 1": [
           "3UBR11",
           "3UBR10",

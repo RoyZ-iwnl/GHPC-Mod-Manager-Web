@@ -139,7 +139,12 @@
     "Conflicts": [
       "PactILROY",
       "VoiceC",
-      "HardM"
+      "HardM",
+      "T72B3A",
+      "T72B1985",
+      "TrioPack",
+      "T80BV",
+      "Object-195"
     ]
   },
   {
@@ -3211,7 +3216,10 @@
     "TargetFileNameKeyword": ".zip",
     "MainBinaryFileName": "T72B3A.dll",
     "ConfigSectionName": "T-72B3A",
-    "InstallMethod": "DirectRelease"
+    "InstallMethod": "DirectRelease",
+    "Conflicts": [
+      "PactIL"
+    ]
   },
   {
     "Id": "Challenger2TES",
@@ -3477,7 +3485,10 @@
     "TargetFileNameKeyword": "-full.zip",
     "MainBinaryFileName": "T72B1985.dll",
     "ConfigSectionName": "\"T-72B 1985-1989\"",
-    "InstallMethod": "DirectRelease"
+    "InstallMethod": "DirectRelease",
+    "Conflicts": [
+      "PactIL"
+    ]
   },
   {
     "Id": "TrioPack",
@@ -3503,7 +3514,10 @@
     "TargetFileNameKeyword": "-full.zip",
     "MainBinaryFileName": "TrioPack.dll",
     "ConfigSectionName": "T55AM_AMD_T62M1",
-    "InstallMethod": "DirectRelease"
+    "InstallMethod": "DirectRelease",
+    "Conflicts": [
+      "PactIL"
+    ]
   },
   {
     "Id": "T80BV",
@@ -3529,7 +3543,10 @@
     "TargetFileNameKeyword": "-full.zip",
     "MainBinaryFileName": "T80BV.dll",
     "ConfigSectionName": ["T80BV", "T80BVM", "T80BVRM"],
-    "InstallMethod": "DirectRelease"
+    "InstallMethod": "DirectRelease",
+    "Conflicts": [
+      "PactIL"
+    ]
   }
 ,
   {
@@ -3609,7 +3626,10 @@
     "TargetFileNameKeyword": "-full.zip",
     "MainBinaryFileName": "Object-195.dll",
     "ConfigSectionName": "Object-195",
-    "InstallMethod": "DirectRelease"
+    "InstallMethod": "DirectRelease",
+    "Conflicts": [
+      "PactIL"
+    ]
   },
   {
     "Id": "GIPC",
