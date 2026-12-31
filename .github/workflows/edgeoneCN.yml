@@ -1,0 +1,40 @@
+name: Deploy to EdgeOneCN
+
+on:
+  push:
+    branches:
+      - main  # 监听 main 分支的推送
+    paths:
+      - 'config/**'
+      - 'announce/**'
+      - '.github/**'
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+
+      - name: 替换 index.html 为跳转页
+        run: |
+          cat > index.html << 'EOF'
+          <!DOCTYPE html><html><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=https://GHPC.DMR.GG"><script>window.location.replace("https://GHPC.DMR.GG")</script></head><body></body></html>
+          EOF
+
+      - name: 交换三组资源的主地址和第一备用地址
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const file = 'config/main.json';
+          const config = JSON.parse(fs.readFileSync(file, 'utf8'));
+          for (const key of ['ModConfigUrl', 'ModI18nUrl', 'FundingIdsUrl']) {
+            const fallback = `${key}fallback`;
+            if (!config[key] || !config[fallback]) throw new Error(`缺少 ${key} 的主地址或备用地址`);
+            [config[key], config[fallback]] = [config[fallback], config[key]];
+          }
+          fs.writeFileSync(file, JSON.stringify(config, null, 4) + '\n');
+          NODE
+
+      - name: 部署到 EdgeOne MakersCN
+        run: npx edgeone@latest makers deploy ./ -n ghpcmm-data -t ${{ secrets.EO-CN }} -a chinese-mainland
