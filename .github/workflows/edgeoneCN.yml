@@ -37,4 +37,11 @@ jobs:
           NODE
 
       - name: 部署到 EdgeOne MakersCN
-        run: npx edgeone@latest makers deploy ./ -n ghpcmm-data -t ${{ secrets.EO-CN }} -a chinese-mainland
+        env:
+          EDGEONE_API_TOKEN: ${{ secrets.EO_CN }}
+        run: |
+          if [ -z "$EDGEONE_API_TOKEN" ]; then
+            printf '%s\n' '::error::未读取到 EO_CN，请检查 GitHub Actions 的仓库 Secret 配置。'
+            exit 1
+          fi
+          npx --yes edgeone@latest makers deploy ./ -n ghpcmm-data -t "$EDGEONE_API_TOKEN" --area global
