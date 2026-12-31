@@ -3683,5 +3683,35 @@
     "TargetFileNameKeyword": "HQ17M-",
     "MainBinaryFileName": "HQ17M.dll",
     "InstallMethod": "DirectRelease"
+  },
+  {
+    "Id": "T90MMarsattckkFix",
+    "Name": {
+      "en-US": "T90M Marsattckk Fixed Version",
+      "zh-CN": "T90M Marsattckk 修复版"
+    },
+    "Author": "RaptotEric",
+    "Description": {
+      "en-US": "This version fixes the original mod's armor data inconsistency bug and fire-control issues, making lead calculation more accurate. The original vehicle mod was created by Marsattckk.",
+      "zh-CN": "此版本修复了原有装甲装甲数据不一致BUG，以及火控问题，让提前量测算更加准确，原车MOD由Marsattckk制作。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "新载具",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/RaptotEric/GHPC-T90M-Marsattckk-Fix/releases/latest",
+    "TargetFileNameKeyword": "Marsattckk-Fix-v",
+    "MainBinaryFileName": "T90MMarsattckkFix.dll",
+    "ConfigSectionName": "T90MMarsattckkFix",
+    "InstallMethod": "DirectRelease",
+    "Conflicts": [
+      "T90M",
+      "T90Mbigmalesheep"
+    ]
   }
 ]

@@ -10267,7 +10267,128 @@
         ]
       }
     }
-
+,
+    "T90MMarsattckkFix":     {
+      "ModId": "T90MMarsattckkFix",
+      "ConfigLabels": {
+        "Enabled": {
+          "zh-CN": "启用 MOD",
+          "en-US": "Enabled"
+        },
+        "Add to campaign roster": {
+          "zh-CN": "加入战役名册",
+          "en-US": "Add to campaign roster"
+        },
+        "Campaign prevalence": {
+          "zh-CN": "战役出现率",
+          "en-US": "Campaign prevalence"
+        },
+        "Campaign unlock after missions": {
+          "zh-CN": "解锁所需战役数",
+          "en-US": "Campaign unlock after missions"
+        },
+        "APFSDS": {
+          "zh-CN": "尾翼稳定脱壳穿甲弹",
+          "en-US": "APFSDS"
+        },
+        "Force APFSDS": {
+          "zh-CN": "强制使用所选穿甲弹",
+          "en-US": "Force APFSDS"
+        },
+        "Random APFSDS": {
+          "zh-CN": "随机穿甲弹",
+          "en-US": "Random APFSDS"
+        },
+        "APFSDS pool": {
+          "zh-CN": "穿甲弹随机池",
+          "en-US": "APFSDS pool"
+        },
+        "HEAT": {
+          "zh-CN": "破甲弹",
+          "en-US": "HEAT"
+        },
+        "Force HEAT": {
+          "zh-CN": "强制使用所选破甲弹",
+          "en-US": "Force HEAT"
+        },
+        "Random HEAT": {
+          "zh-CN": "随机破甲弹",
+          "en-US": "Random HEAT"
+        },
+        "HEAT pool": {
+          "zh-CN": "破甲弹随机池",
+          "en-US": "HEAT pool"
+        },
+        "Ammunition load": {
+          "zh-CN": "弹药配置",
+          "en-US": "Ammunition load"
+        },
+        "Empty racks": {
+          "zh-CN": "清空的弹架",
+          "en-US": "Empty racks"
+        },
+        "Fire only when the gun is laid": {
+          "zh-CN": "仅炮身到位后允许开火",
+          "en-US": "Fire only when the gun is laid"
+        },
+        "Target tracker": {
+          "zh-CN": "目标跟踪器",
+          "en-US": "Target tracker"
+        },
+        "Target tracker key": {
+          "zh-CN": "目标跟踪按键",
+          "en-US": "Target tracker key"
+        },
+        "Target tracker from the day sight": {
+          "zh-CN": "白光镜也可锁定",
+          "en-US": "Target tracker from the day sight"
+        },
+        "Weathered paint": {
+          "zh-CN": "旧化涂装",
+          "en-US": "Weathered paint"
+        },
+        "TShU-1-2M": {
+          "zh-CN": "TShU-1-2M 光电对抗系统",
+          "en-US": "TShU-1-2M"
+        },
+        "TShU-1-2M automatic screens": {
+          "zh-CN": "TShU-1-2M 自动烟幕",
+          "en-US": "TShU-1-2M automatic screens"
+        },
+        "TShU-1-2M alarm tone": {
+          "zh-CN": "TShU-1-2M 告警音",
+          "en-US": "TShU-1-2M alarm tone"
+        },
+        "TShU-1-2M warning page": {
+          "zh-CN": "TShU-1-2M 告警页面",
+          "en-US": "TShU-1-2M warning page"
+        },
+        "TShU-1-2M page always on screen": {
+          "zh-CN": "TShU-1-2M 页面常驻",
+          "en-US": "TShU-1-2M page always on screen"
+        },
+        "Arena-M kit on my tank": {
+          "zh-CN": "我的坦克安装 Arena-M 套件",
+          "en-US": "Arena-M kit on my tank"
+        },
+        "Arena-M kit share": {
+          "zh-CN": "Arena-M 套件配发比例",
+          "en-US": "Arena-M kit share"
+        },
+        "Kord spent cases": {
+          "zh-CN": "Kord 抛壳效果",
+          "en-US": "Kord spent cases"
+        },
+        "ERA destruction effects": {
+          "zh-CN": "ERA 毁伤特效",
+          "en-US": "ERA destruction effects"
+        },
+        "Check for updates": {
+          "zh-CN": "检查更新",
+          "en-US": "Check for updates"
+        }
+      }
+    }
   }
 }
 
