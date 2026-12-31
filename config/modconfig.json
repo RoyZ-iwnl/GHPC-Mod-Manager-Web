@@ -3705,7 +3705,7 @@
       "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/RaptotEric/GHPC-T90M-Marsattckk-Fix/releases/latest",
-    "TargetFileNameKeyword": "Marsattckk-Fix-v0.5.2-sightfix.69.zip",
+    "TargetFileNameKeyword": "Marsattckk-Fix-v",
     "MainBinaryFileName": "T90MMarsattckkFix.dll",
     "ConfigSectionName": "T90MMarsattckkFix",
     "InstallMethod": "DirectRelease",
