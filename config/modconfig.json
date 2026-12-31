@@ -3658,7 +3658,30 @@
     "InstallMethod": "DirectRelease",
     "Requirements": [],
     "Conflicts": []
+  },
+  {
+    "Id": "HQ17TMS",
+    "Name": {
+      "en-US": "HQ-17TMS Short-Range Surface-to-Surface Missile System",
+      "zh-CN": "HQ-17TMS 近程地对地导弹系统"
+    },
+    "Author": "MBForce",
+    "Description": {
+      "en-US": "Adds the fictional HQ-17TMS short-range surface-to-surface missile system (vehicle key HQ17M_USSR) under USSR → Tanks in mission customization. The missile uses inertial guidance with man-in-the-loop control.\nF7 launches a missile, F6 switches to the missile camera, F8 toggles the man-in-the-loop thermal view during flight, middle mouse button locks or cycles the tracked target, and X cancels the lock. Hold left mouse button during flight to raise the missile's maximum speed; releasing keeps the current speed, and it cannot be slowed down. Use the native Q restock menu to move spare missiles from the reload rack to the ready rack one by one.",
+      "zh-CN": "在任务自定义的苏联（USSR）→ 坦克中新增虚构的 HQ-17TMS 近程地对地导弹系统，载具键为 HQ17M_USSR，采用惯性制导与人在回路制导。\nF7 发射导弹，F6 切换导弹视角，F8 切换人在回路热像，鼠标中键锁定或切换跟踪目标，X 强制取消锁定。飞行过程中按住鼠标左键可提升最大速度，松开保持当前速度，不可降速。按 Q 打开游戏原生补弹菜单，可将备用弹从备用架逐发转移到待发架。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/MBForce-Max/HQ17TMS/releases/latest",
+    "TargetFileNameKeyword": "HQ17M-",
+    "MainBinaryFileName": "HQ17M.dll",
+    "InstallMethod": "DirectRelease"
   }
-,
-  {"Id": "HQ17TMS", "Name": {"en-US": "HQ-17TMS Short-Range Surface-to-Surface Missile System", "zh-CN": "HQ-17TMS 近程地对地导弹系统"}, "Author": "MBForce", "Description": {"en-US": "Adds the fictional HQ-17TMS short-range surface-to-surface missile system (vehicle key HQ17M_USSR) under USSR → Tanks in mission customization. The missile uses inertial guidance with man-in-the-loop control.\nF7 launches a missile, F6 switches to the missile camera, F8 toggles the man-in-the-loop thermal view during flight, middle mouse button locks or cycles the tracked target, and X cancels the lock. Hold left mouse button during flight to raise the missile's maximum speed; releasing keeps the current speed, and it cannot be slowed down. Use the native Q restock menu to move spare missiles from the reload rack to the ready rack one by one.", "zh-CN": "在任务自定义的苏联（USSR）→ 坦克中新增虚构的 HQ-17TMS 近程地对地导弹系统，载具键为 HQ17M_USSR，采用惯性制导与人在回路制导。\nF7 发射导弹，F6 切换导弹视角，F8 切换人在回路热像，鼠标中键锁定或切换跟踪目标，X 强制取消锁定。飞行过程中按住鼠标左键可提升最大速度，松开保持当前速度，不可降速。按 Q 打开游戏原生补弹菜单，可将备用弹从备用架逐发转移到待发架。"}, "Tags": {"NewVehicle": {"zh-CN": "载具添加", "en-US": "New Vehicle"}}, "SupportedGameVersions": ["20261222"], "ReleaseUrl": "https://api.github.com/repos/MBForce-Max/HQ17TMS/releases/latest", "TargetFileNameKeyword": "HQ17M-", "MainBinaryFileName": "HQ17M.dll", "InstallMethod": "DirectRelease"}
 ]
