@@ -45,3 +45,40 @@ jobs:
             exit 1
           fi
           npx --yes edgeone@latest makers deploy ./ -n ghpcmm-data -t "$EDGEONE_API_TOKEN" --area global
+
+  notify-mirror:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions: {}
+    timeout-minutes: 2
+    steps:
+      - name: 通知 GHPC 镜像同步
+        env:
+          GHPC_SYNC_TOKEN: ${{ secrets.GHPC_SYNC_TOKEN }}
+        run: |
+          node <<'NODE'
+          const token = process.env.GHPC_SYNC_TOKEN;
+          const bytes = Buffer.from(token || '', 'base64');
+          if (bytes.length !== 64 || bytes.toString('base64') !== token) {
+            console.error('::error::请配置 GHPC_SYNC_TOKEN：64 个随机字节的标准 Base64，单行，保留末尾 ==');
+            process.exit(1);
+          }
+          fetch('https://ghpcmod.cn/v1/sync', {
+            method: 'POST',
+            headers: { Authorization: `Bearer ${token}` },
+            redirect: 'error',
+            signal: AbortSignal.timeout(15000)
+          }).then(async response => {
+            if (response.status !== 202) {
+              console.error(`::error::镜像未接受同步通知，HTTP ${response.status}`);
+              process.exitCode = 1;
+              return;
+            }
+            const result = await response.json();
+            if (result.ok !== true) throw new Error();
+            console.log('镜像已接受同步通知，后台执行中。');
+          }).catch(() => {
+            console.error('::error::镜像同步通知失败，请检查网络和服务状态。');
+            process.exitCode = 1;
+          });
+          NODE
