@@ -3383,6 +3383,7 @@
     "ReleaseUrl": "https://api.github.com/repos/roma19s1/Leopard2A8NO-for-GHPC/releases/latest",
     "TargetFileNameKeyword": ".zip",
     "MainBinaryFileName": "Leopard2A8NO.dll",
+    "ConfigSectionName": "Leopard2A8NO",
     "InstallMethod": "DirectRelease",
     "Requirements": [],
     "Conflicts": [
