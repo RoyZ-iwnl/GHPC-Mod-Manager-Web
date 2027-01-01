@@ -10388,8 +10388,139 @@
           "en-US": "Check for updates"
         }
       }
+    },
+    "GhpcDestruction": {
+      "ModId": "GhpcDestruction",
+      "ConfigLabels": {
+        "ArmorWear": {
+          "zh-CN": "装甲损耗",
+          "en-US": "Armor Wear"
+        },
+        "BlastBreach": {
+          "zh-CN": "爆炸破甲",
+          "en-US": "Blast Breach"
+        },
+        "HeavyFragments": {
+          "zh-CN": "重型破片",
+          "en-US": "Heavy Fragments"
+        },
+        "Ramming": {
+          "zh-CN": "撞击伤害",
+          "en-US": "Ramming"
+        },
+        "VisibleDamage": {
+          "zh-CN": "可见损伤",
+          "en-US": "Visible Damage"
+        },
+        "LooseGear": {
+          "zh-CN": "车外挂载物损毁",
+          "en-US": "Loose Gear"
+        },
+        "WheelDamage": {
+          "zh-CN": "车轮与履带损毁",
+          "en-US": "Wheel Damage"
+        },
+        "BreachPower": {
+          "zh-CN": "爆炸破甲强度",
+          "en-US": "Breach Power"
+        },
+        "FragmentAmount": {
+          "zh-CN": "破片数量倍率",
+          "en-US": "Fragment Amount"
+        },
+        "RammingPower": {
+          "zh-CN": "撞击伤害强度",
+          "en-US": "Ramming Power"
+        },
+        "DentDepth": {
+          "zh-CN": "凹痕深度",
+          "en-US": "Dent Depth"
+        },
+        "MeshDetailPerPart": {
+          "zh-CN": "单个部件新增网格顶点上限",
+          "en-US": "Mesh Detail per Part"
+        },
+        "DebrisPieces": {
+          "zh-CN": "地面残骸数量上限",
+          "en-US": "Debris Pieces"
+        },
+        "FreeCameraControls": {
+          "zh-CN": "增强自由视角控制",
+          "en-US": "Free Camera Controls"
+        },
+        "FreeCameraBoost": {
+          "zh-CN": "自由视角加速倍率",
+          "en-US": "Free Camera Boost"
+        },
+        "DebugLog": {
+          "zh-CN": "调试日志",
+          "en-US": "Debug Log"
+        }
+      },
+      "ConfigComments": {
+        "Hits leave lasting holes and weak spots in the armor.": {
+          "zh-CN": "弹药命中后，装甲上会留下持久的孔洞和薄弱点。",
+          "en-US": "Hits leave lasting holes and weak spots in the armor."
+        },
+        "Shells, missiles and bombs can break through thin armor.": {
+          "zh-CN": "炮弹、导弹和炸弹爆炸时可撕裂薄装甲。",
+          "en-US": "Shells, missiles and bombs can break through thin armor."
+        },
+        "Large shells throw fragments that cut through light armor, tracks and sights.": {
+          "zh-CN": "大口径炮弹产生的破片可穿透轻型装甲、履带和瞄具。",
+          "en-US": "Large shells throw fragments that cut through light armor, tracks and sights."
+        },
+        "Collisions damage tracks, outside parts, drivetrain and crew.": {
+          "zh-CN": "碰撞会损坏履带、外部部件和传动系统，并造成乘员受伤。",
+          "en-US": "Collisions damage tracks, outside parts, drivetrain and crew."
+        },
+        "Show dents and torn holes on vehicles.": {
+          "zh-CN": "在载具表面显示凹痕和撕裂形成的破洞。",
+          "en-US": "Show dents and torn holes on vehicles."
+        },
+        "Explosions and rounds tear nets and damage bags, cans, crates and antennas, or blow them off vehicles. Includes the dust and shreds.": {
+          "zh-CN": "爆炸和弹药命中会撕破伪装网，损坏或击落车外的背包、油桶、箱子和天线，并产生扬尘和碎屑。",
+          "en-US": "Explosions and rounds tear nets and damage bags, cans, crates and antennas, or blow them off vehicles. Includes the dust and shreds."
+        },
+        "Explosions and rounds flatten tires, damage road wheels, or take wheels off, and a broken track loses some links. Needs VisibleDamage.": {
+          "zh-CN": "爆炸和弹药命中会导致轮胎漏气、负重轮损坏或车轮脱落。履带断裂时会掉落部分履带板。需先启用“可见损伤”（VisibleDamage）。",
+          "en-US": "Explosions and rounds flatten tires, damage road wheels, or take wheels off, and a broken track loses some links. Needs VisibleDamage."
+        },
+        "0 to 3. 1 is realistic.": {
+          "zh-CN": "范围：0–3。设为 1 时最接近真实效果。",
+          "en-US": "0 to 3. 1 is realistic."
+        },
+        "0 to 3. Lower this if artillery costs too much performance.": {
+          "zh-CN": "范围：0–3。如果炮击时性能下降明显，可调低此值。",
+          "en-US": "0 to 3. Lower this if artillery costs too much performance."
+        },
+        "0 to 3. Only changes the looks.": {
+          "zh-CN": "范围：0–3。仅影响视觉效果。",
+          "en-US": "0 to 3. Only changes the looks."
+        },
+        "1000 to 60000. Extra vertices that damage may add to one vehicle part.": {
+          "zh-CN": "范围：1000–60000。限制单个载具部件受损时可新增的网格顶点数。",
+          "en-US": "1000 to 60000. Extra vertices that damage may add to one vehicle part."
+        },
+        "0 to 300. Torn off pieces that stay on the ground. The oldest one goes first.": {
+          "zh-CN": "范围：0–300。限制地面上保留的脱落部件数量。超出上限时优先移除最早掉落的部件。",
+          "en-US": "0 to 300. Torn off pieces that stay on the ground. The oldest one goes first."
+        },
+        "In the free camera of the game (F3): scroll to zoom, hold Shift to fly fast, hold Shift and scroll to change the speed. Switch off to get the controls of the game back.": {
+          "zh-CN": "在游戏的自由视角（F3）下，滚动鼠标滚轮可缩放画面，按住 Shift 可加速移动，按住 Shift 并滚动滚轮可调节移动速度。关闭此项可恢复游戏原有的操作方式。",
+          "en-US": "In the free camera of the game (F3): scroll to zoom, hold Shift to fly fast, hold Shift and scroll to change the speed. Switch off to get the controls of the game back."
+        },
+        "1 to 50. How many times faster the free camera flies while you hold Shift.": {
+          "zh-CN": "范围：1–50。设置按住 Shift 时自由视角的移动速度倍率。",
+          "en-US": "1 to 50. How many times faster the free camera flies while you hold Shift."
+        },
+        "Write every hit to the MelonLoader log.": {
+          "zh-CN": "将每次命中记录到 MelonLoader 日志中。",
+          "en-US": "Write every hit to the MelonLoader log."
+        }
+      },
+      "multiplechoice": {},
+      "singlechoice": {}
     }
   }
 }
-
-

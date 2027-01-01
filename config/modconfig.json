@@ -832,7 +832,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/marsattackk/GHPC-T80UM2/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -863,7 +863,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/marsattackk/GHPC-LeclercSXXI/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -894,7 +894,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/marsattackk/GHPC-T90A/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -925,7 +925,7 @@
       }
     },
     "SupportedGameVersions": [
-      "20261014"
+      "20261222"
     ],
     "ReleaseUrl": "https://api.github.com/repos/marsattackk/GHPC-T90M/releases/latest",
     "TargetFileNameKeyword": ".zip",
@@ -1981,6 +1981,35 @@
     "InstallMethod": "DirectRelease",
     "Conflicts": [
       "underdog"
+    ]
+  },
+  {
+    "Id": "GhpcDestruction",
+    "Name": {
+      "en-US": "Destruction",
+      "zh-CN": "损毁系统"
+    },
+    "Author": "RoanWassink",
+    "Description": {
+      "en-US": "Hits deform the vehicle mesh and weaken armor over time, so follow-up shots can go through existing holes and craters. HE blasts dent thick plates and tear open thin armor, shrapnel chews through light vehicles, stowage and camo nets get shredded or blown off, gun barrels bend or snap, wheels and tracks break apart, and ramming does real damage.",
+      "zh-CN": "命中会随时间使车辆网格变形并削弱装甲，因此后续射击能够穿透现有的孔洞和坑洞。HE 炮爆炸会使厚板凹陷、撕裂薄装甲，破片会穿透轻型车辆，储存物资和迷彩网会被撕碎或被炸飞，枪管会弯曲或断裂，车轮与履带会崩断，撞击则会造成实际破坏。"
+    },
+    "Tags": {
+      "enhancement": {
+        "zh-CN": "游戏增强",
+        "en-US": "Game Enhancement"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/RoanWassink/GhpcDestruction/releases/latest",
+    "TargetFileNameKeyword": ".zip",
+    "MainBinaryFileName": "GhpcDestruction.dll",
+    "ConfigSectionName": "GhpcDestruction",
+    "InstallMethod": "DirectRelease",
+    "Conflicts":[
+      "GHPCCO"
     ]
   },
   {
