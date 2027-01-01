@@ -3696,8 +3696,8 @@
     },
     "Author": "MBForce",
     "Description": {
-      "en-US": "Adds the fictional HQ-17TMS short-range surface-to-surface missile system (vehicle key HQ17M_USSR) under USSR → Tanks in mission customization. The missile uses inertial guidance with man-in-the-loop control.\nF7 launches a missile, F6 switches to the missile camera, F8 toggles the man-in-the-loop thermal view during flight, middle mouse button locks or cycles the tracked target, and X cancels the lock. Hold left mouse button during flight to raise the missile's maximum speed; releasing keeps the current speed, and it cannot be slowed down. Use the native Q restock menu to move spare missiles from the reload rack to the ready rack one by one.",
-      "zh-CN": "在任务自定义的苏联（USSR）→ 坦克中新增虚构的 HQ-17TMS 近程地对地导弹系统，载具键为 HQ17M_USSR，采用惯性制导与人在回路制导。\nF7 发射导弹，F6 切换导弹视角，F8 切换人在回路热像，鼠标中键锁定或切换跟踪目标，X 强制取消锁定。飞行过程中按住鼠标左键可提升最大速度，松开保持当前速度，不可降速。按 Q 打开游戏原生补弹菜单，可将备用弹从备用架逐发转移到待发架。"
+      "en-US": "Adds the fictional HQ-17TMS short-range surface-to-surface missile system (vehicle key HQ17M_USSR) under USSR → Tanks in mission customization. The missile uses inertial guidance with man-in-the-loop control.\nF7 launches a missile, F6 switches to the missile camera, F8 toggles the man-in-the-loop thermal view during flight, and X cancels the lock. Hold left mouse button during flight to raise the missile's maximum speed; releasing keeps the current speed, and it cannot be slowed down. Use the native Q restock menu to move spare missiles from the reload rack to the ready rack one by one.\nRadar and locking: ; (semicolon) toggles the radar, ' (apostrophe) switches the range scale, [ ] selects radar targets, Enter locks the radar target and slaves the turret to it, and the middle mouse button forces a lock in the gunner sight or man-in-the-loop view.",
+      "zh-CN": "在任务自定义的苏联（USSR）→ 坦克中新增虚构的 HQ-17TMS 近程地对地导弹系统，载具键为 HQ17M_USSR，采用惯性制导与人在回路制导。\nF7 发射导弹，F6 切换导弹视角，F8 切换人在回路热像，X 强制取消锁定；飞行过程中按住鼠标左键可提升最大速度，松开保持当前速度，不可降速；按 Q 打开游戏原生补弹菜单，可将备用弹从备用架逐发转移到待发架。\n雷达与锁定：;（分号）开关雷达，'（单引号）切换量程，[ ] 选择雷达目标，Enter 雷达锁定并联动炮塔，鼠标中键在炮镜下或人在回路中强制锁定。"
     },
     "Tags": {
       "NewVehicle": {
