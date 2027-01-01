@@ -10521,6 +10521,50 @@
       },
       "multiplechoice": {},
       "singlechoice": {}
+    },
+    "Leopard2A8NO": {
+  "ModId": "Leopard2A8NO",
+  "ConfigLabels": {
+    "Camouflage": {
+      "zh-CN": "迷彩",
+      "en-US": "Camouflage"
+    },
+    "DM73Count": {
+      "zh-CN": "DM73 穿甲弹携带数量",
+      "en-US": "DM73 round count"
+    },
+    "HEATCount": {
+      "zh-CN": "HEAT 破甲弹携带数量",
+      "en-US": "HEAT round count"
+    },
+    "TargetTrackerEnabled": {
+      "zh-CN": "炮手目标跟踪",
+      "en-US": "Gunner target tracker"
+    },
+    "TargetTrackerKey": {
+      "zh-CN": "跟踪按键（Mouse2 为中键）",
+      "en-US": "Tracker key (Mouse2 = middle mouse)"
     }
+  },
+  "ConfigComments": {
+    "Enable gunner thermal target tracking; press the tracker key to capture in narrow fields. Lasing only ranges.": {
+      "zh-CN": "启用炮手热成像目标跟踪；在窄视场下按跟踪键锁定，测距仅显示距离。",
+      "en-US": "Enable gunner thermal target tracking; press the tracker key to capture in narrow fields. Lasing only ranges."
+    },
+    "Unity key name. Mouse2 is middle mouse. Press again to release.": {
+      "zh-CN": "Unity 按键名称，Mouse2 为鼠标中键，再次按下解除锁定。",
+      "en-US": "Unity key name. Mouse2 is middle mouse. Press again to release."
+    }
+  },
+  "multiplechoice": {},
+  "singlechoice": {
+    "Camouflage": [
+      "Default",
+      "Avaker",
+      "Sweden",
+      "Winter"
+    ]
+  }
+}
   }
 }
