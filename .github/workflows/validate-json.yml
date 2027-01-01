@@ -1,0 +1,55 @@
+name: Validate PR JSON
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  validate-json:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: 检查 PR 改动的 JSON 文件
+        run: |
+          python3 -I - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          annotation_escape = str.maketrans({'%': '%25', ',': '%2C', ':': '%3A', '\r': '%0D', '\n': '%0A'})
+
+          # pull_request 默认检出模拟合并提交，其第一父提交是目标分支。
+          changed = subprocess.check_output([
+              'git', 'diff', '--name-only', '-z', '--diff-filter=ACMRT',
+              'HEAD^1', 'HEAD', '--', ':(icase)*.json',
+          ])
+
+          def reject_constant(value):
+              # Python 默认接受 JSON 标准不允许的 NaN 和 Infinity。
+              raise ValueError(f'无效的 JSON 常量：{value}')
+
+          failed = False
+          for name in changed.decode().split('\0'):
+              if not name:
+                  continue
+              path = Path(name)
+              try:
+                  if path.is_symlink() or not path.is_file():
+                      raise ValueError('JSON 必须是普通文件')
+                  json.loads(path.read_text(encoding='utf-8'), parse_constant=reject_constant)
+              except (ValueError, RecursionError) as error:
+                  location = f'file={name.translate(annotation_escape)}'
+                  if isinstance(error, json.JSONDecodeError):
+                      location += f',line={error.lineno},col={error.colno}'
+                  print(f'::error {location}::{error}')
+                  failed = True
+              else:
+                  print(f'通过：{name!r}')
+
+          raise SystemExit(int(failed))
+          PY
