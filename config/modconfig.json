@@ -3771,5 +3771,30 @@
       "T90M",
       "T90Mbigmalesheep"
     ]
+  },
+  {
+    "Id": "OTOMATIC",
+    "Name": {
+      "en-US": "OTOMATIC 76mm Self-Propelled Anti-Aircraft Gun",
+      "zh-CN": "OTOMATIC 奥托马蒂克 76mm 自行防空炮"
+    },
+    "Author": "MBForce",
+    "Description": {
+      "en-US": "Adds the OTOMATIC 76mm self-propelled anti-aircraft gun as a new vehicle in the USA → M60A3 TTS group in mission customization (vehicle key OTOMATIC_76); the original vehicle is kept. ; toggles the radar, ' cycles 2/5/10 km range, [ ] cycle radar targets, Enter confirms the lock, middle mouse button locks the gunner sight, X releases the lock. 76mm OTO Breda 76/62 cannon with APFSDS and HE, search and tracking radars, 3×/12×/18× day and thermal gunner sights, radar-cued fire control lead with airburst HE against locked helicopters; 29 ready and 61 spare rounds, restock with the native Q menu. No other vehicle mods required. Install: put Mods/OTOMATIC.dll into the game's Bin/Mods/ folder (MelonLoader required).",
+      "zh-CN": "在任务自定义的美军 M60A3 TTS 同类列表中新增加载具 OTOMATIC 奥托马蒂克 76mm 自行防空炮（载具键 OTOMATIC_76），保留原车。; 雷达开关，' 切换 2/5/10 km 量程，[ ] 切换雷达目标，Enter 确认锁定，鼠标中键炮镜锁定，X 解除锁定。76mm OTO Breda 76/62 主炮（钢针/高爆），搜索雷达与跟踪雷达，日间与热成像炮镜 3×/12×/18× 三档，雷达锁定后火控按弹道计算提前量，高爆弹对锁定直升机能近炸；待发 29 发、备用 61 发，按 Q 用原生补弹菜单补充。无需其他载具 MOD。安装：把 Mods/OTOMATIC.dll 放入游戏 Bin/Mods/ 目录（需要 MelonLoader）。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "zh-CN": "载具添加",
+        "en-US": "New Vehicle"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/MBForce-Max/OTOMATIC/releases/latest",
+    "TargetFileNameKeyword": "OTOMATIC-",
+    "MainBinaryFileName": "OTOMATIC.dll",
+    "InstallMethod": "DirectRelease"
   }
 ]
