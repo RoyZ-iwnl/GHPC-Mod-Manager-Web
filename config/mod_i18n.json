@@ -9843,6 +9843,31 @@
         ]
       }
     },
+    "VT4A1": {
+      "ModId": "VT4A1",
+      "ConfigLabels": {
+        "CommanderSightKey": {
+          "en-US": "Commander sight key",
+          "zh-CN": "车长周视仪按键"
+        },
+        "SpawnOnRange": {
+          "en-US": "Spawn on shooting range",
+          "zh-CN": "在射击场生成"
+        }
+      },
+      "ConfigComments": {
+        "Toggle the commander panoramic sight (Unity KeyCode)": {
+          "en-US": "Toggle the commander panoramic sight (Unity KeyCode)",
+          "zh-CN": "切换车长周视仪的按键（Unity KeyCode）。"
+        },
+        "Spawn an extra vehicle on the shooting range. Restart GHPC to apply.": {
+          "en-US": "Spawn an extra vehicle on the shooting range. Restart GHPC to apply.",
+          "zh-CN": "在射击场额外生成一辆VT4A1。重启游戏生效。"
+        }
+      },
+      "multiplechoice": {},
+      "singlechoice": {}
+    },
     "Object-195": {
       "ModId": "Object-195",
       "ConfigLabels": {

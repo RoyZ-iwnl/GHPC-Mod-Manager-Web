@@ -3586,6 +3586,34 @@
     "Conflicts": []
   },
   {
+    "Id": "VT4A1",
+    "Name": {
+      "en-US": "VT4A1",
+      "zh-CN": "VT4A1 主战坦克"
+    },
+    "Author": "芝士大嘴蛙",
+    "Description": {
+      "en-US": "Adds the VT4A1 with a 125 mm autoloader, Mandarin crew voices, GL6 active protection and laser warning. Press B in commander view to open the panoramic sight and N to toggle thermal imaging. One tank spawns on the shooting range by default.",
+      "zh-CN": "新增 VT4A1 主战坦克，配备 125 毫米主炮、自动装弹机、中文乘员语音、GL6 主动防御和激光告警。车长视角按 B 开启周视镜，按 N 切换热成像。默认在射击场额外生成一辆。"
+    },
+    "Tags": {
+      "NewVehicle": {
+        "en-US": "New Vehicle",
+        "zh-CN": "载具添加"
+      }
+    },
+    "SupportedGameVersions": [
+      "20261222"
+    ],
+    "ReleaseUrl": "https://api.github.com/repos/DDDDWWWWDZW/VT4A1_MOD_For_GHPC/releases/latest",
+    "TargetFileNameKeyword": "VT4A1.zip",
+    "MainBinaryFileName": "VT4A1.dll",
+    "InstallMethod": "DirectRelease",
+    "ConfigSectionName": "VT4A1",
+    "Requirements": [],
+    "Conflicts": []
+  },
+  {
     "Id": "Object-195",
     "Name": {
       "en-US": "Object-195",
